@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Midnight Booking Workflow · Let Agents Work</title>
+<meta name="description" content="Turn lost after-hours patient texts into confirmed appointments while you sleep.">
+<meta property="og:title" content="The Midnight Booking Workflow">
+<meta property="og:description" content="Turn lost after-hours patient texts into confirmed appointments while you sleep.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://letagentswork.github.io/guides/0007-workflow/">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://letagentswork.github.io/guides/0007-workflow/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>:root{--paper:#F6F4EE;--ink:#0A0A0A;--pink:#FF3D7F;--mint:#3DFFB3;--muted:#5b5b57;--line:#0A0A0A1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.brand em{font:italic 400 23px "Instrument Serif",Georgia,serif;color:var(--pink)}
+.tag{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;white-space:nowrap}
+main.wrap{flex:1;width:100%;padding-top:28px;padding-bottom:8px}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:6px 0 18px}
+h1 em,.hero em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--pink)}
+h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.25}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p,ul,ol,blockquote,pre{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+blockquote{border-left:4px solid var(--pink);background:#fff;padding:12px 16px;border-radius:0 10px 10px 0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:#0A0A0A0d;padding:2px 5px;border-radius:5px}
+pre{background:var(--ink);color:#EDEDED;padding:14px 16px;border-radius:12px;overflow-x:auto;box-shadow:4px 4px 0 var(--mint)}
+pre code{background:none;padding:0;color:inherit;font-size:13.5px;line-height:1.55}
+hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.kicker{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.made{font:13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+footer{margin-top:28px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:30px;padding-bottom:34px;text-align:center}
+footer p{margin:0 0 14px;font-size:18px}
+footer em{font-family:"Instrument Serif",Georgia,serif;color:var(--pink);font-size:22px}
+.cta{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid var(--paper);box-shadow:4px 4px 0 var(--mint)}
+.cta:hover{color:var(--ink);transform:translate(-1px,-1px)}
+.hero{font-size:40px;line-height:1.08;letter-spacing:-.035em;margin:8px 0 10px}
+.lede{color:var(--muted);margin-bottom:26px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cards li{margin:0}
+.card{display:block;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.card:hover{color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.card b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.card span{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (min-width:720px){body{font-size:18px}h1{font-size:44px}.hero{font-size:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://letagentswork.github.io/guides/">Let Agents <em>Work</em></a><span class="tag">WORKFLOW</span></div></header>
+<main class="wrap">
+<p class="kicker">Free guide</p><h1>The Midnight Booking Workflow</h1>
+<p>Turn lost after-hours patient texts into confirmed appointments while you sleep.</p><hr><h3>What You Need</h3><ul><li><strong>n8n:</strong> The automation platform. Use a self-hosted instance (free) or an n8n Cloud trial.</li><li><strong>Twilio:</strong> To receive and send patient text messages. (Pay-per-text, approx. $1–$2/month).</li><li><strong>OpenAI API:</strong> To power the AI agent that reads and replies. We use <code>gpt-4o-mini</code>. (Approx. $1–$3/month depending on volume).</li><li><strong>Google Calendar:</strong> To check your availability and book slots. (Free).</li></ul><p><strong>Total cost:</strong> Under $5 a month.</p><hr><h3>Step-by-Step Build Guide</h3><h3>Step 1: Capture the Incoming Text</h3><ol><li>Open n8n and create a new workflow.</li><li>Add a <strong>Twilio Trigger</strong> node.</li><li>Set the event to <strong>Message Received</strong>.</li><li>Connect your Twilio account using your Account SID and Auth Token.</li><li>Copy the webhook URL provided by n8n and paste it into your Twilio phone number configuration under "A message comes in".</li></ol><h3>Step 2: Read Intent with OpenAI</h3><ol><li>Add an <strong>Advanced AI</strong> node (OpenAI Chat Model) connected after the Twilio trigger.</li><li>Set the Model to <code>gpt-4o-mini</code>.</li><li>Paste this exact System Prompt: &gt; "You are a friendly, professional front-desk receptionist for a dental clinic. Your job is to read incoming patient texts, determine if they want to book an appointment, and ask for their preferred day if they haven't provided it."</li><li>Pass the incoming Twilio message body as the user input.</li></ol><h3>Step 3: Check Google Calendar Availability</h3><ol><li>Add a <strong>Google Calendar</strong> node.</li><li>Set the operation to <strong>Get Many</strong> (or use a Custom API tool if building an agentic loop).</li><li>Connect your clinic's Google Calendar account.</li><li>Filter events for the current week to pull open time blocks.</li></ol><h3>Step 4: Send Available Slots Back to the Patient</h3><ol><li>Add a second <strong>OpenAI</strong> formatting node to turn the raw calendar JSON into a clean, readable text message.<ul><li><em>Prompt example:</em> "Take these available calendar slots [insert data] and format them into a short, friendly SMS list for the patient. Give them 3 options."</li></ul></li><li>Add a <strong>Twilio</strong> node set to <strong>Send Message</strong>.</li><li>Map the phone number from the original trigger and the AI-formatted text as the message body.</li></ol><h3>Step 5: Lock in the Appointment</h3><ol><li>When the patient replies with their chosen number (e.g., "1 for Tuesday at 2 PM"), use an <strong>If</strong> node to route the response.</li><li>Add a <strong>Google Calendar</strong> node set to <strong>Create Event</strong>.</li><li>Map the patient's name, phone number, and selected time slot into the event details.</li><li>Send a final confirmation text via Twilio: "You're all set for Tuesday at 2 PM. See you then!"</li></ol><hr><h3>Common Mistakes &amp; Fixes</h3><ul><li><strong>Mistake:</strong> The AI books appointments in the wrong timezone.<ul><li><strong>Fix:</strong> Check your n8n workflow settings and ensure your Google Calendar account are set to the exact same local timezone (e.g., America/New_York).</li></ul></li><li><strong>Mistake:</strong> Patients get stuck in an endless loop if they ask non-booking questions (like pricing).<ul><li><strong>Fix:</strong> Update your OpenAI system prompt to include an escape hatch: <em>"If the patient asks a complex clinical question, reply with: 'I can't answer that here, but our team will call you first thing in the morning!'"</em></li></ul></li></ul><hr><p>Want more practical builds like this? Follow <strong>@letagentswork</strong> for weekly automations that save time.</p>
+<form class="nl-signup" action="https://app.kit.com/forms/10262190/subscriptions" method="post" style="margin:32px 0;padding:20px;border:3px solid #0A0A0A;border-radius:16px;background:#F6F4EE;box-shadow:6px 6px 0 #0A0A0A"><p style="margin:0 0 6px;font-weight:700;font-size:1.2em">Best AI agents this week, every Friday</p><p style="margin:0 0 12px">One short email: the agents and workflows we built, with the free guides. No spam.</p><input type="email" name="email_address" required placeholder="you@email.com" aria-label="Email address" style="padding:12px;border:2px solid #0A0A0A;border-radius:10px;width:min(100%,320px);font:inherit"><input type="hidden" name="fields[source]" value="guide"><button type="submit" style="margin-left:8px;padding:12px 18px;border:2px solid #0A0A0A;border-radius:10px;background:#3DFFB3;font-weight:700;font:inherit;cursor:pointer">Subscribe</button></form>
+<aside class="offdefault" style="margin:34px 0 8px;padding:20px 22px;border:3px solid #0A0A0A;border-radius:16px;background:#0A0A0A;color:#F6F4EE;box-shadow:6px 6px 0 #3DFFB3;font-family:'Space Grotesk',system-ui,sans-serif"><p style="margin:0 0 6px;font:500 12px 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3DFFB3">Built by Offdefault</p><p style="margin:0 0 14px;font-size:20px;font-weight:700;line-height:1.3">Want this agent for your business? <em style="font:italic 400 23px 'Instrument Serif',Georgia,serif;color:#FF3D7F">We build it for you.</em></p><a href="https://www.offdefault.in?utm_source=instagram&amp;utm_medium=guide&amp;utm_campaign=guide_7" style="display:inline-block;padding:11px 18px;border:3px solid #F6F4EE;border-radius:12px;background:#3DFFB3;color:#0A0A0A;font-weight:700;text-decoration:none">Done-for-your-business &rarr;</a></aside>
+<p class="made">Made by Let Agents Work — follow @letagentswork<br>From the reel: Automate Dental Bookings With AI and n8n</p>
+</main>
+<footer><div class="wrap">
+<p>You rest. <em>Your AI agents work.</em></p>
+<a class="cta" href="https://www.instagram.com/letagentswork/">Follow @letagentswork</a>
+</div></footer>
+</body>
+</html>
