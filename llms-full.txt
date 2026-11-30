@@ -1,0 +1,421 @@
+# Let Agents Work
+
+> Free step-by-step guides to AI agents and automation workflows for creators, freelancers and small businesses, by @letagentswork on Instagram and YouTube.
+
+Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one practical build per reel: the tools, the steps and what it costs.
+
+## Guides
+- [Turn text prompts into 3D printable CAD files](https://letagentswork.github.io/guides/0002-cad/): You can generate 3D parts from text now.
+- [Turn One Sentence Into A 3D Print With Claude Code](https://letagentswork.github.io/guides/0003-print/): You can edit anything inside your screenshot now 🤯
+- [Grade Videos Faster Using Claude AI](https://letagentswork.github.io/guides/0004-grade/): You can map your video color grade inside Claude.
+- [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/0005-cert/): Here are four free AI certifications to put on your resume right now.
+- [Automate Your Instagram Content with AI](https://letagentswork.github.io/guides/0006-agent/): You can automate your whole Instagram content workflow today without any coding skills.
+- [Automate Dental Bookings With AI and n8n](https://letagentswork.github.io/guides/0007-workflow/): Dentists don't have to miss after-hours patient calls anymore with this automation workflow.
+- [Automate Client Onboarding & Invoicing Free (Save 5 Hours)](https://letagentswork.github.io/guides/0008-link/): Stop wasting five hours every week on manual client onboarding tasks.
+
+## About
+- [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
+- [FAQ](https://letagentswork.github.io/guides/faq/): common questions about AI agents
+
+## Optional
+- [Full text for LLMs](https://letagentswork.github.io/guides/llms-full.txt)
+- [https://www.instagram.com/letagentswork/](https://www.instagram.com/letagentswork/)
+- [https://www.youtube.com/@letagentswork](https://www.youtube.com/@letagentswork)
+- [https://www.threads.com/@letagentswork](https://www.threads.com/@letagentswork)
+- [https://bsky.app/profile/letagentswork.bsky.social](https://bsky.app/profile/letagentswork.bsky.social)
+
+---
+
+Source: https://letagentswork.github.io/guides/0002-cad/
+
+# Text-to-CAD with Claude Code
+Generate functional 3D printing parts using plain English and AI.
+
+## What You Need
+*   **Computer:** Mac, Linux, or Windows with WSL.
+*   **Node.js:** Installed on your system (Free — check via `node -v` in your terminal).
+*   **Claude Account:** Requires a Claude Pro subscription or Anthropic API credits (Paid).
+*   **OpenSCAD:** Free, open-source 3D modeling software ([Download here](https://openscad.org/)).
+*   **Claude Code:** Anthropic's official terminal tool (Free CLI tool, installed via npm).
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Install OpenSCAD
+Download and install OpenSCAD for your operating system. Leave it closed for now. Claude will handle the code.
+
+### Step 2: Install Claude Code
+Open your terminal and run the following command to install Claude Code globally:
+```bash
+npm install -g @anthropic-ai/claude-code
+```
+
+### Step 3: Launch and Authenticate
+Navigate to a folder where you want to save your project, then start Claude Code:
+```bash
+claude
+```
+Follow the on-screen prompts to log in with your Claude account and approve permissions.
+
+### Step 4: Write Your Prompt
+Tell Claude exactly what you want to build with precise dimensions in millimeters. 
+
+**Copy and paste this example prompt:**
+> "Create an OpenSCAD script for a small rectangular storage tray. Dimensions: 100mm long, 50mm wide, 30mm high. Wall thickness: 3mm. Add smooth rounded corners with a 5mm radius. Output only valid OpenSCAD code."
+
+### Step 5: Save the File
+Claude will generate the OpenSCAD code in your terminal. 
+1. Copy the code.
+2. Open OpenSCAD, paste the code into a new file, and save it as `part.scad`.
+3. Press **F6** to render the model, then **F7** to export it as an STL file.
+
+### Step 6: Print
+Import your new STL file straight into your 3D printer slicer (PrusaSlicer, Cura, etc.) and print.
+
+---
+
+## Common Mistakes & Fixes
+*   **Mistake:** Claude outputs conversational text mixed with code that OpenSCAD cannot read.
+    *   **Fix:** Reply in the terminal: *"Remove all conversational text. Output raw OpenSCAD code only."*
+*   **Mistake:** Dimensions are way too big or too small.
+    *   **Fix:** Always specify units (e.g., "in millimeters") in your prompt. OpenSCAD works in mm by default.
+*   **Mistake:** Command `claude` not found.
+    *   **Fix:** Ensure Node.js is installed correctly and restart your terminal.
+
+---
+
+Want more practical AI workflows for your daily work? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0003-print/
+
+# From One Sentence to 3D Print: The Complete Guide
+**Turn plain English into ready-to-print 3D models using free AI and developer tools.**
+
+---
+
+### What You Need
+*   **Claude Code:** Anthropic's new command-line tool. Requires an Anthropic API key (pay-per-use, usually fractions of a cent per prompt).
+*   **OpenSCAD:** Free, open-source software that turns code into 3D geometry. ([Download here](https://openscad.org/))
+*   **A 3D Printer Slicer:** Software like OrcaSlicer or PrusaSlicer to prepare your file. (Free)
+*   **Total Cost:** Free software, plus pennies in API usage.
+
+---
+
+### Step-by-Step Instructions
+
+#### 1. Install OpenSCAD
+Download and install OpenSCAD for your operating system. Open it once to make sure it runs.
+
+#### 2. Install Claude Code
+Open your terminal (Mac/Linux) or Command Prompt/PowerShell (Windows). Run the installation command provided in the [official Anthropic documentation](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview). Follow the prompts to log in with your Anthropic account and set up your API key.
+
+#### 3. Create a Project Folder
+Create a new folder on your computer named `3d-models`. Open your terminal, navigate into that folder using `cd path/to/3d-models`, and start Claude Code by typing `claude`.
+
+#### 4. Write Your Prompt
+In Claude Code, type a clear, descriptive sentence about what you want to build. 
+
+*   *Example prompt:* `Design a parametric cable clip for a 25mm desk edge, outputting valid OpenSCAD code to a file named part.scad.`
+
+#### 5. Generate and Save the Code
+Claude Code will write the OpenSCAD script directly into your project folder as `part.scad`. 
+
+#### 6. Render in OpenSCAD
+Open the generated `part.scad` file inside OpenSCAD. Press **F6** on your keyboard to fully render the geometry. 
+
+#### 7. Export Your STL
+Once rendered, go to **File > Export > Export as STL...** and save your file.
+
+#### 8. Slice and Print
+Import your new STL file into your 3D printer slicer, slice it, and send it to your printer.
+
+---
+
+### Common Mistakes & Fixes
+
+*   **"Command not found" when opening Claude Code:** 
+    *   *Fix:* Ensure Node.js is installed on your system, as Claude Code requires it to run. Restart your terminal after installing.
+*   **OpenSCAD shows a syntax error:** 
+    *   *Fix:* Copy the error message from OpenSCAD, paste it back into Claude Code, and ask: *"Fix this OpenSCAD syntax error."*
+*   **The part dimensions are way too big or small:** 
+    *   *Fix:* OpenSCAD works in millimeters by default. Tell Claude Code specific dimensions in your prompt, such as *"Make it exactly 50mm long."*
+
+---
+
+### Next Step
+Want more practical AI workflows that actually save you time? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0004-grade/
+
+# Claude Color Grade Guide
+Stop guessing contrast. Map your video's color grade using AI in under five minutes.
+
+## What You Need
+* **Claude (Free Tier):** Create an account at claude.ai. Cost: $0.
+* **Your Editing Software:** DaVinci Resolve, Premiere Pro, Final Cut, or CapCut. Cost: Depends on your current setup.
+* **A Reference Image:** A still frame, photo, or screenshot with a mood and color grade you want to copy. Cost: $0.
+
+## Step-by-Step Guide
+
+1. **Find your reference.** Grab a screenshot of a movie, photo, or video that has a look you love. Save it to your desktop.
+2. **Open Claude.** Head to claude.ai and start a new chat.
+3. **Upload your image.** Click the attachment icon and upload your reference image.
+4. **Copy and paste this prompt:**
+   > "Analyze this reference image. Break down the lighting, mood, and overall color palette. Give me specific RGB tone adjustments, shadow and highlight balance, and contrast notes so I can manually recreate this look in my video editor."
+5. **Review the output.** Claude will break down the color temperature, shadow tints, and highlight tones for you.
+6. **Apply to your timeline.** Open your editing software. Go to your color grading panel. Use Claude's breakdown to adjust your color wheels, curves, and white balance to match those exact tones. 
+
+## Common Mistakes & Fixes
+
+* **Mistake:** The grade looks too intense on your footage.
+  * **Fix:** Claude gives you a target, not a strict rule. Lower the opacity of your color layer or dial back the saturation by 20%.
+* **Mistake:** Claude's response is too vague about the numbers.
+  * **Fix:** Reply in the chat with: *"Give me specific numerical RGB ranges and hex codes for the shadows, midtones, and highlights in this image."*
+
+***
+
+Want more practical AI workflows that actually save you time? Follow @letagentswork.
+
+---
+
+Source: https://letagentswork.github.io/guides/0005-cert/
+
+# Level Up Your Resume with Free AI Certs
+**The Promise:** Add four recognized AI credentials to your LinkedIn in under three hours, for zero dollars.
+
+## What You Need
+* **Tools:** A standard web browser and a LinkedIn profile.
+* **Accounts:** Free accounts on Google Cloud Skills Boost, Microsoft Learn, DeepLearning.AI, and IBM SkillsBuild.
+* **Cost:** $0. Every program listed here is completely free to register, test, and finish.
+
+## Step-by-Step Guide
+
+1. **Claim your Google Generative AI Badge**
+   * Go to Google Cloud Skills Boost.
+   * Search for the "Introduction to Generative AI Learning Path".
+   * Watch the short video modules and pass the final quiz to unlock your verified digital badge.
+
+2. **Complete the Microsoft AI Learning Path**
+   * Head to Microsoft Learn.
+   * Search for "Get started with artificial intelligence".
+   * Complete the reading and video modules to learn basic AI concepts and practical tools.
+
+3. **Finish DeepLearning.AI Prompt Engineering**
+   * Visit DeepLearning.AI.
+   * Sign up for their practical short courses (like prompt engineering). 
+   * Complete the modules in their browser-based interface. No deep coding is required to grasp the framework.
+
+4. **Earn your IBM AI Fundamentals Credential**
+   * Log into IBM SkillsBuild.
+   * Search for "Artificial Intelligence Fundamentals".
+   * Finish the learning path and pass the assessment to receive your foundational badge.
+
+5. **Update Your Professional Profiles**
+   * Copy your digital badge links or download your certificates.
+   * Add them directly to the "Licenses & Certifications" section on your LinkedIn profile and your portfolio site.
+
+## Common Mistakes and Fixes
+
+* **Mistake:** Accidentally paying for a monthly subscription on third-party host sites.
+  * **Fix:** Look for the "Audit" button or use the direct free corporate portals like Google Cloud Skills Boost and Microsoft Learn. Check platform FAQs if you are prompted for payment.
+* **Mistake:** Finishing the course and forgetting to share the proof.
+  * **Fix:** Add your credentials to LinkedIn immediately. Clients love working with freelancers who show their technical knowledge right away.
+
+## Next Step
+Follow @letagentswork for more practical AI workflows that help you stand out and win better contracts.
+
+---
+
+Source: https://letagentswork.github.io/guides/0006-agent/
+
+# The Automated Instagram Content Agent
+Get 10 hours back every week without writing posts from scratch.
+
+---
+
+### What You Need
+
+* **Make.com Account:** Free tier (gives you 1,000 operations per month).
+* **Apify Account:** Free tier (provides free monthly credits to run web scrapers).
+* **OpenAI API Account:** Paid, but extremely cheap. Add $5 to your balance to get started (costs fractions of a cent per run).
+* **Google Sheets:** Free (to hold your content calendar for review).
+
+---
+
+### Step-by-Step Guide
+
+#### Step 1: Create your workflow in Make.com
+1. Log into your Make.com account and click **Create a new scenario**.
+2. Add a **Schedule by Make** module as your trigger. Set it to run once a day at your preferred time.
+
+#### Step 2: Scrape trending niche content
+1. Add an **Apify** module to your scenario and choose the "Run Actor" action.
+2. Select an Instagram scraper actor (like the Instagram Post Scraper).
+3. Input a competitor's profile URL or a niche hashtag as the target.
+4. Set the maximum number of posts to retrieve to 3 or 5 to save your scraping credits.
+
+#### Step 3: Generate captions with OpenAI
+1. Add the **OpenAI (Create a Completion)** module next.
+2. Connect your OpenAI API key.
+3. Select the `gpt-4o-mini` model for speed and low cost.
+4. Paste this exact prompt into the Messages field:
+   > **System:** You are an expert social media manager. Write an engaging, clear, and practical Instagram caption based on the following scraped post data. Match the tone of a confident builder. Include 3 relevant hashtags.
+   > **User:** Here is the scraped content: [Insert Text from Apify module here]
+
+#### Step 4: Save to your Content Calendar
+1. Add a **Google Sheets (Add a Row)** module as the final step.
+2. Connect your Google account and select a sheet with columns for: *Date*, *Status* (set default to "Needs Review"), *Draft Caption*, and *Source Link*.
+3. Map the OpenAI output text into the *Draft Caption* column and the scraped URL into the *Source Link* column.
+
+#### Step 5: Review and Publish
+1. Open your Google Sheet once a day.
+2. Read through the AI-generated drafts.
+3. Make any quick tweaks, copy the text into Instagram or your scheduler, and hit publish.
+
+---
+
+### Common Mistakes and Fixes
+
+* **Mistake:** OpenAI returns a "Quota Exceeded" error.
+  * **Fix:** You haven't added funds to your OpenAI API account yet. Log into OpenAI, go to Billing, and add a small prepaid balance (e.g., $5). ChatGPT Plus subscriptions do not cover API usage; they are billed separately.
+* **Mistake:** The Instagram scraper returns empty data.
+  * **Fix:** Instagram frequently updates its security. Check your Apify actor settings to ensure you are using an updated, community-tested scraper that supports proxies.
+
+---
+
+### Next Step
+Want to build more systems like this? Follow [@letagentswork](https://instagram.com) for practical automation guides every week.
+
+---
+
+Source: https://letagentswork.github.io/guides/0007-workflow/
+
+# The Midnight Booking Workflow
+Turn lost after-hours patient texts into confirmed appointments while you sleep.
+
+---
+
+### What You Need
+*   **n8n:** The automation platform. Use a self-hosted instance (free) or an n8n Cloud trial.
+*   **Twilio:** To receive and send patient text messages. (Pay-per-text, approx. $1–$2/month).
+*   **OpenAI API:** To power the AI agent that reads and replies. We use `gpt-4o-mini`. (Approx. $1–$3/month depending on volume).
+*   **Google Calendar:** To check your availability and book slots. (Free).
+
+**Total cost:** Under $5 a month.
+
+---
+
+### Step-by-Step Build Guide
+
+#### Step 1: Capture the Incoming Text
+1. Open n8n and create a new workflow.
+2. Add a **Twilio Trigger** node.
+3. Set the event to **Message Received**.
+4. Connect your Twilio account using your Account SID and Auth Token.
+5. Copy the webhook URL provided by n8n and paste it into your Twilio phone number configuration under "A message comes in".
+
+#### Step 2: Read Intent with OpenAI
+1. Add an **Advanced AI** node (OpenAI Chat Model) connected after the Twilio trigger.
+2. Set the Model to `gpt-4o-mini`.
+3. Paste this exact System Prompt:
+   > "You are a friendly, professional front-desk receptionist for a dental clinic. Your job is to read incoming patient texts, determine if they want to book an appointment, and ask for their preferred day if they haven't provided it."
+4. Pass the incoming Twilio message body as the user input.
+
+#### Step 3: Check Google Calendar Availability
+1. Add a **Google Calendar** node.
+2. Set the operation to **Get Many** (or use a Custom API tool if building an agentic loop).
+3. Connect your clinic's Google Calendar account.
+4. Filter events for the current week to pull open time blocks.
+
+#### Step 4: Send Available Slots Back to the Patient
+1. Add a second **OpenAI** formatting node to turn the raw calendar JSON into a clean, readable text message.
+   * *Prompt example:* "Take these available calendar slots [insert data] and format them into a short, friendly SMS list for the patient. Give them 3 options."
+2. Add a **Twilio** node set to **Send Message**.
+3. Map the phone number from the original trigger and the AI-formatted text as the message body.
+
+#### Step 5: Lock in the Appointment
+1. When the patient replies with their chosen number (e.g., "1 for Tuesday at 2 PM"), use an **If** node to route the response.
+2. Add a **Google Calendar** node set to **Create Event**.
+3. Map the patient's name, phone number, and selected time slot into the event details.
+4. Send a final confirmation text via Twilio: "You're all set for Tuesday at 2 PM. See you then!"
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** The AI books appointments in the wrong timezone.
+    *   **Fix:** Check your n8n workflow settings and ensure your Google Calendar account are set to the exact same local timezone (e.g., America/New_York).
+*   **Mistake:** Patients get stuck in an endless loop if they ask non-booking questions (like pricing).
+    *   **Fix:** Update your OpenAI system prompt to include an escape hatch: *"If the patient asks a complex clinical question, reply with: 'I can't answer that here, but our team will call you first thing in the morning!'"*
+
+---
+
+Want more practical builds like this? Follow **@letagentswork** for weekly automations that save time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0008-link/
+
+# The 20-Minute Client Onboarding System
+Automate your intake, database, and invoicing without writing a single line of code.
+
+## What You Need
+You do not need a budget for this. Every tool below has a generous free tier that easily covers starting out.
+
+*   **Tally (tally.so):** To build your intake form. (Free)
+*   **Google Sheets:** To store your client data. (Free)
+*   **Make (make.com):** To connect the apps together. (Free tier includes 1,000 operations per month).
+*   **Wave (waveapps.com):** To generate and send free invoices. (Free)
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Build your intake form in Tally
+1. Create a free account on Tally.
+2. Click **Create form** and start from scratch.
+3. Add the following questions:
+   * **Short Text:** "What is your full name?"
+   * **Email:** "What is your email address?"
+   * **Long Text:** "Describe your project and goals."
+4. Click **Publish** in the top right corner. Keep this tab open.
+
+### Step 2: Set up your Google Sheet
+1. Open Google Sheets and create a new spreadsheet named `Client Onboarding`.
+2. In Row 1, add these exact column headers:
+   * Column A: `Name`
+   * Column B: `Email`
+   * Column C: `Project Details`
+3. Leave this sheet open so Make can find it easily.
+
+### Step 3: Connect your apps in Make
+1. Create a free account on Make.
+2. Click **Create a new scenario**.
+3. **Add Module 1 (Trigger):** Search for **Tally**, and select **Watch Responses**. Connect your Tally account and select the form you just built.
+4. **Add Module 2 (Action):** Click the plus sign to add another module. Search for **Google Sheets**, and select **Add a Row**. 
+   * Connect your Google account.
+   * Select your `Client Onboarding` spreadsheet and worksheet.
+   * Map the Tally fields (`Name`, `Email`, `Project Details`) into their matching Google Sheet columns.
+5. **Add Module 3 (Action):** Click the plus sign again. Search for **Wave**, and select **Create an Invoice**.
+   * Connect your Wave account.
+   * Map the client's email and name from your Tally form.
+   * Set your default invoice items and pricing.
+6. Click **Run Once** in the bottom left to test it, then toggle the scenario switch to **ON**.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Your Make scenario fails immediately when someone submits the form.
+    *   **Fix:** You probably forgot to submit a test response through Tally *before* trying to map the fields in Make. Submit a real test response on your live Tally form first, then go back to Make and map the data.
+*   **Mistake:** Wave throws an error about missing customer information.
+    *   **Fix:** Wave requires a valid email address to create an invoice. Make sure your Tally email field is set to "Required."
+
+---
+
+Want more practical automation guides like this? Follow **@letagentswork** for weekly workflows that save you time.
