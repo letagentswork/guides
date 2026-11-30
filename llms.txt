@@ -1,0 +1,25 @@
+# Let Agents Work
+
+> Free step-by-step guides to AI agents and automation workflows for creators, freelancers and small businesses, by @letagentswork on Instagram and YouTube.
+
+Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one practical build per reel: the tools, the steps and what it costs.
+
+## Guides
+- [Turn text prompts into 3D printable CAD files](https://letagentswork.github.io/guides/0002-cad/): You can generate 3D parts from text now.
+- [Turn One Sentence Into A 3D Print With Claude Code](https://letagentswork.github.io/guides/0003-print/): You can edit anything inside your screenshot now 🤯
+- [Grade Videos Faster Using Claude AI](https://letagentswork.github.io/guides/0004-grade/): You can map your video color grade inside Claude.
+- [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/0005-cert/): Here are four free AI certifications to put on your resume right now.
+- [Automate Your Instagram Content with AI](https://letagentswork.github.io/guides/0006-agent/): You can automate your whole Instagram content workflow today without any coding skills.
+- [Automate Dental Bookings With AI and n8n](https://letagentswork.github.io/guides/0007-workflow/): Dentists don't have to miss after-hours patient calls anymore with this automation workflow.
+- [Automate Client Onboarding & Invoicing Free (Save 5 Hours)](https://letagentswork.github.io/guides/0008-link/): Stop wasting five hours every week on manual client onboarding tasks.
+
+## About
+- [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
+- [FAQ](https://letagentswork.github.io/guides/faq/): common questions about AI agents
+
+## Optional
+- [Full text for LLMs](https://letagentswork.github.io/guides/llms-full.txt)
+- [https://www.instagram.com/letagentswork/](https://www.instagram.com/letagentswork/)
+- [https://www.youtube.com/@letagentswork](https://www.youtube.com/@letagentswork)
+- [https://www.threads.com/@letagentswork](https://www.threads.com/@letagentswork)
+- [https://bsky.app/profile/letagentswork.bsky.social](https://bsky.app/profile/letagentswork.bsky.social)
