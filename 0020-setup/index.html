@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a Gym Website in 60 Seconds with AI · Let Agents Work</title>
+<meta name="description" content="Launch a live, mobile-ready site today — no code, no guesswork.">
+<meta property="og:title" content="Build a Gym Website in 60 Seconds with AI">
+<meta property="og:description" content="Launch a live, mobile-ready site today — no code, no guesswork.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://letagentswork.github.io/guides/0020-setup/">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://letagentswork.github.io/guides/0020-setup/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>:root{--paper:#F6F4EE;--ink:#0A0A0A;--pink:#FF3D7F;--mint:#3DFFB3;--muted:#5b5b57;--line:#0A0A0A1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.brand em{font:italic 400 23px "Instrument Serif",Georgia,serif;color:var(--pink)}
+.tag{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;white-space:nowrap}
+main.wrap{flex:1;width:100%;padding-top:28px;padding-bottom:8px}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:6px 0 18px}
+h1 em,.hero em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--pink)}
+h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.25}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p,ul,ol,blockquote,pre{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+blockquote{border-left:4px solid var(--pink);background:#fff;padding:12px 16px;border-radius:0 10px 10px 0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:#0A0A0A0d;padding:2px 5px;border-radius:5px}
+pre{background:var(--ink);color:#EDEDED;padding:14px 16px;border-radius:12px;overflow-x:auto;box-shadow:4px 4px 0 var(--mint)}
+pre code{background:none;padding:0;color:inherit;font-size:13.5px;line-height:1.55}
+hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.kicker{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.made{font:13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+footer{margin-top:28px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:30px;padding-bottom:34px;text-align:center}
+footer p{margin:0 0 14px;font-size:18px}
+footer em{font-family:"Instrument Serif",Georgia,serif;color:var(--pink);font-size:22px}
+.cta{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid var(--paper);box-shadow:4px 4px 0 var(--mint)}
+.cta:hover{color:var(--ink);transform:translate(-1px,-1px)}
+.hero{font-size:40px;line-height:1.08;letter-spacing:-.035em;margin:8px 0 10px}
+.lede{color:var(--muted);margin-bottom:26px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cards li{margin:0}
+.card{display:block;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.card:hover{color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.card b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.card span{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (min-width:720px){body{font-size:18px}h1{font-size:44px}.hero{font-size:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://letagentswork.github.io/guides/">Let Agents <em>Work</em></a><span class="tag">SETUP</span></div></header>
+<main class="wrap">
+<p class="kicker">Free guide</p><h1>Build a Gym Website in 60 Seconds with AI</h1>
+<p><strong>Launch a live, mobile-ready site today — no code, no guesswork.</strong></p><hr><h2>What You Need</h2><p>Tool / Account · Cost · Notes</p><p>Framer account · <strong>Free</strong> to start (Framer badge, <code>framer.app</code> subdomain) · Upgrade to <strong>Mini $5/mo</strong> or <strong>Basic $15/mo</strong> for custom domain &amp; no badge</p><p>Custom domain (optional) · ~$10–15/yr · Buy via Framer, Namecheap, Porkbun, etc.</p><p>Logo &amp; images · Free (your own) or ~$0–10 · Use Unsplash/Pexels for free photos; Canva for logo</p><p>Google account (for Analytics/Search Console) · Free · Recommended, not required</p><p><strong>Free tier covers:</strong> AI generation, up to 3 pages, CMS (50 items), publish to <code>yoursite.framer.app</code>. <strong>Check current pricing:</strong> https://framer.com/pricing/</p><hr><h2>Step-by-Step (Non-Coder Friendly)</h2><ol><li><strong>Sign up</strong> at https://framer.com → "Start for free" → use email or Google.</li><li><strong>Create new project</strong> → click <strong>"Start with AI"</strong> (top right).</li><li><strong>Paste this prompt exactly:</strong></li></ol><pre><code>Modern gym website with hero section, class schedule, trainer bios, membership signup form, and contact page. Clean, energetic, mobile-first. Brand colors: dark charcoal, electric lime, white.</code></pre><ol><li><strong>Wait ~30 seconds.</strong> Framer generates 4–5 pages with copy, layout, and a color palette.</li><li><strong>Pick a color scheme</strong> → click the palette icon (top bar) → choose one or click "Customize" to set your hex codes (e.g., <code>#1A1A1A</code>, <code>#BFFF00</code>, <code>#FFFFFF</code>).</li><li><strong>Edit text</strong> → click any heading/paragraph → type your gym name, address, class times, pricing.</li><li><strong>Upload logo</strong> → drag your SVG/PNG into the header placeholder → set width to <code>auto</code>, height <code>40px</code>.</li><li><strong>Swap images</strong> → click placeholder → "Replace" → upload your photos or search Unsplash inside Framer.</li><li><strong>Add membership form</strong> → the AI likely included a Form block. Click it → set <strong>Form action</strong> to your email or connect to <strong>Make/Zapier</strong> later.</li><li><strong>Preview mobile</strong> → click the phone icon (top bar) → fix any overflow or tiny tap targets.</li><li><strong>Publish</strong> → click <strong>Publish</strong> (top right) → choose <code>yoursite.framer.app</code> (free) or connect custom domain (requires paid plan).</li><li><strong>(Optional) Connect domain</strong> → Settings → Domains → "Add custom domain" → follow DNS instructions. DNS propagates in 5–60 min.</li></ol><hr><h2>Common Mistakes &amp; Fixes</h2><p>Mistake · Fix</p><p>Site looks broken on phone · Use mobile preview <em>while</em> editing. Set container width to <code>100%</code>, avoid fixed pixel widths.</p><p>Form doesn’t send emails · Framer forms only email you on paid plans. Free: use <strong>Formspree.io</strong> (free tier) or <strong>Netlify Forms</strong> — paste their endpoint in Form action.</p><p>Logo blurry · Export as <strong>SVG</strong> or 2× PNG (min 800px wide).</p><p>Colors feel off · Stick to 2 brand colors + white/black. Use contrast checker: https://webaim.org/resources/contrastchecker/</p><p>Forgot SEO basics · Page Settings → SEO → add title (≤60 chars), description (≤160 chars), OG image (1200×630).</p><p>Domain shows "Not secure" · Wait for SSL (auto, up to 1 hr). Force HTTPS in Framer Settings → Domains.</p><hr><h2>Next Step</h2><p>Follow <strong>@letagentswork</strong> for more 60-second AI builds — websites, automations, agents.</p>
+<form class="nl-signup" action="https://app.kit.com/forms/10262190/subscriptions" method="post" style="margin:32px 0;padding:20px;border:3px solid #0A0A0A;border-radius:16px;background:#F6F4EE;box-shadow:6px 6px 0 #0A0A0A"><p style="margin:0 0 6px;font-weight:700;font-size:1.2em">Best AI agents this week, every Friday</p><p style="margin:0 0 12px">One short email: the agents and workflows we built, with the free guides. No spam.</p><input type="email" name="email_address" required placeholder="you@email.com" aria-label="Email address" style="padding:12px;border:2px solid #0A0A0A;border-radius:10px;width:min(100%,320px);font:inherit"><input type="hidden" name="fields[source]" value="guide"><button type="submit" style="margin-left:8px;padding:12px 18px;border:2px solid #0A0A0A;border-radius:10px;background:#3DFFB3;font-weight:700;font:inherit;cursor:pointer">Subscribe</button></form><p class="community-join" style="margin:16px 0;padding:14px 18px;border:2px solid #0A0A0A;border-radius:12px;background:#FFFFFF">Building agents too? Ask questions and get new builds first in <a href="https://t.me/agentlab_letagentswork" style="color:#0A0A0A;font-weight:700">Agent Lab on Telegram</a> (free).</p>
+<aside class="offdefault" style="margin:34px 0 8px;padding:20px 22px;border:3px solid #0A0A0A;border-radius:16px;background:#0A0A0A;color:#F6F4EE;box-shadow:6px 6px 0 #3DFFB3;font-family:'Space Grotesk',system-ui,sans-serif"><p style="margin:0 0 6px;font:500 12px 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3DFFB3">Built by Offdefault</p><p style="margin:0 0 14px;font-size:20px;font-weight:700;line-height:1.3">Want this agent for your business? <em style="font:italic 400 23px 'Instrument Serif',Georgia,serif;color:#FF3D7F">We build it for you.</em></p><a href="https://www.offdefault.in?utm_source=instagram&amp;utm_medium=guide&amp;utm_campaign=guide_20" style="display:inline-block;padding:11px 18px;border:3px solid #F6F4EE;border-radius:12px;background:#3DFFB3;color:#0A0A0A;font-weight:700;text-decoration:none">Done-for-your-business &rarr;</a></aside>
+<p class="made">Made by Let Agents Work — follow @letagentswork<br>From the reel: Build a Gym Website in 60 Seconds with AI</p>
+</main>
+<footer><div class="wrap">
+<p>You rest. <em>Your AI agents work.</em></p>
+<a class="cta" href="https://www.instagram.com/letagentswork/">Follow @letagentswork</a>
+</div></footer>
+</body>
+</html>
