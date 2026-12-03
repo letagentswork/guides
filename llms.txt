@@ -21,6 +21,7 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [We Built This: Paws & Pals Grooming Site](https://letagentswork.github.io/guides/0019-guide/): We've just built a complete pet grooming website to launch your local business today.
 - [Build a Gym Website in 60 Seconds with AI](https://letagentswork.github.io/guides/0020-setup/): Build a Gym Website in 60 Seconds with AI
 - [Grade Creator Footage Faster with Claude AI](https://letagentswork.github.io/guides/0021-workflow/): Solo creators waste hours reviewing raw video footage frame by frame every single week.
+- [Grade Creator Videos Faster with Claude AI](https://letagentswork.github.io/guides/0023-steps/): You spending five hours a week just matching color moods across your videos?
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
