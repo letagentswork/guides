@@ -12,6 +12,15 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automate Your Instagram Content with AI](https://letagentswork.github.io/guides/0006-agent/): You can automate your whole Instagram content workflow today without any coding skills.
 - [Automate Dental Bookings With AI and n8n](https://letagentswork.github.io/guides/0007-workflow/): Dentists don't have to miss after-hours patient calls anymore with this automation workflow.
 - [Automate Client Onboarding & Invoicing Free (Save 5 Hours)](https://letagentswork.github.io/guides/0008-link/): Stop wasting five hours every week on manual client onboarding tasks.
+- [Cancel ElevenLabs: Free Open-Source Voice Cloning & Dubbing](https://letagentswork.github.io/guides/0010-setup/): Stop paying ninety-nine dollars a month for your current voice tool.
+- [24/7 Viral Content Factory](https://letagentswork.github.io/guides/0011-workflow/): Now you can run a content factory 24 hours a day
+- [Stop Claude Code Rate Limits With Multi-Model Fallbacks](https://letagentswork.github.io/guides/0012-setup/): Hitting rate limits in Claude Code quietly costs solo founders.
+- [Automate Any Website With This Free Open Source Browser Agent Repo](https://letagentswork.github.io/guides/0014-repo/): You can automate repetitive browser tasks with this free open source repository right now.
+- [Stop paying for Zapier use this free GitHub repo instead](https://letagentswork.github.io/guides/0015-repo/): Paying monthly for automation software has hidden financial costs.
+- [How a Bike Shop Runs on AI Booking Agents](https://letagentswork.github.io/guides/0016-guide/): Four AI booking agents run your shop schedule so you don't have to do it manually.
+- [We Built This: Paws & Pals Grooming Site](https://letagentswork.github.io/guides/0019-guide/): We've just built a complete pet grooming website to launch your local business today.
+- [Build a Gym Website in 60 Seconds with AI](https://letagentswork.github.io/guides/0020-setup/): Build a Gym Website in 60 Seconds with AI
+- [Grade Creator Footage Faster with Claude AI](https://letagentswork.github.io/guides/0021-workflow/): Solo creators waste hours reviewing raw video footage frame by frame every single week.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
