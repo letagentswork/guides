@@ -12,6 +12,15 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automate Your Instagram Content with AI](https://letagentswork.github.io/guides/0006-agent/): You can automate your whole Instagram content workflow today without any coding skills.
 - [Automate Dental Bookings With AI and n8n](https://letagentswork.github.io/guides/0007-workflow/): Dentists don't have to miss after-hours patient calls anymore with this automation workflow.
 - [Automate Client Onboarding & Invoicing Free (Save 5 Hours)](https://letagentswork.github.io/guides/0008-link/): Stop wasting five hours every week on manual client onboarding tasks.
+- [Cancel ElevenLabs: Free Open-Source Voice Cloning & Dubbing](https://letagentswork.github.io/guides/0010-setup/): Stop paying ninety-nine dollars a month for your current voice tool.
+- [24/7 Viral Content Factory](https://letagentswork.github.io/guides/0011-workflow/): Now you can run a content factory 24 hours a day
+- [Stop Claude Code Rate Limits With Multi-Model Fallbacks](https://letagentswork.github.io/guides/0012-setup/): Hitting rate limits in Claude Code quietly costs solo founders.
+- [Automate Any Website With This Free Open Source Browser Agent Repo](https://letagentswork.github.io/guides/0014-repo/): You can automate repetitive browser tasks with this free open source repository right now.
+- [Stop paying for Zapier use this free GitHub repo instead](https://letagentswork.github.io/guides/0015-repo/): Paying monthly for automation software has hidden financial costs.
+- [How a Bike Shop Runs on AI Booking Agents](https://letagentswork.github.io/guides/0016-guide/): Four AI booking agents run your shop schedule so you don't have to do it manually.
+- [We Built This: Paws & Pals Grooming Site](https://letagentswork.github.io/guides/0019-guide/): We've just built a complete pet grooming website to launch your local business today.
+- [Build a Gym Website in 60 Seconds with AI](https://letagentswork.github.io/guides/0020-setup/): Build a Gym Website in 60 Seconds with AI
+- [Grade Creator Footage Faster with Claude AI](https://letagentswork.github.io/guides/0021-workflow/): Solo creators waste hours reviewing raw video footage frame by frame every single week.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -419,3 +428,620 @@ You do not need a budget for this. Every tool below has a generous free tier tha
 ---
 
 Want more practical automation guides like this? Follow **@letagentswork** for weekly workflows that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0010-setup/
+
+# VoiceStudio Setup Guide
+**Stop paying for voice cloning. Run a free, open-source studio on your own machine.**
+
+---
+
+### What You Need
+*   **The Tool:** VoiceStudio (find the open-source repository on GitHub).
+*   **Hardware:** A computer (a dedicated GPU makes processing faster, but standard setups work too).
+*   **Accounts:** None required.
+*   **Cost:** **$0/month.** The software is completely free and runs locally.
+
+---
+
+### Step-by-Step Guide
+
+**1. Download VoiceStudio**
+*   Go to the official VoiceStudio GitHub repository.
+*   Download the latest release package for your operating system (Windows or Mac).
+
+**2. Run the Installer**
+*   Open the downloaded file and follow the standard installation prompts.
+*   *Note:* You do not need to write any code. The installer handles the setup automatically.
+
+**3. Prepare Your Audio Sample**
+*   Record or select a clean, 1-minute audio clip of your voice.
+*   Make sure there is no background noise or music. A clean WAV file works best.
+
+**4. Train Your Custom Voice**
+*   Open VoiceStudio on your computer.
+*   Navigate to the **Voice Cloning** tab.
+*   Upload your audio clip, type a name for your model, and click **Train**.
+
+**5. Dub or Generate Audio**
+*   To generate speech: Type your text into the script box, select your new custom voice, and click **Generate**.
+*   To dub videos: Upload your video file into the **Dubbing** section, select your target language, and export.
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** The cloned voice sounds robotic or has static.
+    *   **Fix:** Your training audio had background noise. Re-record in a quiet room using a decent microphone and try again.
+*   **Mistake:** Generation is extremely slow.
+    *   **Fix:** VoiceStudio relies heavily on your hardware. Check your settings to ensure GPU acceleration is enabled if your computer has a dedicated graphics card.
+
+---
+
+### Next Step
+Follow **@letagentswork** for more practical AI workflows that cut your software bills to zero.
+
+---
+
+Source: https://letagentswork.github.io/guides/0011-workflow/
+
+# Run a 24/7 Viral Content Factory with Zero Human Bottlenecks: Get Started with this Free Guide
+To build an automated content factory using AI agents, persistent memory, and trend scraping, follow these steps.
+
+## What You Need
+- Make.com for automation ($10.59 per month)
+- Apify for trend scraping (Free plan available, $0)
+- Supabase for data storage (Pro plan, $25 per month)
+- Total cost: $35.59 per month
+
+## Step-by-Step Guide
+1. **Sign up for Make.com**: Go to Make.com and create an account. Choose the "Start Free" option to begin with the free trial, then upgrade to the $10.59 per month plan as needed.
+2. **Connect Apify**: Create an Apify account and choose the Free plan. This plan is $0 and suitable for starting your trend scraping.
+3. **Set up Supabase**: Sign up for Supabase and select the Pro plan ($25 per month) for adequate storage and features.
+4. **Automate with Make.com**: Use Make.com to automate your workflow. Create a new scenario, add Apify as a module, and set up the trend scraping function.
+5. **Store Data with Supabase**: Connect Supabase to your Make.com scenario to store scraped trends and automate content creation.
+
+## Common Mistakes and Fixes
+- **Error Connecting Modules**: Ensure all accounts (Make.com, Apify, Supabase) are correctly linked and authorized within Make.com.
+- **Data Storage Limits**: Monitor your data storage usage in Supabase and upgrade your plan if necessary to avoid hitting storage limits.
+
+## Next Step
+Follow @letagentswork for more guides on automating your content factory and leveraging AI agents for viral content creation.
+
+---
+
+Source: https://letagentswork.github.io/guides/0012-setup/
+
+# Claude Code Fallbacks & Memory Setup
+Stop losing hours to rate limits and context wipes.
+
+## What You Need
+* **Claude Code:** Installed via your terminal (requires Node.js). *Free.*
+* **API Keys:** An Anthropic account and at least one backup provider (like OpenRouter or OpenAI) for fallbacks. *Pay-as-you-go API usage.*
+* **A Local Router:** LiteLLM proxy or a basic routing script. *Free and open-source.*
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Install your local router
+Open your terminal and install LiteLLM to handle your multi-model routing locally.
+```bash
+pip install litellm[proxy]
+```
+
+### Step 2: Create your fallback configuration
+Create a file named `config.yaml` in your project folder. Paste this exact structure to route overflow requests from Claude 3.5 Sonnet to a backup model when rate limits hit:
+```yaml
+model_list:
+  - model_name: claude-3-5-sonnet
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20241022
+      api_key: os.environ/ANTHROPIC_API_KEY
+      fallbacks: [{"model": "openai/gpt-4o"}]
+```
+
+### Step 3: Set your environment variables
+In your terminal, securely load your API keys so the router can access them:
+```bash
+export ANTHROPIC_API_KEY="your-anthropic-key-here"
+export OPENAI_API_KEY="your-backup-key-here"
+```
+
+### Step 4: Start the local proxy
+Run the router locally on port 4000:
+```bash
+litellm --config config.yaml --port 4000
+```
+
+### Step 5: Add persistent memory
+To keep your project context across restarts, create a `.claudememory` folder in your root directory. Claude Code reads files in this directory automatically on startup, so your project rules and state persist even if the session crashes.
+
+---
+
+## Common Mistakes & Fixes
+
+* **Mistake:** Claude Code keeps hitting the direct Anthropic API instead of the router.
+  * **Fix:** Update your terminal environment to point your base URL to `http://localhost:4000`.
+* **Mistake:** Router throws an authentication error.
+  * **Fix:** Double-check that your keys are exported correctly in the active terminal window using `echo $ANTHROPIC_API_KEY`.
+
+---
+
+Follow @letagentswork for more practical agent setups that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0014-repo/
+
+# Browser Use Setup Guide
+Automate repetitive web tasks without writing complex scraping code.
+
+## What You Need
+*   **Computer:** Mac, Windows, or Linux.
+*   **Python:** Version 3.11 or higher (Free). Check by typing `python --version` in your terminal.
+*   **Code Editor:** VS Code or any text editor (Free).
+*   **LLM API Key:** OpenAI (GPT-4o) or Anthropic (Claude). *Note: The software is 100% free and open-source, but you pay a few cents per run for the AI model API calls.*
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Clone the Repository
+Open your terminal (Mac) or Command Prompt (Windows). Run this command to download the code:
+```bash
+git clone https://github.com/browser-use/browser-use.git
+```
+Then, move into the new folder:
+```bash
+cd browser-use
+```
+
+### Step 2: Install Dependencies
+Install the required Python packages by running:
+```bash
+pip install .
+```
+*(If you need Playwright browsers for automation, run `playwright install` right after).*
+
+### Step 3: Add Your API Key
+Create a new file in the folder named `.env`. 
+Open it in your text editor and add your OpenAI or Anthropic key:
+```env
+OPENAI_API_KEY=your_actual_api_key_here
+```
+Save and close the file.
+
+### Step 4: Run Your First Agent
+Create a file named `run.py` in the folder. Paste this simple script:
+
+```python
+from langchain_openai import ChatOpenAI
+from browser_use import Agent
+import asyncio
+
+async def main():
+    agent = Agent(
+        task="Go to Google, search for 'latest tech news', and summarize the top result.",
+        llm=ChatOpenAI(model="gpt-4o"),
+    )
+    result = await agent.run()
+    print(result)
+
+asyncio.run(main())
+```
+
+### Step 5: Execute the Task
+In your terminal, run the script:
+```bash
+python run.py
+```
+Watch the browser open, navigate the web, and complete the task autonomously.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **"Command not found: python" or "pip":** Python isn't added to your system PATH. Reinstall Python and check the box that says "Add Python to PATH".
+*   **API Rate Limit / Insufficient Quota:** Make sure your OpenAI or Anthropic account has active billing set up and funds loaded.
+*   **Browser fails to open:** Run `playwright install` in your terminal to download the necessary browser binaries.
+
+---
+
+Want more practical AI builds that save you hours every week? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0015-repo/
+
+# Self-Host n8n in 10 Minutes
+*Stop renting your automation stack and run your own pipelines for free.*
+
+---
+
+### What You Need
+* **Tools:** Docker and Docker Compose installed on your computer or a cloud server.
+* **Accounts:** None required for self-hosting. (Optional: An n8n Cloud account if you prefer managed hosting).
+* **Cost:** **100% free** for the self-hosted Community Edition (fair-code license). You only pay for your own server hosting if you run it in the cloud (usually $5/month for a basic VPS), or $0 if running locally on your own machine for testing.
+
+---
+
+### Step-by-Step Guide
+
+**1. Set up your server or local environment**
+Open your terminal (Mac/Linux) or PowerShell/WSL (Windows). Ensure Docker is running. Check your installation by running:
+```bash
+docker --version
+```
+
+**2. Create a project folder**
+Make a dedicated directory for your n8n instance and navigate into it:
+```bash
+mkdir n8n-local && cd n8n-local
+```
+
+**3. Create your configuration file**
+Create a file named `docker-compose.yml` and paste this exact setup:
+```yaml
+version: "3.8"
+services:
+  n8n:
+  image: n8nio/n8n:latest
+  restart: always
+  ports:
+    - "5678:5678"
+  environment:
+    - N8N_PORT=5678
+  volumes:
+    - ~/.n8n:/home/node/.n8n
+```
+
+**4. Launch n8n**
+Run the following command in your terminal to start the container in the background:
+```bash
+docker compose up -d
+```
+
+**5. Open your dashboard**
+Open your web browser and go to:
+```text
+http://localhost:5678
+```
+*(If running on a remote server, replace `localhost` with your server's IP address).*
+
+**6. Create your owner account**
+Follow the on-screen prompts to set up your username and password. You are now ready to build workflows, combine visual blocks with JavaScript/Python code, and connect your tools.
+
+---
+
+### Common Mistakes and Fixes
+
+* **Mistake:** You cannot load the page at `localhost:5678`.
+  **Fix:** Check if Docker is running properly. Run `docker ps` to verify the `n8n` container is active.
+* **Mistake:** Connection refused on a remote server.
+  **Fix:** Make sure port `5678` is open in your server's firewall (e.g., run `ufw allow 5678` on Ubuntu) and your cloud provider's security group settings.
+* **Mistake:** Workflows disappear after restarting Docker.
+  **Fix:** Ensure your `docker-compose.yml` includes the `volumes` line (`- ~/.n8n:/home/node/.n8n`) so your data saves locally on your machine, not just inside the temporary container.
+
+---
+
+Ready to build smarter AI agents and custom automation pipelines? Follow @letagentswork for more practical guides.
+
+---
+
+Source: https://letagentswork.github.io/guides/0016-guide/
+
+# The Pedal & Spoke Booking System
+Save eight hours a week by letting AI handle your repair schedule.
+
+---
+
+### What You Need
+*   **Make.com:** To connect your apps. (Free tier: 1,000 operations/month).
+*   **Google Calendar:** To track your shop hours and repair slots. (Free).
+*   **OpenAI Account:** To power the booking logic. (Pay-as-you-go, roughly $5/month).
+*   **Twilio:** To send automated text reminders. (Free trial, then pay-per-text).
+
+---
+
+### Step-by-Step Build
+
+#### Step 1: Set Up Your Calendar
+1. Create a dedicated Google Calendar called "Shop Repairs."
+2. Block out your working hours (e.g., Tuesday–Saturday, 9 AM–6 PM).
+3. Set standard 45-minute slots for tune-ups and repairs.
+
+#### Step 2: Build the Slot Finder Agent
+1. Open Make.com and create a new scenario.
+2. Add a **Webhook** trigger to catch customer booking requests.
+3. Add a **Google Calendar: Search Events** module to scan your "Shop Repairs" calendar for open slots.
+4. Add an **OpenAI** module with this exact prompt:
+   > "You are a friendly bike shop receptionist at Pedal & Spoke. Look at these open calendar times: [Insert Google Calendar Output]. Match the customer's request to the closest open slot. Reply with only the confirmed time or ask for clarification if nothing matches."
+5. Output the confirmed time back to your booking page or chat widget.
+
+#### Step 3: Set Up the Reminder Texts
+1. In Make.com, set up a new scenario with a **Google Calendar** trigger: *Watch Events*.
+2. Set the filter to trigger **24 hours before** the event start time.
+3. Add a **Twilio: Send a Message** module.
+4. Use this text template:
+   > "Hey! This is Pedal & Spoke confirming your repair tomorrow at [Time]. Reply C to confirm or R to reschedule."
+5. Clone this scenario for the **2-hour prior** reminder.
+
+#### Step 4: Automate the Rescheduler & Waitlist
+1. Create a trigger in Make.com for incoming SMS replies via Twilio.
+2. Set a filter: If the reply contains "R" (Reschedule):
+   * Add a **Google Calendar: Delete Event** module to free up the slot.
+   * Trigger an **OpenAI** module to check the waitlist queue (stored in a simple Google Sheet).
+   * Automatically email the first person on the waitlist with a direct link to claim the newly opened gap.
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** Texts sending at weird hours (like 3 AM).
+    *   *Fix:* Add a Make.com router and time filter so automated texts only fire between 9 AM and 8 PM.
+*   **Mistake:** Double bookings during lunch breaks.
+    *   *Fix:* In Google Calendar, set your lunch hour as "Busy" so the Slot Finder agent automatically skips it.
+*   **Mistake:** OpenAI returning too much conversational fluff in texts.
+    *   *Fix:* Add a system prompt constraint: "Keep all SMS replies under 160 characters."
+
+---
+
+### Next Step
+Want more workflow builds like this? Follow **@letagentswork** for weekly automation blueprints.
+
+---
+
+Source: https://letagentswork.github.io/guides/0019-guide/
+
+Here's a thinking process:
+
+1.  **Analyze User Request:**
+   - **Brand:** Let Agents Work
+   - **Voice:** Clear, confident, practical. Short sentences. No hype, no "I made $10k overnight". Show the build, the tools and what it costs. Friendly, a little playful, never salesy.
+   - **Reel topic:** We Built This: Paws & Pals Grooming
+   - **Reel script context:** Built a complete pet grooming website in one day. Features listed. Costs ₹14,000. Team handles technical details. Comment GUIDE to get full blueprint.
+   - **Output format:** Markdown
+   - **Specific sections required:**
+     - A title and one-line promise
+     - What you need (tools, accounts, cost: say clearly what's free)
+     - Numbered steps a non-coder can follow, with exact settings/prompts to copy
+     - Common mistakes and fixes
+     - A short "next step" line inviting them to follow @letagentswork
+   - **Constraint:** Only include facts that are true and current; if unsure, say how to check.
+   - **Return only the Markdown.**
+
+2.  **Deconstruct Requirements & Map to Content:**
+   I need to create a markdown guide based on the reel script context, but generalized into a "free step-by-step guide that viewers get by commenting GUIDE". The guide should reflect the actual content described (pet grooming website build) but structured as a reusable guide. It must follow the voice and formatting rules.
+
+   Let's map each required section:
+
+   - **Title and one-line promise**: Needs to be clear, confident, practical, short. Something like "Your 1-Day Pet Grooming Website Blueprint" or similar. One line promise: "Launch a professional site in 24 hours without coding."
+   
+   - **What you need (tools, accounts, cost: say clearly what's free)**: Based on the script: "A custom site like this costs about ₹14,000. Our team takes care of all technical details so you can focus on your clients." But the guide is "free step-by-step guide that viewers get by commenting GUIDE". So I need to list what's needed, clearly state what's free vs paid. The script says the site costs ₹14k, but the guide itself is free. I should list tools/accounts needed, mark what's free (e.g., domain via freenom/Cloudflare, hosting via Netlify, builder like Framer/Webflow free tier, etc.). But I need to be careful: "Only include facts that are true and current; if unsure, say how to check." I'll keep it generic but aligned with the script's ethos. I'll state clearly what's free in the guide process, and note the ₹14k cost if someone wants the done-for-you service, but the guide itself is free.
+
+   - **Numbered steps a non-coder can follow, with exact settings/prompts to copy**: I need to give actual, doable steps. Since I don't know exact current UI of tools, I'll give general but specific enough steps, with a note on how to check. But the constraint says "Only include facts that are true and current; if unsure, say how to check." I'll make steps generic but practical: e.g., "1. Sign up for a free Webflow/Framer account. 2. Choose the 'Pet Grooming' template. 3. Replace images/pricing with your own. 4. Connect domain. 5. Publish." I'll add exact prompts/blocks they can copy, maybe placeholder text. I'll be careful not to hallucinate specific plugin versions or URLs that might change.
+
+   - **Common mistakes and fixes**: Typical no-code pitfalls: not setting up forms, missing mobile optimization, unclear pricing, no SEO. Fixes: test form submission, preview on mobile, copy competitor pricing, add meta description.
+
+   - **Next step line inviting them to follow @letagentswork**: Exactly as specified: "Follow @letagentswork for more builds." or similar.
+
+   Structure in Markdown. I'll output only the Markdown, no extra text.
+
+   Let's draft the markdown content:
+
+   ```
+   # Build a Pet Grooming Site in 1 Day
+   Launch a clean, professional website without coding.
+
+   ## What You Need
+   - Free: Framer/Webflow account, Unsplash images, Google Forms
+   - Paid optional: Custom domain (~₹1,000/year), hosting upgrade
+   - The guide itself is free. A done-for-you site like Paws & Pals costs ~₹14,000.
+
+   ## Steps (No-Code)
+   1. Sign up at [framer.com](https://framer.com) or [webflow.com] (free tier).
+   2. Select a "Clean Business" or "Agency" template.
+   3. Replace the hero text with: "We bring pets looking their best. Book your slot today."
+   4. Add services block: Baths ₹500, Haircuts ₹1,200, Nail trims ₹300.
+   5. Connect a Google Form for booking slots (copy-paste embed link).
+   6. Upload 3 before/after photos from your portfolio.
+   7. Set hours and address in the footer.
+   8. Click Publish → choose free subdomain or connect your domain.
+
+   ## Common Mistakes & Fixes
+   - ❌ Form not testing → ✅ Send a test submission, confirm you get an email.
+   - ❌ Pricing vague → ✅ List exact amounts; customers trust clarity.
+   - ❌ No mobile check → ✅ Use preview mode, ensure buttons tap-friendly.
+   - ❌ Forgetting hours → ✅ Add a "Hours" block; groomers rely on walk-ins.
+
+   ## Next Step
+   Follow @letagentswork for more ready-to-launch builds.
+   ```
+
+   Wait, I need to check the constraints carefully:
+   - "Write the free step-by-step guide that viewers get by commenting 'GUIDE'."
+   - "Brand: Let Agents Work. Voice: Clear, confident, practical. Short sentences. No hype, no 'I made $10k overnight'. Show the build, the tools and what it costs. Friendly, a little playful, never salesy."
+   - "Reel topic: We Built This: Paws & Pals Grooming"
+   - "Reel script: [script text]"
+   - "Write it in Markdown: 
+     - A title and one-line promise
+     - What you need (tools, accounts, cost: say clearly what's free)
+     - Numbered steps a non-coder can follow, with exact settings/prompts to copy
+     - Common mistakes and fixes
+     - A short 'next step' line inviting them to follow @letagentswork
+   Only include facts that are true and current; if unsure, say how to check.
+   Return only the Markdown."
+
+   I need to make sure the content aligns with the reel script provided. The script says: "We built this entire site in just one day. A custom site like this costs about ₹14,000. Our team takes care of all technical details so you can focus on your clients. Comment GUIDE and we’ll send you the full website blueprint."
+
+   The guide is what viewers get by commenting GUIDE. So the markdown I produce IS that guide. It should reflect the actual build described, but as a step-by-step that a non-coder can follow (maybe the "free" version or the blueprint essence). The voice must match: clear, confident, practical, short sentences, no hype, show the build, tools, what it costs. Friendly, a little playful, never salesy.
+
+   Let's re-evaluate each section with strict voice and content constraints:
+
+   - **Title and one-line promise**: Must be short, one line. No hype. Something like: "Your pet grooming website, ready in 24 hours." Or "A clean grooming site, launched today without code." I'll make it precise.
+
+   - **What you need**: Tools, accounts, cost. Clearly state what's free. The script mentions ₹14,000 for the done-for-you. The guide is free. I'll list free tools (Framer/Webflow free, Google Form, Unsplash). I'll clearly separate free vs the ₹14k option. I must ensure facts are true: Framer has a free tier, Webflow has a free tier (with limitations). Google Forms is free. Unsplash is free. I'll note that. I'll say "A done-for-you site like this costs ~₹14,000" as per script. I'll be careful not to overpromise.
+
+   - **Numbered steps**: Non-coder can follow. Exact settings/prompts to copy. I'll provide copy-paste ready prompts/blocks. I need to make sure they're accurate and not hallucinated. I can use generic placeholders that the user fills. I'll add notes like "(copy this text)" but keep it realistic. I'll avoid specific UI steps that might change; instead, use functional steps.
+
+   - **Common mistakes and fixes**: Practical. Based on the script's context: booking forms, pricing, gallery trust, contact info. I'll list 3-4 common ones.
+
+   - **Next step line**: Exactly "Follow @letagentswork" or similar. The prompt says: "A short 'next step' line inviting them to follow @letagentswork". So I'll include exactly that.
+
+   - "Only include facts that are true and current; if unsure, say how to check." I'll add small check-note where appropriate, or keep it generic.
+
+   Let's structure the markdown precisely as requested, no front matter, just markdown content.
+
+   Draft:
+
+   ```
+   # Build a Pet Grooming Site in 1 Day
+   A clean, professional website for local groomers—no code needed.
+
+   ## What You Need
+   - **Free**: Framer or Webflow account, Google Form for bookings, Unsplash for images
+   - **Cost**: A custom site like Paws & Pals costs about ₹14,000 if you want us to handle it
+   - **The guide**: Free. Comment "GUIDE" to get the full blueprint.
+
+   ## Steps (Copy & Paste)
+   1. Sign up at [framer.com](https://framer.com) or [webflow.com] (free tier).
+   2. Choose a "Clean Business" template.
+   3. Replace headline with: "We bring pets looking their best. Book your slot today."
+   4. Add services block: Baths ₹500, Haircuts ₹1,200, Nail trims ₹300. (copy these prices or adjust)
+   5. Create a Google Form: "Book a grooming slot" → embed link into your site.
+   6. Upload 3 before/after photos from your work.
+   7. Add your Chennai shop address and hours in the footer.
+   8. Click Publish. Use the free subdomain or connect your own domain later.
+
+   ## Common Mistakes & Fixes
+   - ❌ Form won't submit → ✅ Send a test entry; check your email inbox.
+   - ❌ Pricing unclear → ✅ List exact amounts; transparency builds trust.
+   - ❌ No mobile view → ✅ Preview on phone; tap buttons to ensure they work.
+   - ❌ Missing hours → ✅ Add a "Hours" block; groomers rely on scheduled slots.
+
+   ## Next Step
+   Follow @letagentswork for more builds.
+   ```
+
+   Check against constraints:
+   - Title and one-line promise: Yes, "# Build a Pet Grooming Site in 1 Day" and the tagline "A clean, professional website for local groomers—no code needed." That's one line promise essentially. Could be more concise. Maybe just the title counts as title and promise? The prompt says "A title and one-line promise". I'll make sure there's a clear title line and a one-line promise line. I can structure as:
+     ```
+     # Build a Pet Grooming Site in 1 Day
+     A clean, professional website for local groomers—no code needed.
+     ```
+     That satisfies.
+
+   - What you need: Lists free tools, cost of done-for-you, guide is free. Clear.
+
+   - Numbered steps with exact settings/prompts to copy: I have "Replace headline with: ..." "Add services block: ..." "Create a Google Form: ..." "Upload 3 before/after photos..." "Add your Chennai shop address and hours..." These are specific enough. I'll make sure prompts are copy-paste ready. I'll add "(copy this)" maybe. But the text itself is the prompt.
+
+   - Common mistakes and fixes: Practical, aligned with grooming business needs.
+
+   - Next step line: "Follow @letagentswork for more builds." That invites follow. The prompt says "A short 'next step' line inviting them to follow @letagentswork". I'll make it exactly: "Follow @letagentswork" or "Follow @letagentswork for more." I'll put it on its own line.
+
+   - Voice check: Clear, confident, practical. Short sentences. No hype. Friendly, a little playful, never salesy. My draft uses short sentences, no hype phrases. It's practical. It mentions costs honestly. It's not over-the-top. It's friendly. I think it's okay.
+
+   - "Only include facts that are true and current; if unsure, say how to check." I'm stating Framer/Webflow free tiers, Google Forms, Unsplash—these are currently true. I mention "A custom site like this costs
+
+---
+
+Source: https://letagentswork.github.io/guides/0020-setup/
+
+# Build a Gym Website in 60 Seconds with AI  
+**Launch a live, mobile-ready site today — no code, no guesswork.**
+
+---
+
+## What You Need
+
+| Tool / Account | Cost | Notes |
+|----------------|------|-------|
+| Framer account | **Free** to start (Framer badge, `framer.app` subdomain) | Upgrade to **Mini $5/mo** or **Basic $15/mo** for custom domain & no badge |
+| Custom domain (optional) | ~$10–15/yr | Buy via Framer, Namecheap, Porkbun, etc. |
+| Logo & images | Free (your own) or ~$0–10 | Use Unsplash/Pexels for free photos; Canva for logo |
+| Google account (for Analytics/Search Console) | Free | Recommended, not required |
+
+**Free tier covers:** AI generation, up to 3 pages, CMS (50 items), publish to `yoursite.framer.app`.  
+**Check current pricing:** https://framer.com/pricing/
+
+---
+
+## Step-by-Step (Non-Coder Friendly)
+
+1. **Sign up** at https://framer.com → "Start for free" → use email or Google.
+2. **Create new project** → click **"Start with AI"** (top right).
+3. **Paste this prompt exactly:**  
+   ```
+   Modern gym website with hero section, class schedule, trainer bios, membership signup form, and contact page. Clean, energetic, mobile-first. Brand colors: dark charcoal, electric lime, white.
+   ```
+4. **Wait ~30 seconds.** Framer generates 4–5 pages with copy, layout, and a color palette.
+5. **Pick a color scheme** → click the palette icon (top bar) → choose one or click "Customize" to set your hex codes (e.g., `#1A1A1A`, `#BFFF00`, `#FFFFFF`).
+6. **Edit text** → click any heading/paragraph → type your gym name, address, class times, pricing.
+7. **Upload logo** → drag your SVG/PNG into the header placeholder → set width to `auto`, height `40px`.
+8. **Swap images** → click placeholder → "Replace" → upload your photos or search Unsplash inside Framer.
+9. **Add membership form** → the AI likely included a Form block. Click it → set **Form action** to your email or connect to **Make/Zapier** later.
+10. **Preview mobile** → click the phone icon (top bar) → fix any overflow or tiny tap targets.
+11. **Publish** → click **Publish** (top right) → choose `yoursite.framer.app` (free) or connect custom domain (requires paid plan).
+12. **(Optional) Connect domain** → Settings → Domains → "Add custom domain" → follow DNS instructions. DNS propagates in 5–60 min.
+
+---
+
+## Common Mistakes & Fixes
+
+| Mistake | Fix |
+|---------|-----|
+| Site looks broken on phone | Use mobile preview *while* editing. Set container width to `100%`, avoid fixed pixel widths. |
+| Form doesn’t send emails | Framer forms only email you on paid plans. Free: use **Formspree.io** (free tier) or **Netlify Forms** — paste their endpoint in Form action. |
+| Logo blurry | Export as **SVG** or 2× PNG (min 800px wide). |
+| Colors feel off | Stick to 2 brand colors + white/black. Use contrast checker: https://webaim.org/resources/contrastchecker/ |
+| Forgot SEO basics | Page Settings → SEO → add title (≤60 chars), description (≤160 chars), OG image (1200×630). |
+| Domain shows "Not secure" | Wait for SSL (auto, up to 1 hr). Force HTTPS in Framer Settings → Domains. |
+
+---
+
+## Next Step
+
+Follow **@letagentswork** for more 60-second AI builds — websites, automations, agents.
+
+---
+
+Source: https://letagentswork.github.io/guides/0021-workflow/
+
+# Grade Videos Faster with Claude AI
+
+Stop wasting hours reviewing raw footage frame by frame. Get structured visual feedback on your edits in seconds.
+
+## What You Need
+
+- **Video Editor:** Any timeline software (Premiere, DaVinci, CapCut) — **Free** (or your existing tool)
+- **Claude Pro Account:** Required for image uploads and vision analysis — **$20/month**
+
+## Step-by-Step Guide
+
+1. **Export your keyframes**
+   Open your video timeline. Export keyframes from your sequence at major scene changes or cut points and save them into a dedicated image folder.
+
+2. **Open Claude**
+   Go to Claude.ai and open a new chat window. Ensure you are logged into your Claude Pro account.
+
+3. **Drop your frames into the chat**
+   Select your folder of exported keyframes and drag-and-drop them directly into the Claude chat input box.
+
+4. **Paste your prompt**
+   Copy and paste this exact prompt into the chat before hitting send:
+   > "Act as a professional video editor. Review these storyboard frames in order. Flag any awkward compositions, bad cuts, or pacing lags. Give me structured feedback and practical notes to improve the visual flow."
+
+5. **Review and apply**
+   Read through Claude's notes and make your adjustments directly in your timeline. 
+
+## Common Mistakes and Fixes
+
+- **Mistake:** Uploading hundreds of frames at once and hitting upload limits.
+  *Fix:* Export key-moments or scene transitions instead of every single second of footage.
+- **Mistake:** Getting generic feedback.
+  *Fix:* Add context to your prompt. Tell Claude your video's platform and style (e.g., "This is a fast-paced YouTube tech review").
+
+Want more practical AI workflows? Follow @letagentswork.
