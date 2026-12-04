@@ -22,6 +22,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Gym Website in 60 Seconds with AI](https://letagentswork.github.io/guides/0020-setup/): Build a Gym Website in 60 Seconds with AI
 - [Grade Creator Footage Faster with Claude AI](https://letagentswork.github.io/guides/0021-workflow/): Solo creators waste hours reviewing raw video footage frame by frame every single week.
 - [Grade Creator Videos Faster with Claude AI](https://letagentswork.github.io/guides/0023-steps/): You spending five hours a week just matching color moods across your videos?
+- [Automate Research with ChatGPT Dots and Gemini Live](https://letagentswork.github.io/guides/0024-agent/): Copy-pasting research into ChatGPT eats up three hours of your day.
+- [Replace $300 CRM with Dify + Make + Claude for $5/mo](https://letagentswork.github.io/guides/0026-workflow/): Your CRM automation costs three hundred a month and still misses half your leads.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1093,3 +1095,155 @@ Open your video editor's color grading panel. Take the exact values and curve po
 ---
 
 Want to build a faster content machine? Follow **@letagentswork** for more practical AI workflows that save you hours every week.
+
+---
+
+Source: https://letagentswork.github.io/guides/0024-agent/
+
+# The AGENT Workflow: Cut Research Time to Near Zero
+Turn scattered tabs into a clean spreadsheet in under five minutes.
+
+## What You Need
+- **ChatGPT account:** Plus plan recommended for reliable web browsing ($20/mo). Free tier works but may limit live searches.
+- **Google Gemini app:** Free on iOS, Android, or gemini.google.com.
+- **Headphones with a mic:** Any wired or Bluetooth pair works.
+- **Spreadsheet tool:** Google Sheets or Excel (free).
+- *Note:* AI features update fast. Check chat.openai.com and gemini.google.com for the latest version names and availability in your region.
+
+## Step-by-Step Setup
+1. **Create your research agent.** Log into ChatGPT. Click `GPTs` > `Create a GPT`. Name it `Dots`. Set the description to `Multi-step web research assistant`.
+2. **Enable browsing.** In the configuration menu, turn on `Web Browsing`. This lets the agent pull live data instead of relying on training cutoffs.
+3. **Paste the system prompt.** Copy and paste this exact text into the `Instructions` box:
+   ```
+   You are a research agent. Your job is to find, verify, and format data.
+   When given a topic, follow these steps:
+   1. Search live web sources for the most recent data.
+   2. Cross-check at least two sources for accuracy.
+   3. Extract only the requested fields.
+   4. Output the results as a clean CSV table.
+   5. Include a source link for every row.
+   If data is missing or unverified, state it clearly. Do not guess.
+   ```
+4. **Save and test.** Click `Save`. Open a new chat with `Dots`. Send a test query like: `Find the top 5 SaaS startups in fintech, their funding stage, and a source link.` Review the output. Adjust the prompt if the columns don't match your needs.
+5. **Export to your spreadsheet.** Copy the CSV table from ChatGPT. Open Google Sheets. Paste it. The data will auto-align into columns. Save the file.
+6. **Set up Gemini Live for voice.** Open the Gemini app. Tap the headphones icon to start `Gemini Live`. Put on your headphones. Speak naturally. Use commands like `new line`, `comma`, or `stop` to control formatting.
+7. **Run the hands-free review.** Play back your research findings. Ask Gemini to summarize, flag inconsistencies, or draft client notes. It will respond in real time. You can dictate edits directly into your spreadsheet or a doc.
+
+## Common Mistakes & Fixes
+- **Agent returns outdated links.** Fix: Add `Only use sources published in the last 12 months.` to the prompt. Verify links manually if critical.
+- **Gemini Live mishears technical terms.** Fix: Spell out acronyms or pause longer between words. Use `repeat that` if it cuts off.
+- **CSV formatting breaks in Sheets.** Fix: Ask Dots to output `plain text CSV with no markdown formatting`. Paste using `Edit > Paste special > Paste values only`.
+- **Browsing times out on heavy queries.** Fix: Split research into smaller batches. Ask for 3–5 results at a time instead of 20.
+
+## Next Step
+Save this guide. Run one test run today. Follow @letagentswork for more practical, no-fluff workflows.
+
+---
+
+Source: https://letagentswork.github.io/guides/0026-workflow/
+
+# The Dify Lead Machine: Automate Intake, Scoring, and Scheduling
+Stop paying for bloated CRMs. Build a custom agent pipeline that qualifies leads and books calls for under $5/month.
+
+## What You Need
+
+*   **Dify Account:** Sign up at [dify.ai](https://dify.ai).
+    *   *Cost:* Free tier available for light usage.
+*   **Make.com Account:** Sign up at [make.com](https://make.com).
+    *   *Cost:* Free tier (1,000 operations/month).
+*   **LLM API Key:** Anthropic (Claude) or OpenAI.
+    *   *Cost:* Pay-as-you-go. A few cents per lead processed.
+*   **Calendar Link:** A booking link from Calendly, Cal.com, or your native calendar.
+    *   *Cost:* Free or standard subscription.
+
+## Step-by-Step Build
+
+### 1. Create a New App in Dify
+1.  Log in to Dify.
+2.  Click **Create Blank App**.
+3.  Select **Agent** (or Workflow, depending on your Dify version; Agent is best for autonomous decision-making).
+4.  Name it: `Lead Qualifier`.
+
+### 2. Configure the Agent
+1.  Go to the **Model** tab.
+2.  Select your LLM (e.g., `Claude 3.5 Sonnet` or `GPT-4o-mini`).
+3.  Set **Temperature** to `0.2` (low creativity, high precision).
+4.  In the **Prompt** section, paste this system instruction:
+
+```text
+You are a lead qualification agent.
+Input: Raw lead data (name, email, company, message).
+Task:
+1. Determine if the lead is a qualified B2B prospect.
+2. If qualified, extract: Name, Company, Pain Point.
+3. If unqualified, mark as "Spam" or "Low Intent".
+4. Output strictly as JSON:
+{
+  "status": "qualified" | "unqualified",
+  "name": "string",
+  "company": "string",
+  "pain_point": "string",
+  "confidence_score": 0-100
+}
+```
+
+### 3. Add Tools (Optional but Recommended)
+1.  Go to the **Tools** tab.
+2.  Add **HTTP Request** tool if you need to check domain age or enrichment data.
+3.  *Note:* For this basic setup, the LLM is sufficient. Add tools later for complex enrichment.
+
+### 4. Connect Dify to Make.com
+1.  In Dify, go to **Settings** → **API**.
+2.  Copy your **API Key** and **API Endpoint**.
+3.  Go to **Make.com**.
+4.  Create a new Scenario.
+5.  Add a **Webhook** module (or use an incoming email/CRM trigger).
+6.  Add a **Dify** module (or use **HTTP Request** if no native connector exists).
+    *   **Method:** POST
+    *   **URL:** Your Dify API Endpoint
+    *   **Headers:** `Authorization: Bearer [YOUR_DIFY_API_KEY]`
+    *   **Body (JSON):**
+        ```json
+        {
+          "inputs": {
+            "query": "{{1.body}}"
+          },
+          "response_mode": "blocking",
+          "user": "make-automation"
+        }
+        ```
+    *   *Note:* If Dify doesn't have a native Make module, use the standard **HTTP** module with the endpoint from Dify's API docs.
+
+### 5. Process the Output
+1.  Add a **Text Parser** or **JSON** module in Make.
+2.  Extract the `status` field from the Dify response.
+3.  Add an **Iterator** or **Filter** module.
+    *   **Condition:** `status` is equal to `"qualified"`.
+    *   If **NO**, stop the scenario (or send to a "Nurture" folder).
+    *   If **YES**, continue.
+
+### 6. Schedule the Call
+1.  Add a **Calendly** (or Cal.com) module.
+2.  Action: **Create Invitation** or **Book Event**.
+3.  Map the `name` and `email` from the Dify output to the calendar fields.
+4.  (Optional) Add an **Email** module to send a confirmation with the calendar link.
+
+### 7. Test the Flow
+1.  In Dify, use the **Chat** tab.
+2.  Input: `Name: John Doe, Company: TechCorp, Message: We need help with our API latency.`
+3.  Verify the JSON output is correct.
+4.  In Make, send a test webhook payload.
+5.  Confirm the calendar event is created.
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Dify returns text instead of JSON.
+    *   **Fix:** Add to your Dify prompt: `Respond ONLY with valid JSON. No markdown, no explanations.`
+*   **Mistake:** Make.com times out.
+    *   **Fix:** Ensure your Dify `response_mode` is set to `blocking` if using synchronous processing. If using large models, increase the timeout in Make's HTTP module settings.
+*   **Mistake:** High costs from verbose prompts.
+    *   **Fix:** Use a smaller, faster model like `GPT-4o-mini` or `Claude Haiku` for initial filtering. Only use larger models for the final draft if needed.
+
+## Next Step
+
+Follow **@letagentswork** for more no-code AI automation blueprints.
