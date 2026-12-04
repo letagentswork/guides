@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Dify Lead Machine: Automate Intake, Scoring, and Scheduling · Let Agents Work</title>
+<meta name="description" content="Stop paying for bloated CRMs. Build a custom agent pipeline that qualifies leads and books calls for under $5/month.">
+<meta property="og:title" content="The Dify Lead Machine: Automate Intake, Scoring, and Scheduling">
+<meta property="og:description" content="Stop paying for bloated CRMs. Build a custom agent pipeline that qualifies leads and books calls for under $5/month.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://letagentswork.github.io/guides/0026-workflow/">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://letagentswork.github.io/guides/0026-workflow/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>:root{--paper:#F6F4EE;--ink:#0A0A0A;--pink:#FF3D7F;--mint:#3DFFB3;--muted:#5b5b57;--line:#0A0A0A1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.brand em{font:italic 400 23px "Instrument Serif",Georgia,serif;color:var(--pink)}
+.tag{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;white-space:nowrap}
+main.wrap{flex:1;width:100%;padding-top:28px;padding-bottom:8px}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:6px 0 18px}
+h1 em,.hero em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--pink)}
+h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.25}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p,ul,ol,blockquote,pre{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+blockquote{border-left:4px solid var(--pink);background:#fff;padding:12px 16px;border-radius:0 10px 10px 0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:#0A0A0A0d;padding:2px 5px;border-radius:5px}
+pre{background:var(--ink);color:#EDEDED;padding:14px 16px;border-radius:12px;overflow-x:auto;box-shadow:4px 4px 0 var(--mint)}
+pre code{background:none;padding:0;color:inherit;font-size:13.5px;line-height:1.55}
+hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.kicker{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.made{font:13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+footer{margin-top:28px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:30px;padding-bottom:34px;text-align:center}
+footer p{margin:0 0 14px;font-size:18px}
+footer em{font-family:"Instrument Serif",Georgia,serif;color:var(--pink);font-size:22px}
+.cta{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid var(--paper);box-shadow:4px 4px 0 var(--mint)}
+.cta:hover{color:var(--ink);transform:translate(-1px,-1px)}
+.hero{font-size:40px;line-height:1.08;letter-spacing:-.035em;margin:8px 0 10px}
+.lede{color:var(--muted);margin-bottom:26px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cards li{margin:0}
+.card{display:block;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.card:hover{color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.card b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.card span{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (min-width:720px){body{font-size:18px}h1{font-size:44px}.hero{font-size:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://letagentswork.github.io/guides/">Let Agents <em>Work</em></a><span class="tag">WORKFLOW</span></div></header>
+<main class="wrap">
+<p class="kicker">Free guide</p><h1>The Dify Lead Machine: Automate Intake, Scoring, and Scheduling</h1>
+<p>Stop paying for bloated CRMs. Build a custom agent pipeline that qualifies leads and books calls for under $5/month.</p><h2>What You Need</h2><ul><li><strong>Dify Account:</strong> Sign up at <a href="https://dify.ai">dify.ai</a>.<ul><li><em>Cost:</em> Free tier available for light usage.</li></ul></li><li><strong>Make.com Account:</strong> Sign up at <a href="https://make.com">make.com</a>.<ul><li><em>Cost:</em> Free tier (1,000 operations/month).</li></ul></li><li><strong>LLM API Key:</strong> Anthropic (Claude) or OpenAI.<ul><li><em>Cost:</em> Pay-as-you-go. A few cents per lead processed.</li></ul></li><li><strong>Calendar Link:</strong> A booking link from Calendly, Cal.com, or your native calendar.<ul><li><em>Cost:</em> Free or standard subscription.</li></ul></li></ul><h2>Step-by-Step Build</h2><h3>1. Create a New App in Dify</h3><ol><li>Log in to Dify.</li><li>Click <strong>Create Blank App</strong>.</li><li>Select <strong>Agent</strong> (or Workflow, depending on your Dify version; Agent is best for autonomous decision-making).</li><li>Name it: <code>Lead Qualifier</code>.</li></ol><h3>2. Configure the Agent</h3><ol><li>Go to the <strong>Model</strong> tab.</li><li>Select your LLM (e.g., <code>Claude 3.5 Sonnet</code> or <code>GPT-4o-mini</code>).</li><li>Set <strong>Temperature</strong> to <code>0.2</code> (low creativity, high precision).</li><li>In the <strong>Prompt</strong> section, paste this system instruction:</li></ol><pre><code>You are a lead qualification agent.
+Input: Raw lead data (name, email, company, message).
+Task:
+1. Determine if the lead is a qualified B2B prospect.
+2. If qualified, extract: Name, Company, Pain Point.
+3. If unqualified, mark as "Spam" or "Low Intent".
+4. Output strictly as JSON:
+{
+  "status": "qualified" | "unqualified",
+  "name": "string",
+  "company": "string",
+  "pain_point": "string",
+  "confidence_score": 0-100
+}</code></pre><h3>3. Add Tools (Optional but Recommended)</h3><ol><li>Go to the <strong>Tools</strong> tab.</li><li>Add <strong>HTTP Request</strong> tool if you need to check domain age or enrichment data.</li><li><em>Note:</em> For this basic setup, the LLM is sufficient. Add tools later for complex enrichment.</li></ol><h3>4. Connect Dify to Make.com</h3><ol><li>In Dify, go to <strong>Settings</strong> → <strong>API</strong>.</li><li>Copy your <strong>API Key</strong> and <strong>API Endpoint</strong>.</li><li>Go to <strong>Make.com</strong>.</li><li>Create a new Scenario.</li><li>Add a <strong>Webhook</strong> module (or use an incoming email/CRM trigger).</li><li>Add a <strong>Dify</strong> module (or use <strong>HTTP Request</strong> if no native connector exists).<ul><li><strong>Method:</strong> POST</li><li><strong>URL:</strong> Your Dify API Endpoint</li><li><strong>Headers:</strong> <code>Authorization: Bearer [YOUR_DIFY_API_KEY]</code></li><li><strong>Body (JSON):</strong></li></ul></li></ol><pre><code>{
+  "inputs": {
+    "query": "{{1.body}}"
+  },
+  "response_mode": "blocking",
+  "user": "make-automation"
+}</code></pre><ul><li><em>Note:</em> If Dify doesn't have a native Make module, use the standard <strong>HTTP</strong> module with the endpoint from Dify's API docs.</li></ul><h3>5. Process the Output</h3><ol><li>Add a <strong>Text Parser</strong> or <strong>JSON</strong> module in Make.</li><li>Extract the <code>status</code> field from the Dify response.</li><li>Add an <strong>Iterator</strong> or <strong>Filter</strong> module.<ul><li><strong>Condition:</strong> <code>status</code> is equal to <code>"qualified"</code>.</li><li>If <strong>NO</strong>, stop the scenario (or send to a "Nurture" folder).</li><li>If <strong>YES</strong>, continue.</li></ul></li></ol><h3>6. Schedule the Call</h3><ol><li>Add a <strong>Calendly</strong> (or Cal.com) module.</li><li>Action: <strong>Create Invitation</strong> or <strong>Book Event</strong>.</li><li>Map the <code>name</code> and <code>email</code> from the Dify output to the calendar fields.</li><li>(Optional) Add an <strong>Email</strong> module to send a confirmation with the calendar link.</li></ol><h3>7. Test the Flow</h3><ol><li>In Dify, use the <strong>Chat</strong> tab.</li><li>Input: <code>Name: John Doe, Company: TechCorp, Message: We need help with our API latency.</code></li><li>Verify the JSON output is correct.</li><li>In Make, send a test webhook payload.</li><li>Confirm the calendar event is created.</li></ol><h2>Common Mistakes &amp; Fixes</h2><ul><li><strong>Mistake:</strong> Dify returns text instead of JSON.<ul><li><strong>Fix:</strong> Add to your Dify prompt: <code>Respond ONLY with valid JSON. No markdown, no explanations.</code></li></ul></li><li><strong>Mistake:</strong> Make.com times out.<ul><li><strong>Fix:</strong> Ensure your Dify <code>response_mode</code> is set to <code>blocking</code> if using synchronous processing. If using large models, increase the timeout in Make's HTTP module settings.</li></ul></li><li><strong>Mistake:</strong> High costs from verbose prompts.<ul><li><strong>Fix:</strong> Use a smaller, faster model like <code>GPT-4o-mini</code> or <code>Claude Haiku</code> for initial filtering. Only use larger models for the final draft if needed.</li></ul></li></ul><h2>Next Step</h2><p>Follow <strong>@letagentswork</strong> for more no-code AI automation blueprints.</p>
+<form class="nl-signup" action="https://app.kit.com/forms/10262190/subscriptions" method="post" style="margin:32px 0;padding:20px;border:3px solid #0A0A0A;border-radius:16px;background:#F6F4EE;box-shadow:6px 6px 0 #0A0A0A"><p style="margin:0 0 6px;font-weight:700;font-size:1.2em">Best AI agents this week, every Friday</p><p style="margin:0 0 12px">One short email: the agents and workflows we built, with the free guides. No spam.</p><input type="email" name="email_address" required placeholder="you@email.com" aria-label="Email address" style="padding:12px;border:2px solid #0A0A0A;border-radius:10px;width:min(100%,320px);font:inherit"><input type="hidden" name="fields[source]" value="guide"><button type="submit" style="margin-left:8px;padding:12px 18px;border:2px solid #0A0A0A;border-radius:10px;background:#3DFFB3;font-weight:700;font:inherit;cursor:pointer">Subscribe</button></form><p class="community-join" style="margin:16px 0;padding:14px 18px;border:2px solid #0A0A0A;border-radius:12px;background:#FFFFFF">Building agents too? Ask questions and get new builds first in <a href="https://t.me/agentlab_letagentswork" style="color:#0A0A0A;font-weight:700">Agent Lab on Telegram</a> (free).</p>
+<aside class="offdefault" style="margin:34px 0 8px;padding:20px 22px;border:3px solid #0A0A0A;border-radius:16px;background:#0A0A0A;color:#F6F4EE;box-shadow:6px 6px 0 #3DFFB3;font-family:'Space Grotesk',system-ui,sans-serif"><p style="margin:0 0 6px;font:500 12px 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3DFFB3">Built by Offdefault</p><p style="margin:0 0 14px;font-size:20px;font-weight:700;line-height:1.3">Want this agent for your business? <em style="font:italic 400 23px 'Instrument Serif',Georgia,serif;color:#FF3D7F">We build it for you.</em></p><a href="https://www.offdefault.in?utm_source=instagram&amp;utm_medium=guide&amp;utm_campaign=guide_26" style="display:inline-block;padding:11px 18px;border:3px solid #F6F4EE;border-radius:12px;background:#3DFFB3;color:#0A0A0A;font-weight:700;text-decoration:none">Done-for-your-business &rarr;</a></aside>
+<p class="made">Made by Let Agents Work — follow @letagentswork<br>From the reel: Replace $300 CRM with Dify + Make + Claude for $5/mo</p>
+</main>
+<footer><div class="wrap">
+<p>You rest. <em>Your AI agents work.</em></p>
+<a class="cta" href="https://www.instagram.com/letagentswork/">Follow @letagentswork</a>
+</div></footer>
+</body>
+</html>
