@@ -22,6 +22,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Gym Website in 60 Seconds with AI](https://letagentswork.github.io/guides/0020-setup/): Build a Gym Website in 60 Seconds with AI
 - [Grade Creator Footage Faster with Claude AI](https://letagentswork.github.io/guides/0021-workflow/): Solo creators waste hours reviewing raw video footage frame by frame every single week.
 - [Grade Creator Videos Faster with Claude AI](https://letagentswork.github.io/guides/0023-steps/): You spending five hours a week just matching color moods across your videos?
+- [Automate Research with ChatGPT Dots and Gemini Live](https://letagentswork.github.io/guides/0024-agent/): Copy-pasting research into ChatGPT eats up three hours of your day.
+- [Replace $300 CRM with Dify + Make + Claude for $5/mo](https://letagentswork.github.io/guides/0026-workflow/): Your CRM automation costs three hundred a month and still misses half your leads.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
