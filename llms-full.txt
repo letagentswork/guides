@@ -24,6 +24,11 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Grade Creator Videos Faster with Claude AI](https://letagentswork.github.io/guides/0023-steps/): You spending five hours a week just matching color moods across your videos?
 - [Automate Research with ChatGPT Dots and Gemini Live](https://letagentswork.github.io/guides/0024-agent/): Copy-pasting research into ChatGPT eats up three hours of your day.
 - [Replace $300 CRM with Dify + Make + Claude for $5/mo](https://letagentswork.github.io/guides/0026-workflow/): Your CRM automation costs three hundred a month and still misses half your leads.
+- [Automate TikTok Competitor Research with Open Source AI Agents](https://letagentswork.github.io/guides/0028-agent/): You are wasting hours every week on manual competitor research.
+- [Build a Restaurant Website with AI in 60 Seconds](https://letagentswork.github.io/guides/0029-template/): Paying two thousand dollars for a local seafood restaurant website makes no sense anymore.
+- [Build a Restaurant Website with AI in Seconds](https://letagentswork.github.io/guides/0029-template/): If you're a local seafood restaurant owner paying thousands for a basic agency website, you're losing money.
+- [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
+- [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1247,3 +1252,261 @@ Task:
 ## Next Step
 
 Follow **@letagentswork** for more no-code AI automation blueprints.
+
+---
+
+Source: https://letagentswork.github.io/guides/0028-agent/
+
+# The Douyin Agent Toolkit Guide
+*Stop manual competitor research and let open-source AI agents extract viral video hooks for you.*
+
+---
+
+### What You Need
+*   **A computer** (Mac or Windows).
+*   **VS Code or Cursor:** Free code editors to view your project folder.
+*   **GitHub Account:** Free, to grab the toolkit.
+*   **Node.js:** Free software to run the local environment (if required by the CLI).
+*   **Cost:** 100% free. The repository is open source.
+
+---
+
+### Step-by-Step Guide for Non-Coders
+
+**Step 1: Get the files**
+1. Go to GitHub and search for `alchaincyf/huashu-douyin-kit`.
+2. Click the green **Code** button and select **Download ZIP**.
+3. Unzip the folder on your desktop.
+
+**Step 2: Open the project**
+1. Download and open a free code editor like **Cursor** or **VS Code**.
+2. Drag and drop your unzipped `huashu-douyin-kit` folder into the editor.
+
+**Step 3: Add your project files**
+1. Locate the markdown files inside the kit.
+2. Drop these markdown files into your local project folder so your AI assistant can read the instructions. 
+
+**Step 4: Run the agent skill**
+1. Open the built-in terminal in your editor.
+2. Ask your AI coding assistant (or run the CLI command specified in the repository's README) to analyze your target competitor accounts.
+3. Use this prompt in your agent chat:
+   > `Analyze the target competitor accounts in this folder, extract the top-performing video hooks, and output a structured list of proven viral content formats as a markdown file.`
+
+**Step 5: Review your results**
+1. Open the generated markdown output in your folder.
+2. Review your structured list of hooks and use them to plan your next video.
+
+---
+
+### Common Mistakes and Fixes
+
+*   **Mistake:** "I don't know how to run CLI tools."
+    *   **Fix:** Open the `README.md` file directly inside the GitHub repository using any browser. It contains the exact setup instructions. If using an AI editor like Cursor, you can highlight the README and ask it: *"Explain how to run this kit in plain English."*
+*   **Mistake:** Missing software dependencies.
+    *   **Fix:** If the terminal throws an error about missing commands, install Node.js from its official site, restart your editor, and try again.
+
+---
+
+### Next Step
+Follow **@letagentswork** for more practical AI agent builds that save you hours every week.
+
+---
+
+Source: https://letagentswork.github.io/guides/0029-template/
+
+# Build Your Seafood Restaurant Website in 60 Seconds
+*Stop paying agencies thousands. Build a pro site yourself for free.*
+
+## What You Need
+*   **Bolt.new**: The browser-based AI builder. (Free tier available)
+*   **Your menu details**: A text list of your popular dishes, pricing, and hours.
+*   **Cost**: $0 to build and test. (Optional hosting fees apply later depending on where you launch your files).
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Open the Builder
+Head to **bolt.new** in your web browser. No software installation required. 
+
+### Step 2: Drop Your Prompt
+Type your restaurant details straight into the prompt box. Be specific. 
+> *Copy-paste prompt example:* 
+> "Build a modern, clean website for a local seafood restaurant called 'The Salty Anchor'. Include a dark blue and ocean teal color palette. Add a prominent 'Reserve a Table' button, an interactive menu section with categories for Starters, Catch of the Day, and Drinks, plus a footer with operating hours and a contact form."
+
+### Step 3: Watch the Build
+The AI will generate the responsive code and navigation right in front of you. Sit back and watch it write. 
+
+### Step 4: Test the Widgets
+Click through the preview to make sure everything works. 
+*   Test the table reservation form.
+*   Click the mobile device icon at the top of the preview to check how it looks on a phone. 
+
+### Step 5: Download Your Files
+Once you love the result, download your clean code files. You can hand them to a developer or deploy them yourself in minutes. No monthly agency retainers required.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** The AI didn't include your actual menu items.
+    *   **Fix:** Don't just say "make a menu." Paste your actual text items directly into the chat prompt.
+*   **Mistake:** The layout looks cramped on mobile.
+    *   **Fix:** Tell the AI in the chat box: *"Adjust the mobile padding and make the reservation button larger on small screens."*
+
+---
+
+Want more practical ways to use AI for your business? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0029-template/
+
+# Build Your Seafood Restaurant Website in 60 Seconds
+*Stop paying agencies thousands. Build a pro site yourself for free.*
+
+## What You Need
+*   **Bolt.new**: The browser-based AI builder. (Free tier available)
+*   **Your menu details**: A text list of your popular dishes, pricing, and hours.
+*   **Cost**: $0 to build and test. (Optional hosting fees apply later depending on where you launch your files).
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Open the Builder
+Head to **bolt.new** in your web browser. No software installation required. 
+
+### Step 2: Drop Your Prompt
+Type your restaurant details straight into the prompt box. Be specific. 
+> *Copy-paste prompt example:* 
+> "Build a modern, clean website for a local seafood restaurant called 'The Salty Anchor'. Include a dark blue and ocean teal color palette. Add a prominent 'Reserve a Table' button, an interactive menu section with categories for Starters, Catch of the Day, and Drinks, plus a footer with operating hours and a contact form."
+
+### Step 3: Watch the Build
+The AI will generate the responsive code and navigation right in front of you. Sit back and watch it write. 
+
+### Step 4: Test the Widgets
+Click through the preview to make sure everything works. 
+*   Test the table reservation form.
+*   Click the mobile device icon at the top of the preview to check how it looks on a phone. 
+
+### Step 5: Download Your Files
+Once you love the result, download your clean code files. You can hand them to a developer or deploy them yourself in minutes. No monthly agency retainers required.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** The AI didn't include your actual menu items.
+    *   **Fix:** Don't just say "make a menu." Paste your actual text items directly into the chat prompt.
+*   **Mistake:** The layout looks cramped on mobile.
+    *   **Fix:** Tell the AI in the chat box: *"Adjust the mobile padding and make the reservation button larger on small screens."*
+
+---
+
+Want more practical ways to use AI for your business? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0032-workflow/
+
+# The 24/7 Chiropractic Booking Workflow
+*Turn late-night website visitors into booked patients before your doors even open.*
+
+## What You Need
+*   **Typebot:** For the chat widget (Free tier / Open-source). Cost: $0.
+*   **Google Calendar:** To manage your schedule. Cost: $0.
+*   **Make.com:** To connect the chat to your calendar (Free tier: 1,000 ops/month). Cost: $0.
+
+Total monthly cost: **$0**.
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Create the Chat Widget
+1. Create a free account on Typebot.io.
+2. Start a new bot from scratch.
+3. Add a welcome message block with this exact prompt:
+   > "Hi there! Looking to book an adjustment? Drop your name and phone number, and let's find an open spot."
+4. Add input blocks to collect:
+   * First Name
+   * Phone Number
+   * Preferred Day/Time
+
+### Step 2: Connect Your Calendar
+1. Open Google Calendar and ensure your working hours are up to date.
+2. Create a specific calendar called "Clinic Bookings" so these appointments stand out.
+
+### Step 3: Build the Automation
+1. Log into Make.com and create a new scenario.
+2. **Module 1:** Set the trigger to **Typebot > Watch Responses**. Link it to your bot.
+3. **Module 2:** Add **Google Calendar > Create an Event**. 
+4. Map the data:
+   * *Calendar:* Clinic Bookings
+   * *Start Date:* Map the time selected in the chat widget.
+   * *Attendee:* Map the patient's phone number and name.
+5. Save and turn the scenario ON.
+
+### Step 4: Embed on Your Website
+1. In Typebot, click "Share".
+2. Copy the standard iframe or popup script.
+3. Paste it into the footer of your chiropractic website (works on WordPress, Squarespace, and Wix).
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Double-booking during lunch or days off.
+    *   **Fix:** In your Google Calendar settings, set your exact working hours. In Make.com, add a filter to only accept bookings within those hours.
+*   **Mistake:** Patients submit incomplete info.
+    *   **Fix:** In Typebot, toggle the "Required field" switch ON for both the phone number and name blocks.
+
+---
+
+Want more zero-cost automations for your practice? Follow **@letagentswork** for weekly builds.
+
+---
+
+Source: https://letagentswork.github.io/guides/0034-guide/
+
+# The Lean Startup Security Guide
+Get enterprise-ready without dropping $20k on upfront compliance fees.
+
+## What You Need
+* **GitHub Account:** Free (for your code repositories).
+* **Cloud Provider (AWS, GCP, or Azure):** Free tier to start.
+* **CI/CD Pipeline (GitHub Actions):** Free minutes included with your GitHub account.
+* **AI Assistant (Claude or ChatGPT):** Free tiers available for drafting policies.
+* **Cost:** $0 to set up the foundational workflow.
+
+## Step-by-Step Setup
+
+1. **Connect Your Repository**
+   Link your main product codebase to GitHub so your team works in a centralized place.
+
+2. **Generate Baseline Security Policies**
+   Don't pay an auditor thousands to write basic docs. Use an AI tool with this exact prompt:
+   > "Act as a startup fractional CISO. Write a concise, practical Access Control and Data Encryption policy for an early-stage SaaS startup. Keep it under 500 words."
+
+3. **Automate Pull Request Checks**
+   Set up automated checks to scan every code change before it merges. In your GitHub repository, add a basic security workflow file (`.github/workflows/security.yml`) using a standard open-source scanner like Trivy to catch vulnerabilities instantly.
+
+4. **Enforce Branch Protection Rules**
+   Go to your GitHub repo settings > Branches > Add branch protection rule. 
+   * Check "Require a pull request before merging".
+   * Check "Require status checks to pass before merging".
+   This proves to enterprise buyers that no single engineer can push code without review.
+
+5. **Keep an Audit Trail**
+   Export your automated check logs monthly. Enterprise security reviewers care more about proof of continuous monitoring than expensive PDF certificates.
+
+## Common Mistakes & Fixes
+
+* **Mistake:** Hiring an expensive security consultant before you have your first enterprise customer.
+* **Fix:** Build the automated checks yourself in an afternoon. Use the money you saved to build features that close deals.
+* **Mistake:** Writing 100 pages of security policies nobody on your team reads.
+* **Fix:** Keep policies short, practical, and tied directly to your GitHub workflow.
+
+## Next Step
+Want to see more ways to automate your startup operations? Follow @letagentswork.
