@@ -29,6 +29,7 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Restaurant Website with AI in Seconds](https://letagentswork.github.io/guides/0029-template/): If you're a local seafood restaurant owner paying thousands for a basic agency website, you're losing money.
 - [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
 - [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
+- [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
