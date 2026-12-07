@@ -30,6 +30,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
 - [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
 - [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
+- [Build a Free Local Lead Qualification Pipeline with Ollama & n8n](https://letagentswork.github.io/guides/0037-workflow/): Ollama replaced expensive lead-scoring SaaS so you can run a private qualification pipeline right on your laptop.
+- [Turn 2D Sketches into 3D Houses with AI](https://letagentswork.github.io/guides/0038-prompt/): You can take a photo of a sketch and turn it into a 3D house using Planner 5D.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1601,3 +1603,131 @@ Your local server is now running. It will handle incoming comments and DMs aroun
 
 ## Next Step
 Follow [@letagentswork](https://instagram.com/letagentswork) for more open-source AI builds that keep your software budget at zero.
+
+---
+
+Source: https://letagentswork.github.io/guides/0037-workflow/
+
+# Local Lead-Qualification Pipeline
+Stop paying monthly SaaS fees for lead scoring and run a private, zero-cost pipeline right on your laptop.
+
+## What You Need
+* **A Computer:** Mac, Windows, or Linux with at least 8GB of RAM. (Free)
+* **Ollama:** Runs open-source AI models locally. (Free, open-source)
+* **n8n:** Workflow automation tool. Run the community edition locally. (Free, self-hosted)
+* **A Lead Form:** Tally, Typeform, or your website builder's native form. (Free tiers work)
+* **Total Monthly Cost:** $0
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Install and Fire Up Ollama
+1. Download Ollama from [ollama.com](https://ollama.com) and install it.
+2. Open your terminal and pull a lightweight, capable model. Run:
+   ```bash
+   ollama run llama3
+   ```
+3. Once downloaded, leave Ollama running in the background. It serves models locally on `http://localhost:11434`.
+
+### Step 2: Set Up n8n Locally
+1. The easiest way to run n8n for free is via Docker. Open your terminal and run:
+   ```bash
+   docker run -it --rm --name n8n -p 5678:5678 n8nio/n8n
+   ```
+2. Open your browser and go to `http://localhost:5678` to create your local account.
+
+### Step 3: Create the Form Trigger
+1. In n8n, create a new workflow.
+2. Add a **Webhook** node as your trigger.
+3. Copy the test URL and paste it into your lead form’s webhook settings (or use a tool like Tally to point submissions here).
+4. Submit a test form entry so n8n captures the data (name, email, company size, budget).
+
+### Step 4: Add the AI Scoring Node
+1. Add an **HTTP Request** node (or n8n's native Ollama node if available in your version) connected to your Webhook.
+2. Set the Method to `POST` and URL to `http://localhost:11434/api/generate` (use `http://host.docker.internal:11434/api/generate` if n8n is running inside Docker).
+3. Set the JSON Body to evaluate the lead. Use this exact payload structure:
+
+```json
+{
+  "model": "llama3",
+  "prompt": "Review this lead and output only a single number from 1 to 10 for their score, followed by a brief reason. Company Size: {{$json.body.company_size}}, Budget: {{$json.body.budget}}.",
+  "stream": false
+}
+```
+
+### Step 5: Route the Leads
+1. Add an **If** node after the AI step.
+2. Set the condition: If the AI score is greater than or equal to `7`.
+3. **True branch:** Connect an email or CRM node to draft a calendar booking link.
+4. **False branch:** Connect a node to add them to a low-priority newsletter or send a polite decline email.
+
+---
+
+## Common Mistakes & Fixes
+
+* **Mistake:** n8n throws a connection error when trying to reach Ollama.
+  * **Fix:** If n8n is running in Docker, `localhost` points inside the container, not your machine. Use `http://host.docker.internal:11434` instead of `localhost:11434`.
+* **Mistake:** The AI writes paragraphs instead of a clean score.
+  * **Fix:** Update your prompt to demand strict formatting. Add: *"Output format must be strictly: Score: [X] - Reason: [text]"*.
+
+---
+
+Want more practical AI workflows that don't cost a fortune? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0038-prompt/
+
+# Turn Sketches into 3D Homes in Minutes
+
+**The Promise:** Go from a rough 2D floor plan to a walkthrough-ready 3D model without touching complex CAD software.
+
+---
+
+### What You Need
+
+*   **Tool:** Planner 5D (available on web and mobile app).
+*   **Input:** A clear photo of a hand-drawn floor plan sketch or a PDF.
+*   **Cost:** **Free to start.** The free tier includes the AI plan recognition tool and basic 3D visualization. (Paid upgrades are available if you need high-end professional rendering packs, but you don't need them for this workflow).
+
+---
+
+### Step-by-Step Guide
+
+1. **Prep your sketch**
+   Draw your floor plan on paper, or grab an existing PDF floor plan. Make sure the lines are dark and clear.
+
+2. **Open Planner 5D**
+   Log into your free account and start a new project. 
+
+3. **Launch the AI tool**
+   Select the **AI Plan Recognition** feature inside the app. 
+
+4. **Upload your image**
+   Upload the photo of your sketch or your PDF. Position it so the frame captures the whole drawing clearly.
+
+5. **Let the AI build**
+   Hit generate. The AI will scan the image, detect the walls, and automatically generate a digital 2D layout with estimated dimensions.
+
+6. **Fix the details**
+   AI drafts always need a little manual cleanup. Click and drag any walls or corners that the AI misplaced to get your measurements exact.
+
+7. **Add furniture and mood**
+   Open the catalog and drag-and-drop basic furniture into the rooms to build a quick, visual mood board for your clients.
+
+8. **Switch to 3D mode**
+   Click the 3D button in the top corner. Take a virtual walkthrough of your newly digitized space.
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** The AI misses walls or scrambles dimensions.
+    *   **Fix:** Your photo might be too dark or angled. Retake the photo from directly overhead with bright, even lighting, or use a scanned PDF instead.
+*   **Mistake:** Assuming the AI is 100% accurate.
+    *   **Fix:** Always cross-check the generated dimensions against your original notes before sharing the layout with clients.
+
+---
+
+Want more practical workflows like this? Follow @letagentswork for straightforward AI guides that save you time.
