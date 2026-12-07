@@ -30,6 +30,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
 - [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
 - [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
+- [Build a Free Local Lead Qualification Pipeline with Ollama & n8n](https://letagentswork.github.io/guides/0037-workflow/): Ollama replaced expensive lead-scoring SaaS so you can run a private qualification pipeline right on your laptop.
+- [Turn 2D Sketches into 3D Houses with AI](https://letagentswork.github.io/guides/0038-prompt/): You can take a photo of a sketch and turn it into a 3D house using Planner 5D.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
