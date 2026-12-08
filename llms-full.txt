@@ -32,6 +32,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
 - [Build a Free Local Lead Qualification Pipeline with Ollama & n8n](https://letagentswork.github.io/guides/0037-workflow/): Ollama replaced expensive lead-scoring SaaS so you can run a private qualification pipeline right on your laptop.
 - [Turn 2D Sketches into 3D Houses with AI](https://letagentswork.github.io/guides/0038-prompt/): You can take a photo of a sketch and turn it into a 3D house using Planner 5D.
+- [Automating Client Intake With AI Agents](https://letagentswork.github.io/guides/0042-steps/): Here are four steps to automate client intake for your small business.
+- [Wipe Your Data Brokers Free Using Claude Scripts](https://letagentswork.github.io/guides/0043-prompt/): Your personal data is sitting on public broker sites, and that creates real risks.
+- [Cancel ElevenLabs: Free Open-Source Voice Cloning & Dubbing](https://letagentswork.github.io/guides/0044-setup/): You can clone any voice and dub videos for free right now.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1731,3 +1734,185 @@ Source: https://letagentswork.github.io/guides/0038-prompt/
 ---
 
 Want more practical workflows like this? Follow @letagentswork for straightforward AI guides that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0042-steps/
+
+# The Fernway Interiors Intake Pipeline
+Automate your client intake from first message to custom quote without writing code.
+
+## What You Need
+- **Make.com:** For connecting your apps (Free tier includes 1,000 operations/month).
+- **OpenAI (ChatGPT) Account:** For qualifying leads and drafting proposals (Pay-as-you-go, roughly $5/month).
+- **Google Sheets:** To store and track your leads (Free with a Google account).
+- **Your Email Provider:** To send out proposals and follow-ups.
+
+## Step-by-Step Build
+
+### Step 1: The Lead Catcher
+*Goal:* Grab incoming enquiries from your website, emails, and direct messages.
+1. Create a new scenario in Make.com.
+2. Set your trigger app to watch for new form submissions or incoming lead emails.
+3. Add a Google Sheets module ("Add a Row") connected to a sheet named "Client Pipeline".
+4. Map the incoming data fields (Name, Email, Message) directly to your sheet columns.
+
+### Step 2: The Qualifier
+*Goal:* Score prospects instantly based on their budget and timing.
+1. Add an OpenAI module ("Create a Completion") after your Google Sheets step.
+2. Select model `gpt-4o-mini` to keep costs low.
+3. Paste this exact prompt into the system/user message field:
+   > "Analyze this client enquiry: '{{Message}}'. Extract their stated budget and timeline. Score the lead as Hot (ready now, good budget), Warm, or Cold. Output format: Score: [Score] | Reason: [Brief note]."
+4. Add another Google Sheets module to update the lead's row with the AI's score.
+
+### Step 3: The Quote Writer
+*Goal:* Draft custom client proposals using your price list.
+1. Add a second OpenAI module after the qualifier.
+2. Paste this exact prompt into the prompt field:
+   > "Draft a short, warm interior design proposal for {{Name}} based on their request: '{{Message}}'. Use these exact prices: Full room design is $2,000. Consultation is $250. Keep the tone friendly and professional."
+3. Add a Google Docs module ("Create a Document") to save the generated proposal automatically.
+
+### Step 4: The Follow-Up Agent
+*Goal:* Message quiet leads on day two and day five.
+1. Create a separate Make.com scenario set to run on a daily schedule.
+2. Add a Google Sheets module ("Search Rows") to find leads where the status is "Contacted" and the date is 2 or 5 days old.
+3. Add an Email module to send a gentle check-in template: 
+   > "Hi {{Name}}, just floating this to the top of your inbox. Let me know if you have any questions about the design proposal!"
+
+## Common Mistakes & Fixes
+- **Mistake:** AI making up custom pricing.
+  *Fix:* Always hardcode your exact price list directly into the Step 3 prompt. Never leave pricing up to the AI's imagination.
+- **Mistake:** Scenario failing when a lead leaves a field blank.
+  *Fix:* Add a filter between your trigger and your Google Sheet to stop spam or incomplete submissions.
+
+## Next Step
+Want to see how we build the rest of your backend? Follow [@letagentswork](https://instagram.com/letagentswork) for practical automation guides every week.
+
+---
+
+Source: https://letagentswork.github.io/guides/0043-prompt/
+
+# Erase Your Digital Footprint with Claude
+**The $0 guide to kicking data brokers off your private life.**
+
+---
+
+### What You Need
+*   **Claude Account:** Free tier is all you need.
+*   **Python:** Installed on your computer (also free, takes two minutes if you don't have it).
+*   **Cost:** $0. No monthly subscriptions. No hidden fees.
+
+---
+
+### Step-by-Step Guide
+
+#### Step 1: Grab the Opt-Out Target
+1. Go to a major data broker site (like Whitepages, Spokeo, etc.).
+2. Navigate to their privacy or opt-out page.
+3. Copy the URL or highlight the text of the opt-out form instructions.
+
+#### Step 2: Give the Prompt to Claude
+Open Claude and paste this exact prompt:
+
+> "I want to remove my personal data from a data broker site. Here is the URL/text for their opt-out process: [PASTE URL OR TEXT HERE]. Write a simple, safe Python script using the `requests` library that automates submitting this removal request. Include clear comments explaining how I run it locally, and make sure it includes a polite delay between requests so it doesn't trigger anti-bot blocks."
+
+#### Step 3: Save the Code
+1. Claude will output a block of Python code.
+2. Click "Copy" in the top right corner of the code block.
+3. Open a simple text editor (like Notepad on Windows or TextEdit on Mac).
+4. Paste the code and save the file as `remove_data.py`.
+
+#### Step 4: Run Your Script
+1. Open your terminal (Mac) or command prompt (Windows).
+2. Navigate to where you saved the file (type `cd` followed by the folder path).
+3. Type `python remove_data.py` and hit Enter.
+4. Watch the script securely submit your removal request. 
+
+*Note: Data brokers legally have to process these. Expect your info to drop off within a few weeks.*
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** Getting a `command not found: python` error.
+    *   **Fix:** You need to install Python from [python.org](https://www.python.org/). Make sure to check the box that says "Add Python to PATH" during installation.
+*   **Mistake:** The script gets blocked instantly by the website.
+    *   **Fix:** Ask Claude to add user-agent headers to the script so it looks like a real browser visit instead of a bot.
+
+---
+
+Want more practical AI builds that save you time and money? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0044-setup/
+
+# Free Local Voice Cloning & Dubbing Guide
+Stop paying monthly subscription fees for voice AI. Here is how to run top-tier voice cloning locally for zero software cost.
+
+## What You Need
+* **Hardware:** A computer with an NVIDIA GPU (recommended for speed) or a recent Mac with Apple Silicon.
+* **Python:** Free (version 3.10 or newer). Download from [python.org](https://www.python.org).
+* **Git:** Free tool to download code. Download from [git-scm.com](https://git-scm.com).
+* **Open-Source Model:** We use projects like Coqui TTS (XTTS) or OpenVoice on GitHub. 
+* **Cost:** $0 for software and processing. You only pay for your hardware and electricity.
+
+---
+
+## Step-by-Step Setup
+
+### Step 1: Install Python and Git
+1. Install Git and Python on your computer. 
+2. Open your terminal (Mac) or Command Prompt / PowerShell (Windows).
+3. Type `python --version` to confirm Python is installed correctly.
+
+### Step 2: Download the Open-Source Repository
+1. Go to GitHub and search for an active voice cloning repository (such as `Coqui TTS` or `OpenVoice`).
+2. Copy the repository URL.
+3. In your terminal, type:
+   ```bash
+   git clone [PASTE_REPOSITORY_URL_HERE]
+   cd [REPOSITORY_FOLDER_NAME]
+   ```
+
+### Step 3: Install System Dependencies
+1. Create a virtual environment to keep your files organized:
+   ```bash
+   python -m venv venv
+   ```
+2. Activate the environment:
+   * **Windows:** `venv\Scripts\activate`
+   * **Mac/Linux:** `source venv/bin/activate`
+3. Install the required packages listed in the repository:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(Note: If you have an NVIDIA GPU, make sure you install the CUDA-enabled version of PyTorch first. Check the specific GitHub README for exact PyTorch commands).*
+
+### Step 4: Prepare Your Audio Sample
+1. Record a clean, 6 to 10-second audio sample of the voice you want to clone.
+2. Save it as a `.wav` file. 
+3. Ensure there is zero background noise, music, or echo in your sample.
+
+### Step 5: Run the Local Script
+1. Open the runner script provided in the repository (often named `app.py` or `demo.py`).
+2. Launch the local web UI or run the script via terminal command:
+   ```bash
+   python app.py
+   ```
+3. Upload your clean `.wav` sample, type or paste your target text, and hit generate. Your custom cloned audio will process locally in minutes.
+
+---
+
+## Common Mistakes and Fixes
+
+* **Error: "CUDA out of memory" or extremely slow processing.**
+  * *Fix:* Your computer is trying to run the model on your CPU instead of your GPU. Reinstall PyTorch with the correct CUDA version matching your graphics card.
+* **The cloned voice sounds robotic or distorted.**
+  * *Fix:* Your input audio sample had background noise or was too short. Record a fresh sample in a quiet room using a decent microphone.
+* **Commands failing in the terminal.**
+  * *Fix:* Make sure you activated your virtual environment (Step 3) before running `pip install` or running the script.
+
+---
+
+Follow **@letagentswork** for more practical AI workflows that replace expensive software.
