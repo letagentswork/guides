@@ -35,6 +35,12 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automating Client Intake With AI Agents](https://letagentswork.github.io/guides/0042-steps/): Here are four steps to automate client intake for your small business.
 - [Wipe Your Data Brokers Free Using Claude Scripts](https://letagentswork.github.io/guides/0043-prompt/): Your personal data is sitting on public broker sites, and that creates real risks.
 - [Cancel ElevenLabs: Free Open-Source Voice Cloning & Dubbing](https://letagentswork.github.io/guides/0044-setup/): You can clone any voice and dub videos for free right now.
+- [Build a Restaurant Website Without Monthly Fees](https://letagentswork.github.io/guides/0045-template/): Saying goodbye to monthly SaaS fees changes how you build websites.
+- [Run AI Tools Fast With Cloudflare Workers](https://letagentswork.github.io/guides/0046-agent/): MCP isn't dead. The way your AI agents handle heavy tool collections is just changing.
+- [The Open Source AI Video Model Beating Western Tools](https://letagentswork.github.io/guides/0047-guide/): A new open source model is actually beating Western AI video tools.
+- [Stop Paying Monthly Fees for AI by Hosting Locally](https://letagentswork.github.io/guides/0048-setup/): Paying fifty dollars a month for cloud AI subscriptions has hidden costs.
+- [Cancel ElevenLabs: Free Open-Source Voice Cloning Guide](https://letagentswork.github.io/guides/0049-link/): ElevenLabs is getting too expensive. You can actually clone your voice locally for free.
+- [Build a Local AI UGC Studio with 4 Agent Skills](https://letagentswork.github.io/guides/0050-agent/): Here are four free AI tools that can upgrade your entire video production stack right now.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
