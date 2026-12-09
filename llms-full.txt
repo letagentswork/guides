@@ -35,6 +35,12 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automating Client Intake With AI Agents](https://letagentswork.github.io/guides/0042-steps/): Here are four steps to automate client intake for your small business.
 - [Wipe Your Data Brokers Free Using Claude Scripts](https://letagentswork.github.io/guides/0043-prompt/): Your personal data is sitting on public broker sites, and that creates real risks.
 - [Cancel ElevenLabs: Free Open-Source Voice Cloning & Dubbing](https://letagentswork.github.io/guides/0044-setup/): You can clone any voice and dub videos for free right now.
+- [Build a Restaurant Website Without Monthly Fees](https://letagentswork.github.io/guides/0045-template/): Saying goodbye to monthly SaaS fees changes how you build websites.
+- [Run AI Tools Fast With Cloudflare Workers](https://letagentswork.github.io/guides/0046-agent/): MCP isn't dead. The way your AI agents handle heavy tool collections is just changing.
+- [The Open Source AI Video Model Beating Western Tools](https://letagentswork.github.io/guides/0047-guide/): A new open source model is actually beating Western AI video tools.
+- [Stop Paying Monthly Fees for AI by Hosting Locally](https://letagentswork.github.io/guides/0048-setup/): Paying fifty dollars a month for cloud AI subscriptions has hidden costs.
+- [Cancel ElevenLabs: Free Open-Source Voice Cloning Guide](https://letagentswork.github.io/guides/0049-link/): ElevenLabs is getting too expensive. You can actually clone your voice locally for free.
+- [Build a Local AI UGC Studio with 4 Agent Skills](https://letagentswork.github.io/guides/0050-agent/): Here are four free AI tools that can upgrade your entire video production stack right now.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1916,3 +1922,473 @@ Stop paying monthly subscription fees for voice AI. Here is how to run top-tier 
 ---
 
 Follow **@letagentswork** for more practical AI workflows that replace expensive software.
+
+---
+
+Source: https://letagentswork.github.io/guides/0045-template/
+
+# Saffron Thali House: The No-SaaS Website Guide
+*Build a professional restaurant website without paying monthly software retainers.*
+
+## What You Need
+*   **A Code Editor:** Cursor or VS Code (Free)
+*   **Code Hosting:** GitHub Account (Free tier)
+*   **Web Hosting & Deployment:** Vercel or Netlify (Free tier)
+*   **Custom Domain (Optional):** ~$10–$12/year if you want a `.com`. (Free subdomains are provided by Vercel/Netlify).
+*   **Total Monthly Cost:** $0
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Download the Template Files
+1. Go to our GitHub repository (link sent via DM).
+2. Click the green **Code** button and select **Download ZIP**.
+3. Unzip the folder on your computer.
+
+### Step 2: Open the Project
+1. Open your code editor (Cursor or VS Code).
+2. Drag and drop the unzipped folder into the editor.
+3. Locate the main file named `index.html`.
+
+### Step 3: Update Your Content with AI
+Instead of editing blindly, use your code editor's AI chat or ChatGPT. 
+*   **Prompt to copy/paste:** 
+    > "Here is my HTML file. Update the restaurant name to 'Saffron Thali House', change the tagline to 'Authentic Indian Flavors', and update the operating hours to Tuesday-Sunday, 11 AM to 10 PM. Keep all styling intact."
+
+### Step 4: Add Your Digital Menu and Reservations
+*   **For the menu:** Replace the placeholder text in the menu section with your dishes and prices. Avoid PDFs—keep it as clean text so it loads instantly on phones.
+*   **For reservations:** Paste a free booking link (like OpenTable, Resy, or a simple Google Form link) into the reservation button's `href` attribute:
+    ```html
+    <a href="YOUR_BOOKING_LINK_HERE">Book a Table</a>
+    ```
+
+### Step 5: Push to GitHub
+1. Create a new repository on your free GitHub account named `saffron-thali`.
+2. Upload your project files directly via the GitHub web interface (drag and drop the folder contents) or push via terminal.
+
+### Step 6: Deploy on Vercel
+1. Log into [Vercel.com](https://vercel.com) using your GitHub account.
+2. Click **Add New** -> **Project**.
+3. Import your `saffron-thali` repository.
+4. Leave the build settings as default and click **Deploy**.
+5. Your site is now live on a free `.vercel.app` domain. 
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** The website layout breaks after editing text.
+    *   **Fix:** You likely deleted an HTML tag (like `</div>` or `</p>`). Paste your code back into your AI editor and ask: *"Find and fix any unclosed HTML tags in this file."*
+*   **Mistake:** Images load very slowly on mobile phones.
+    *   **Fix:** Large photo files ruin site speed. Run your restaurant photos through a free compressor like TinyPNG before adding them to your image folder.
+
+---
+
+Want more practical builds like this? Follow **@letagentswork** for weekly guides on building tools without the subscription bloat.
+
+---
+
+Source: https://letagentswork.github.io/guides/0046-agent/
+
+# Cloudflare Code Mode for AI Agents
+*Stop bloating your prompts. Let Cloudflare Workers handle your agent's heavy tools at the edge.*
+
+---
+
+## What You Need
+* **Cloudflare Account:** Free tier (gives you 100,000 requests per day).
+* **An AI Agent:** Any agent setup that accepts external API endpoints or custom tools.
+* **Cost:** $0. Completely free to start.
+
+---
+
+## Step-by-Step Setup
+
+### Step 1: Create your Worker
+1. Log in to your [Cloudflare Dashboard](https://dash.cloudflare.com/).
+2. In the sidebar, click on **Workers & Pages**.
+3. Click **Create application** > **Create Worker**.
+4. Name your worker (e.g., `agent-code-mode`) and click **Deploy**. (Don't worry, we will change the code next).
+
+### Step 2: Add the Tool Code
+1. Once deployed, click **Edit code**.
+2. Delete the default code and paste this clean starter template:
+
+```javascript
+export default {
+  async fetch(request, env, ctx) {
+    // Only accept POST requests from your agent
+    if (request.method !== "POST") {
+      return new Response("Send a POST request", { status: 405 });
+    }
+
+    try {
+      const data = await request.json();
+      
+      // Define your custom tool logic here
+      let result = `Hello from the edge! You sent: ${JSON.stringify(data)}`;
+
+      return new Response(JSON.stringify({ success: true, output: result }), {
+        headers: { "Content-Type": "application/json" },
+      });
+    } catch (err) {
+      return new Response(JSON.stringify({ success: false, error: err.message }), {
+        status: 500,
+        headers: { "Content-Type": "application/json" },
+      });
+    }
+  },
+};
+```
+
+3. Click **Save and deploy** in the top right.
+
+### Step 3: Grab Your Endpoint URL
+1. Go back to your Worker's overview page.
+2. Copy your `.workers.dev` URL (e.g., `https://agent-code-mode.your-subdomain.workers.dev`).
+
+### Step 4: Connect to Your Agent
+1. Open your AI agent configuration (in your code, platform, or builder).
+2. Point your agent's external tool call or API action to your new Worker URL.
+3. Your agent can now offload heavy functions directly to Cloudflare without clogging up your prompt window.
+
+---
+
+## Common Mistakes & Fixes
+
+* **Mistake:** Your agent gets a CORS error when calling the worker.
+  * **Fix:** Ensure your worker response includes headers allowing cross-origin requests (`"Access-Control-Allow-Origin": "*"`).
+* **Mistake:** You updated the code, but your agent is seeing old results.
+  * **Fix:** You edited the draft. Make sure you hit the blue **Deploy** button in Cloudflare so the live URL updates.
+
+---
+
+Want more practical agent builds without the fluff? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0047-guide/
+
+Precise assistant.
+Write the free step-by-step guide for viewers who comment "GUIDE" on a Reel about Alibaba's Wan 2.1 AI video model.
+Let Agents Work.
+Clear, confident, practical, short sentences, no hype, friendly, playful, not salesy.
+New superior Chinese AI video model (Wan 2.1).
+
+        - Title and one-line promise.
+        - What you need (tools, accounts, cost - clearly state what's free).
+        - Numbered steps for non-coders (exact settings/prompts).
+        - Common mistakes and fixes.
+        - "Next step" line inviting them to follow @letagentswork.
+Markdown.
+Only the Markdown.
+
+    *   *Model Name:* Wan 2.1 (by Alibaba).
+    *   *Nature:* Open-source AI video model.
+    *   *Delivery:* Weights available via Hugging Face.
+    *   *Execution:* Local (requires high VRAM) or Cloud (API/platforms like Fal.ai, Replicate).
+    *   *Non-coder path:* Using a hosted platform (like Fal.ai or ComfyUI on a cloud VM) is the only way a non-coder can actually do this without a PhD in Python. I will focus on the Cloud API/Hosted approach for "non-coders" while mentioning the local option.
+
+    *   *Title:* Wan 2.1 Setup Guide.
+    *   *Promise:* Get high-quality AI video running in minutes.
+    *   *Tools:* Hugging Face (free), Fal.ai or Replicate (pay-as-you-go), ComfyUI (free/open source).
+    *   *Costs:* Model weights are free. Cloud compute costs cents per generation.
+
+    *   *Step-by-step:*
+        1.  Account setup (Fal.ai is the fastest for non-coders).
+        2.  Finding the Wan 2.1 model.
+        3.  Prompting.
+        4.  Settings (Resolution, Frames).
+        5.  Upscaling.
+
+    *   *Mistakes:* Too many adjectives, wrong aspect ratio.
+
+    *   *Constraint Check:* Short sentences? Yes. No hype? Yes. Clear and practical? Yes. No salesy tone? Yes.
+
+    *   *Title:* **Wan 2.1 Quickstart Guide**
+    *   *Promise:* Professional AI video without the expensive monthly subscriptions.
+    *   *What you need:*
+        - Account: Fal.ai or Replicate (Fastest for non-coders).
+        - Cost: Model is free. Cloud compute is pay-as-you-go (usually $0.05 - $0.20 per clip).
+        - Hardware: Any browser.
+
+    *   *Steps:*
+        1.  Go to Fal.ai and create an account.
+        2.  Search for "Wan 2.1" in the model library.
+        3.  Enter your prompt. Example: "Cinematic drone shot of a futuristic city, neon lights, rainy streets, 4k, highly detailed."
+        4.  Set resolution to 720p or 1080p. Set duration to 5 seconds.
+        5.  Hit Generate.
+        6.  Use the "Upscale" button to sharpen the final clip.
+
+    *   *Mistakes:*
+        - Blur: Use "high resolution" in prompt.
+        - Warping: Reduce motion scale if the option is available.
+
+    *   *Next step:* Follow @letagentswork for more open-source AI builds.# Wan 2.1 Quickstart Guide
+Get professional AI video running without the expensive monthly subscriptions.
+
+### What you need
+*   **Account:** [Fal.ai](https://fal.ai) or [Replicate](https://replicate.com) (Fastest way for non-coders to run open-source models).
+*   **Cost:** The model weights are free. You pay only for the compute you use (typically $0.05–$0.20 per generation).
+*   **Hardware:** Any laptop with a web browser.
+
+### Step-by-step Setup
+1.  **Access the Model:** Create an account on Fal.ai. Search the model library for "Wan 2.1".
+2.  **Configure Settings:** 
+    *   **Resolution:** Select 1280x720 for the best balance of speed and quality.
+    *   **Frames:** Set to 81 frames (for a ~5 second clip).
+    *   **Sampling Steps:** 40–50 for clean motion.
+3.  **Write Your Prompt:** Use a descriptive, literal style. 
+    *   *Copy this format:* `[Camera movement], [Subject], [Action], [Environment], [Lighting/Style], 4k, highly detailed.`
+    *   *Example:* `Cinematic drone shot, a futuristic cyberpunk city, flying vehicles weaving through neon skyscrapers, rainy night, cinematic lighting, 4k, highly detailed.`
+4.  **Generate:** Click "Run" or "Generate." Wait 30–60 seconds.
+5.  **Upscale:** Once the clip is done, use the built-in "Upscale" tool on the platform to push the resolution to 1080p or 4k.
+
+### Common Mistakes & Fixes
+*   **Warping/Glitching:** Your prompt is too vague. Add specific keywords like "stable motion" or "consistent anatomy."
+*   **Blurry Text:** Wan 2.1 is better than most, but for perfect text, keep the words short (1-3 words) and put them in "quotation marks" in the prompt.
+*   **Slow Generation:** Ensure you are using a cloud provider. Running this locally requires an NVIDIA GPU with at least 24GB of VRAM.
+
+**Next step:** Follow @letagentswork for more open-source AI builds.
+
+---
+
+Source: https://letagentswork.github.io/guides/0048-setup/
+
+# Self-Hosted AI Setup Guide
+Run powerful AI locally for free, keep your data private, and drop your monthly software bills to zero.
+
+## What You Need
+* **Hardware:** A computer (Mac, Windows, or Linux) with at least 8GB of RAM (16GB+ recommended for best speed).
+* **Tools:** 
+  * Ollama (Free)
+  * Llama 3 model (Free)
+  * Open WebUI (Free)
+* **Total Cost:** $0. No credit card required.
+
+---
+
+## Step-by-Step Installation
+
+### Step 1: Install Ollama
+Ollama lets you run large language models directly on your machine.
+1. Go to [ollama.com](https://ollama.com).
+2. Download the installer for your operating system (Mac, Windows, or Linux).
+3. Run the installer and follow the standard setup prompts. 
+4. Check your system tray (Windows) or menu bar (Mac) to make sure the Ollama icon is running.
+
+### Step 2: Download Llama 3
+Now you need a model to run inside Ollama. 
+1. Open your Terminal (Mac) or Command Prompt / PowerShell (Windows).
+2. Copy and paste this exact command, then hit Enter:
+   ```bash
+   ollama run llama3
+   ```
+3. Wait for the download to finish. Once it completes, you can type a test message right there in your terminal to chat with it. Type `/bye` to exit the terminal chat.
+
+### Step 3: Install Open WebUI
+Give your local AI a clean, ChatGPT-style interface using Open WebUI.
+1. Make sure you have Docker Desktop installed (it's free at docker.com).
+2. Open your terminal again and paste this exact command to launch the interface:
+   ```bash
+   docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main
+   ```
+3. Wait a minute for Docker to pull and start the container.
+
+### Step 4: Connect and Customize
+1. Open your web browser and go to: `http://localhost:3000`
+2. Create your local admin account (this data stays strictly on your computer).
+3. Open WebUI will automatically detect Ollama and your Llama 3 model.
+4. Go to **Settings > General** to tweak your dashboard themes, response parameters, and system prompts to fit your workflow.
+
+---
+
+## Common Mistakes & Fixes
+
+* **Mistake:** Open WebUI says "Model not found" or won't generate text.
+  * **Fix:** Make sure the Ollama application is actively running in your computer's background (check your menu bar or system tray). 
+* **Mistake:** The terminal says "docker command not found" during Step 3.
+  * **Fix:** Make sure Docker Desktop is downloaded, installed, and currently open on your computer before running the command.
+* **Mistake:** Responses are very slow.
+  * **Fix:** Local AI relies heavily on your computer's processor and RAM. Close heavy background apps like video editors or games while using the model.
+
+---
+
+Love this setup? Follow @letagentswork for more practical guides on building your solo business stack without the software bloat.
+
+---
+
+Source: https://letagentswork.github.io/guides/0049-link/
+
+Precise assistant. Reply only with what is asked.
+Free step-by-step guide for viewers who comment "LINK".
+Let Agents Work.
+Clear, confident, practical. Short sentences. No hype. Friendly, playful, not salesy.
+Fine-Tuning a Voice Model (Free Voice Cloning/Dubbing as an alternative to ElevenLabs).
+Markdown.
+
+        *   Title + one-line promise.
+        *   What you need (tools, accounts, cost).
+        *   Numbered steps for non-coders (exact settings/prompts).
+        *   Common mistakes and fixes.
+        *   Next step (follow @letagentswork).
+Only true/current facts.
+
+    *   *Open Source Voice Cloning:* The most popular and accessible "free/local" options currently are **Tortoise-TTS**, **Bark**, or more modernly, **RVC (Retrieval-based Voice Conversion)** or **GPT-SoVITS**.
+    *   *RVC (Retrieval-based Voice Conversion)* is currently the standard for high-quality, local voice cloning that doesn't require deep coding. It's often run via a WebUI (like Applio or Mangio-RVC).
+    *   *GPT-SoVITS* is also excellent for few-shot learning.
+    *   *Decision:* I will base this on **RVC (via Applio/WebUI)** because it is the most user-friendly for "non-coders" and fits the "download weights from Hugging Face" and "run training script" workflow described in the reel script.
+
+    *   *Title:* Local Voice Cloning Guide.
+    *   *Promise:* Clone your voice for free without monthly subscriptions.
+    *   *Tools:*
+        *   Hardware: NVIDIA GPU (recommended) or Google Colab.
+        *   Software: Applio (most user-friendly RVC fork).
+        *   Accounts: Hugging Face (Free), GitHub (Free).
+        *   Cost: $0.
+    *   *Steps:*
+        1.  Install Applio (via GitHub/Installer).
+        2.  Prepare dataset (10 mins audio, WAV format, mono, 44.1kHz).
+        3.  Upload to "Train" tab.
+        4.  Set parameters (Epochs: 200-300, Batch size: 8-16).
+        5.  Train and export.
+    *   *Mistakes:* Background noise, too little data, GPU memory errors.
+
+    *   Short sentences? Yes.
+    *   No hype? Yes.
+    *   Friendly/Playful? Yes.
+    *   Markdown format? Yes.
+    *   No sales pitch? Yes.# Local Voice Cloning: The ElevenLabs Alternative
+Clone your voice locally for free and stop paying for monthly subscriptions.
+
+### What You Need
+*   **Hardware:** A PC with an NVIDIA GPU (8GB+ VRAM recommended). If you don't have one, use a free Google Colab notebook.
+*   **Software:** [Applio](https://github.com/Applio/Applio) (The most user-friendly open-source RVC interface).
+*   **Accounts:** Hugging Face (Free) for model weights.
+*   **Audio:** 10 minutes of clean, dry voice recordings (WAV format).
+*   **Total Cost:** $0.
+
+### Step-by-Step Setup
+
+1.  **Install the Interface**
+    Download and run the Applio installer from GitHub. This creates a local web interface so you don't have to touch the command line.
+
+2.  **Prepare Your Audio**
+    Record 10 minutes of yourself speaking. Use a USB mic. Remove background noise. Save as a `.wav` file. 
+    *   *Pro Tip:* Use [Adobe Podcast Enhance](https://podcast.adobe.com/enhance) (Free) to clean your audio first.
+
+3.  **Load Model Weights**
+    Open the Applio WebUI. Go to the "Download" tab. Paste the link to a pre-trained RVC base model from Hugging Face (search for `RVC-v2` weights) to give the AI a starting point.
+
+4.  **Train Your Voice**
+    Go to the **Train** tab and enter these settings:
+    *   **Model Name:** YourName_Voice
+    *   **Dataset Path:** Path to your audio folder.
+    *   **Sampling Rate:** 40k or 48k.
+    *   **Epochs:** 200 to 300 (Higher isn't always better; it can cause "robotic" artifacts).
+    *   **Batch Size:** 8 (Increase if you have 12GB+ VRAM).
+    Click **Train Model**.
+
+5.  **Test and Export**
+    Go to the **Inference** tab. Select your newly trained model. Upload a sample audio file of someone else speaking, and the AI will swap their voice for yours.
+
+### Common Mistakes & Fixes
+*   **Robotic Sound:** You trained for too many epochs (overfitting). Try a version from an earlier epoch.
+*   **Background Hiss:** Your training data had noise. Use a noise gate or the Adobe tool mentioned in Step 2.
+*   **CUDA Out of Memory:** Your GPU is full. Lower the **Batch Size** to 4 or 2.
+*   **Installation Errors:** Ensure you have Python 3.10 and Git installed on your system.
+
+### Next Step
+Want more local AI builds? Follow [@letagentswork](https://instagram.com/letagentswork).
+
+---
+
+Source: https://letagentswork.github.io/guides/0050-agent/
+
+# Upgrade Your Video Stack: Free Local AI UGC Guide
+
+**Promise:** Build a high-converting UGC ad pipeline on your own machine for the cost of API usage only.
+
+## What You Need
+*   **Hardware:** A computer capable of running local AI models (check the `requirements.txt` in the repo for specific GPU/RAM specs).
+*   **Software:** Git, Python 3.9+.
+*   **Accounts:**
+    *   GitHub (free).
+    *   API providers for audio (e.g., ElevenLabs) and video rendering (e.g., Runway, Pika, or your preferred local renderer).
+*   **Cost:**
+    *   **Machina UGC Studio:** $0 (Open Source).
+    *   **API Keys:** Pay-per-use (varies by provider). No monthly subscription fees for the studio itself.
+
+## Step-by-Step Setup
+
+1.  **Clone the Repository**
+    Open your terminal (Command Prompt or Terminal) and run:
+    ```bash
+    git clone https://github.com/machina-exm/machinas-ugc-studio.git
+    cd machinas-ugc-studio
+    ```
+
+2.  **Install Dependencies**
+    Create a virtual environment and install required packages:
+    ```bash
+    python -m venv venv
+    # Windows:
+    venv\Scripts\activate
+    # Mac/Linux:
+    source venv/bin/activate
+
+    pip install -r requirements.txt
+    ```
+
+3.  **Configure API Keys**
+    *   Create a `.env` file in the project root.
+    *   Add your API keys for voice and rendering services. Example structure:
+        ```env
+        VOICE_API_KEY=your_key_here
+        RENDER_API_KEY=your_key_here
+        ```
+    *   *Note:* Check the repo’s `README.md` for the exact variable names required by the current version.
+
+4.  **Run Agent 1: Competitor Teardown**
+    *   Launch the studio interface (check `README` for the start command, usually `python main.py` or similar).
+    *   Select **Agent 1**.
+    *   Input: Paste the URL or names of 3-5 top-performing competitors.
+    *   Action: The agent analyzes hooks, pacing, and visual styles.
+    *   Output: A structured brief on what works in your niche.
+
+5.  **Run Agent 2: Script Generation**
+    *   Select **Agent 2**.
+    *   Input: Paste your brand voice guidelines (e.g., "friendly, direct, no jargon") and the competitor brief from Step 4.
+    *   Action: The agent writes a script tailored to your brand.
+    *   Output: A ready-to-record script with visual cues.
+
+6.  **Run Agent 3: Prompt Conversion**
+    *   Select **Agent 3**.
+    *   Input: Upload reference images or describe the visual style.
+    *   Action: The agent converts these references into optimized prompts for your video generation model.
+    *   Output: Clean, copy-paste prompts for your renderer.
+
+7.  **Generate Video Assets**
+    *   Use the prompts from Step 6 in your chosen video generation tool (local or API-based).
+    *   Generate voiceover using your configured voice API.
+
+8.  **Run Agent 4: Montage & Stitching**
+    *   Select **Agent 4**.
+    *   Input: Upload your generated video clips and audio files.
+    *   Action: The agent arranges clips on the timeline, syncs audio, and stitches transitions.
+    *   Output: Final video file.
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** "Model not found" or "Module error."
+    *   **Fix:** Ensure you activated the virtual environment (`venv`) before running commands. Re-run `pip install -r requirements.txt`.
+*   **Mistake:** Low-quality video output.
+    *   **Fix:** Agent 3 generates prompts, but quality depends on your rendering engine. Use a high-resolution model for rendering. Check that your API key has sufficient credits.
+*   **Mistake:** Audio out of sync.
+    *   **Fix:** In Agent 4, use the "Auto-Sync" feature. If manual, trim silence from the start of audio files before uploading.
+*   **Mistake:** Repo structure changed.
+    *   **Fix:** Always read the `README.md` inside the downloaded folder. Open-source projects update frequently. If steps don’t match, check the latest commit messages.
+
+## Next Step
+Follow **@letagentswork** for more practical AI automation guides.
