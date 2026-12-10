@@ -41,6 +41,7 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Paying Monthly Fees for AI by Hosting Locally](https://letagentswork.github.io/guides/0048-setup/): Paying fifty dollars a month for cloud AI subscriptions has hidden costs.
 - [Cancel ElevenLabs: Free Open-Source Voice Cloning Guide](https://letagentswork.github.io/guides/0049-link/): ElevenLabs is getting too expensive. You can actually clone your voice locally for free.
 - [Build a Local AI UGC Studio with 4 Agent Skills](https://letagentswork.github.io/guides/0050-agent/): Here are four free AI tools that can upgrade your entire video production stack right now.
+- [Automated After-Hours Booking System for Med Spas](https://letagentswork.github.io/guides/0051-workflow/): Manual intake forms cost medical spas thousands in missed night leads.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
