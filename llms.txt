@@ -42,6 +42,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Cancel ElevenLabs: Free Open-Source Voice Cloning Guide](https://letagentswork.github.io/guides/0049-link/): ElevenLabs is getting too expensive. You can actually clone your voice locally for free.
 - [Build a Local AI UGC Studio with 4 Agent Skills](https://letagentswork.github.io/guides/0050-agent/): Here are four free AI tools that can upgrade your entire video production stack right now.
 - [Automated After-Hours Booking System for Med Spas](https://letagentswork.github.io/guides/0051-workflow/): Manual intake forms cost medical spas thousands in missed night leads.
+- [Replace Paid Note Tools With Awesome Claude Skills For Free](https://letagentswork.github.io/guides/0052-steps/): Why paying for expensive note tools has hidden limits on your daily workflow.
+- [Turn A Selfie Into A Corporate Headshot Using ChatGPT](https://letagentswork.github.io/guides/0053-prompt/): You can use ChatGPT to turn your casual selfie into a headshot.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
