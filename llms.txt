@@ -30,6 +30,7 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
 - [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
 - [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
+- [Stop Paying API Fees: Local AI Setup Guide](https://letagentswork.github.io/guides/0036-setup/): Stop paying monthly AI API fees. Build your own local server to stop the recurring costs.
 - [Build a Free Local Lead Qualification Pipeline with Ollama & n8n](https://letagentswork.github.io/guides/0037-workflow/): Ollama replaced expensive lead-scoring SaaS so you can run a private qualification pipeline right on your laptop.
 - [Turn 2D Sketches into 3D Houses with AI](https://letagentswork.github.io/guides/0038-prompt/): You can take a photo of a sketch and turn it into a 3D house using Planner 5D.
 - [Automating Client Intake With AI Agents](https://letagentswork.github.io/guides/0042-steps/): Here are four steps to automate client intake for your small business.
@@ -44,6 +45,16 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automated After-Hours Booking System for Med Spas](https://letagentswork.github.io/guides/0051-workflow/): Manual intake forms cost medical spas thousands in missed night leads.
 - [Replace Paid Note Tools With Awesome Claude Skills For Free](https://letagentswork.github.io/guides/0052-steps/): Why paying for expensive note tools has hidden limits on your daily workflow.
 - [Turn A Selfie Into A Corporate Headshot Using ChatGPT](https://letagentswork.github.io/guides/0053-prompt/): You can use ChatGPT to turn your casual selfie into a headshot.
+- [Build Your First Google AI Agent With Zero Coding](https://letagentswork.github.io/guides/0054-agent/): Google agents are real. The way we build digital employees is changing.
+- [Why You Cannot Claim That Claude Credit Drop](https://letagentswork.github.io/guides/0055-guide/): Checking your Claude billing page for that credit drop is a waste of time.
+- [What You Get In Our ₹35,000 AI Automation Package](https://letagentswork.github.io/guides/0056-setup/): Building custom AI workflows from scratch has big hidden maintenance costs.
+- [Why Manual AI Workflows Waste Your Time](https://letagentswork.github.io/guides/0056-workflow/): Building custom AI workflows by hand wastes your business hours every single week.
+- [Automated Sound Effect Syncing with Openverse and Hyperframes](https://letagentswork.github.io/guides/0058-template/): You can sync sound effects automatically inside your video projects right now.
+- [Build an Autonomous AI Lead Generation Workflow for Free](https://letagentswork.github.io/guides/0060-workflow/): Four free AI tools set up your daily lead generation workflow.
+- [Stop Using Flat AI Images: Free Cinematic Lighting Guide](https://letagentswork.github.io/guides/0061-prompt/): Here are 4 free AI lighting styles for your brand.
+- [How to Get $500 Weekly Claude API Credits for AI Agents](https://letagentswork.github.io/guides/0062-guide/): Anthropic is giving out five hundred dollars in weekly promotional credits for active builders.
+- [Claim $500 Weekly Claude Credits For Zero-Cost AI Agents](https://letagentswork.github.io/guides/0062-guide/): You can get $500 in free Claude credits every week, and they're available right now in your developer dashboard.
+- [Automate Real Estate & Hospitality Bookings with AI Agents](https://letagentswork.github.io/guides/0063-workflow/): Replying to midnight guest inquiries manually tanks your booking conversion rate.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
