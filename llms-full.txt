@@ -30,6 +30,7 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Missing Patient Bookings With This 24/7 AI Assistant](https://letagentswork.github.io/guides/0032-workflow/): Chiropractors lose patients every night when booking requests just sit there for hours.
 - [Pass SOC 2 Compliance Without Paying $20k Upfront](https://letagentswork.github.io/guides/0034-guide/): Paying twenty thousand dollars upfront for Vanta compliance has some major hidden costs.
 - [Free Open Source Instagram Automation Tool For Solo Creators](https://letagentswork.github.io/guides/0035-workflow/): Paying monthly for Instagram management software drains your small business budget.
+- [Stop Paying API Fees: Local AI Setup Guide](https://letagentswork.github.io/guides/0036-setup/): Stop paying monthly AI API fees. Build your own local server to stop the recurring costs.
 - [Build a Free Local Lead Qualification Pipeline with Ollama & n8n](https://letagentswork.github.io/guides/0037-workflow/): Ollama replaced expensive lead-scoring SaaS so you can run a private qualification pipeline right on your laptop.
 - [Turn 2D Sketches into 3D Houses with AI](https://letagentswork.github.io/guides/0038-prompt/): You can take a photo of a sketch and turn it into a 3D house using Planner 5D.
 - [Automating Client Intake With AI Agents](https://letagentswork.github.io/guides/0042-steps/): Here are four steps to automate client intake for your small business.
@@ -44,6 +45,16 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automated After-Hours Booking System for Med Spas](https://letagentswork.github.io/guides/0051-workflow/): Manual intake forms cost medical spas thousands in missed night leads.
 - [Replace Paid Note Tools With Awesome Claude Skills For Free](https://letagentswork.github.io/guides/0052-steps/): Why paying for expensive note tools has hidden limits on your daily workflow.
 - [Turn A Selfie Into A Corporate Headshot Using ChatGPT](https://letagentswork.github.io/guides/0053-prompt/): You can use ChatGPT to turn your casual selfie into a headshot.
+- [Build Your First Google AI Agent With Zero Coding](https://letagentswork.github.io/guides/0054-agent/): Google agents are real. The way we build digital employees is changing.
+- [Why You Cannot Claim That Claude Credit Drop](https://letagentswork.github.io/guides/0055-guide/): Checking your Claude billing page for that credit drop is a waste of time.
+- [What You Get In Our ₹35,000 AI Automation Package](https://letagentswork.github.io/guides/0056-setup/): Building custom AI workflows from scratch has big hidden maintenance costs.
+- [Why Manual AI Workflows Waste Your Time](https://letagentswork.github.io/guides/0056-workflow/): Building custom AI workflows by hand wastes your business hours every single week.
+- [Automated Sound Effect Syncing with Openverse and Hyperframes](https://letagentswork.github.io/guides/0058-template/): You can sync sound effects automatically inside your video projects right now.
+- [Build an Autonomous AI Lead Generation Workflow for Free](https://letagentswork.github.io/guides/0060-workflow/): Four free AI tools set up your daily lead generation workflow.
+- [Stop Using Flat AI Images: Free Cinematic Lighting Guide](https://letagentswork.github.io/guides/0061-prompt/): Here are 4 free AI lighting styles for your brand.
+- [How to Get $500 Weekly Claude API Credits for AI Agents](https://letagentswork.github.io/guides/0062-guide/): Anthropic is giving out five hundred dollars in weekly promotional credits for active builders.
+- [Claim $500 Weekly Claude Credits For Zero-Cost AI Agents](https://letagentswork.github.io/guides/0062-guide/): You can get $500 in free Claude credits every week, and they're available right now in your developer dashboard.
+- [Automate Real Estate & Hospitality Bookings with AI Agents](https://letagentswork.github.io/guides/0063-workflow/): Replying to midnight guest inquiries manually tanks your booking conversion rate.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -1618,6 +1629,106 @@ Follow [@letagentswork](https://instagram.com/letagentswork) for more open-sourc
 
 ---
 
+Source: https://letagentswork.github.io/guides/0036-setup/
+
+Precise assistant.
+Write a step-by-step guide for people who comment "SETUP" on a specific Reel.
+Let Agents Work.
+Clear, confident, practical, short sentences, no hype, friendly, playful, notPrecise assistant.
+Write a step-by-step guide for people who comment "SETUP" on a specific Reel.
+Let Agents Work.
+Clear, confident, practical, short sentences, no hype, friendly, playful, not salesy.
+Local offline AI hardware setup.
+Used RTX 3060 12GB VRAM, 16GB DDR4 RAM, 512GB SSD (~$400), Ubuntu Linux, Ollama, Llama 3 8B.
+
+        *   Markdown format.
+        *   Title and one-line promise.
+        *   What you need (tools, accounts, cost).
+        *   Numbered steps for non-coders (exact settings/prompts).
+        *   Common mistakes and fixes.
+        *   Next step (follow @letagentswork).
+        *   Factually accurate/current.
+        *   Return *only* the Markdown.
+
+    *   *Hardware:* Used RTX 3060 12GB is the gold standard for budget local LLMs because of the VRAM. 16GB RAM is sufficient. SSD is standard.
+    *   *OS:* Ubuntu Linux is indeed the industry standard for AI.
+    *   *Software:* Ollama is the easiest way to run models locally.
+    *   *Model:* Llama 3 8B is current and efficient.
+
+    *   *Title:* Local AI Server Setup.
+    *   *Promise:* Stop paying subscriptions and keep your data private.
+    *   *What you need:*
+        *   Hardware: Used RTX 3060 12GB, 16GB DDR4 RAM, 512GB SSD.
+        *   Budget: ~$400.
+        *   Software: Ubuntu Linux (Free), Ollama (Free), Llama 3 (Free).
+        *   Accounts: None.
+    *   *Steps:*
+        1.  Hardware assembly (brief).
+        2.  Install Ubuntu.
+        3.  Install NVIDIA drivers (crucial step).
+        4.  Install Ollama (one-liner command).
+        5.  Run Llama 3.
+        6.  Connect to apps (API).
+    *   *Common Mistakes:* Driver issues, VRAM overflow.
+    *   *Next Step:* Follow @letagentswork.
+
+    *   *Tone Check:* "Clear, confident, practical." "Short sentences." "Friendly, playful."
+    *   *Example:* Instead of "You will now proceed to install the operating system," use "Install Ubuntu Linux."# Local AI Server Setup
+Stop paying monthly API fees and keep your data on your own hardware.
+
+### What You Need
+**Hardware (Approx. $400)**
+* **GPU:** Used NVIDIA RTX 3060 (12GB VRAM version is mandatory)
+* **RAM:** 16GB DDR4
+* **Storage:** 512GB SSD
+* **Case/PSU/CPU:** Any basic compatible components (Used is fine)
+
+**Software (Free)**
+* **OS:** Ubuntu Linux 22.04 LTS
+* **Runner:** Ollama
+* **Model:** Llama 3 (8B)
+
+**Accounts Needed**
+* None. Everything is local.
+
+---
+
+### Step-by-Step Setup
+
+**1. Install Ubuntu Linux**
+Download the Ubuntu 22.04 LTS ISO. Flash it to a USB drive using Etcher. Boot your server from the USB and follow the prompts to install.
+
+**2. Install NVIDIA Drivers**
+Open the Terminal (Ctrl+Alt+T) and run:
+`sudo ubuntu-drivers autoinstall`
+Restart your computer after this finishes.
+
+**3. Install Ollama**
+In the Terminal, paste this exact command:
+`curl -fsSL https://ollama.com/install.sh | sh`
+
+**4. Run Llama 3**
+Now, tell Ollama to download and start the model:
+`ollama run llama3`
+You can now chat with the AI directly in your terminal.
+
+**5. Connect to Your Apps**
+Ollama runs a local API on port 11434 by default. To connect other software (like Open WebUI or a custom agent), use this API endpoint:
+`http://localhost:11434`
+
+---
+
+### Common Mistakes & Fixes
+* **Wrong GPU:** If you bought the 8GB version of the 3060, the model will run slower because it spills over into system RAM. Check your VRAM in settings.
+* **Driver Errors:** If `nvidia-smi` returns an error in the terminal, your drivers aren't active. Re-run the autoinstall command and reboot.
+* **Slow Response:** Ensure your GPU is actually being used. If the CPU is at 100% and GPU is at 0%, reinstall the NVIDIA drivers.
+
+---
+
+Want more ways to automate your business with local AI? Follow @letagentswork.
+
+---
+
 Source: https://letagentswork.github.io/guides/0037-workflow/
 
 # Local Lead-Qualification Pipeline
@@ -2531,3 +2642,507 @@ Turn your casual selfie into a clean corporate headshot in under two minutes.
 
 ## Next Step
 Want more practical AI workflows that actually save you time and cash? Follow @letagentswork.
+
+---
+
+Source: https://letagentswork.github.io/guides/0054-agent/
+
+# Build Your First Google AI Agent (Free Guide)
+Get a working digital employee in under 30 minutes - no coding required.
+
+## What You Need
+**Required:**
+- Google Workspace account (free) or personal Gmail (works but limited)
+- Access to Google Cloud Console (free tier available)
+- Vertex AI Agent Builder access (free to explore)
+
+**Costs:**
+- Free tier covers basic agent testing
+- Advanced features require paid Vertex AI ($0.10-0.50/hour typically)
+- Check pricing at cloud.google.com/vertex-ai/pricing
+
+**Check your access:** Go to console.cloud.google.com/vertex-ai → Agents tab. If you don't see it, enable Vertex AI API.
+
+## Step-by-Step Setup
+
+1. **Enable Vertex AI**
+   - Go to console.cloud.google.com
+   - Navigate to Vertex AI → Agent Builder
+   - Click "Create agent"
+
+2. **Create Basic Agent**
+   - Name: "SupportHelper"
+   - Language: English
+   - Region: us-central1
+   - Leave other defaults
+
+3. **Add Your First Tool**
+   - Click "Add tool" → "Built-in: Text response"
+   - Copy this prompt exactly:
+   ```
+   You are a friendly customer support agent. 
+   Always respond with helpful, concise answers.
+   Never say "I don't know" - instead ask clarifying questions.
+   ```
+
+4. **Test Your Agent**
+   - Click "Test agent" in top right
+   - Try these prompts:
+   - "What are your business hours?"
+   - "How do I reset my password?"
+   - "Do you offer refunds?"
+
+5. **Add Email Handling**
+   - Add tool: "Built-in: Gmail"
+   - Grant permissions when prompted
+   - Set trigger: "When new email arrives"
+   - Filter: from:customers@yourcompany.com
+   - Action: "Label as 'Needs Review'"
+
+6. **Save and Deploy**
+   - Click "Deploy" (free for basic agents)
+   - Copy your agent endpoint URL
+   - Test with curl or Postman
+
+## Common Mistakes & Fixes
+
+**Mistake:** "Permission denied" errors
+- Fix: Enable these APIs in Google Cloud Console:
+  - Vertex AI API
+  - Cloud Run API
+  - Secret Manager API
+
+**Mistake:** Agent gives generic answers
+- Fix: Use the detailed prompt template above, not generic ones
+
+**Mistake:** Email tool doesn't work
+- Fix: Check Gmail permissions in cloud.google.com/apis -> Credentials
+
+**Mistake:** "Quota exceeded" during testing
+- Fix: Wait 24 hours or upgrade to paid plan temporarily
+
+## Next Step
+Follow @letagentswork for weekly agent building tips and real use cases.
+
+---
+
+Source: https://letagentswork.github.io/guides/0055-guide/
+
+# The Claude Daily Limit Survival Guide
+*Turn your standard message limits into a high-output workflow without chasing closed promos.*
+
+## What You Need
+*   **A Claude Account:** Free tier or Pro tier. (Cost: $0 for Free, $20/month for Pro. The workflow below works on both).
+*   **A text document:** To save your reusable prompt templates. (Cost: Free).
+
+## Step-by-Step Workflow
+
+1. **Stop refreshing your billing page.** 
+Anthropic’s recent promotional credit drops are closed to new applicants and restricted to specific existing accounts. Chasing them wastes time. Let's maximize the limits you already have.
+
+2. **Set your permanent system prompt.**
+Stop wasting messages on repeating your background information in every new chat. 
+*Go to your settings or use this as your permanent opening line:*
+> "Act as my senior operations manager. Be concise. Give me bullet points first, then details only if I ask. Never use filler phrases or pleasantries."
+
+3. **Batch your requests.**
+Sending ten separate prompts drains your daily limit fast. Combine your tasks into a single message.
+*Copy and adapt this prompt structure:*
+> "I need help with three items for [Project]. 
+> 1. [Task A] 
+> 2. [Task B] 
+> 3. [Task C] 
+> Review all three and provide a single, unified output."
+
+4. **Recycle your best prompts.**
+When Claude nails a response, ask it to write the prompt it used. Save that prompt in your doc. Reuse it tomorrow. 
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Starting every chat from scratch with casual conversation.
+    *   **Fix:** Use system instructions or a preset opening macro. Skip the small talk to save message counts.
+*   **Mistake:** Believing clickbait about secret credit workarounds.
+    *   **Fix:** Check your billing dashboard directly. If you don't see credits, invest that energy into better prompting.
+
+## Next Step
+Want more practical AI workflows that actually save you time? Follow @letagentswork.
+
+---
+
+Source: https://letagentswork.github.io/guides/0056-setup/
+
+# The Offdefault AI Workflow Blueprint
+*Build a reliable lead-routing backend without the tech headache.*
+
+---
+
+### What You Need
+*   **n8n Account:** The core automation engine. (Cloud has a free trial; self-hosting via Docker is free minus server costs).
+*   **Database:** Airtable or Google Sheets. (Free tiers work fine to start).
+*   **Notification App:** Slack, Telegram, or Discord. (Free plans are plenty).
+*   **AI API Key:** OpenAI or Anthropic account. (Pay-as-you-go, usually under $5 a month for standard business volume).
+
+---
+
+### Step-by-Step Guide for Non-Coders
+
+**Step 1: Create your trigger**
+*   Open n8n and click "New Workflow".
+*   Add a **Webhook** node or a **Form Trigger** node.
+*   This acts as the front door for your incoming leads or customer support tickets.
+
+**Step 2: Add the AI processing node**
+*   Add an **OpenAI** (or Basic LLM Chain) node right after your trigger.
+*   Connect it to your AI provider using your API key.
+*   Paste this exact system prompt into the node settings:
+    > "You are a helpful customer support assistant for [Your Company Name]. Read the incoming message, extract the user's name, email, and core request. Summarize the request in one sentence using a [friendly and professional] tone. Do not make up facts."
+
+**Step 3: Connect your database**
+*   Add an **Airtable** (or Google Sheets) node after the AI node.
+*   Set the action to **Create Record**.
+*   Map the data fields: drag the extracted name, email, and AI summary straight into your table columns.
+
+**Step 4: Set up instant team alerts**
+*   Add a **Slack** (or Telegram) node at the end of the chain.
+*   Set the action to **Send Message**.
+*   Use this message template: 
+    > "New lead alert! 🚨 Name: {{ $json.name }} | Email: {{ $json.email }} | Summary: {{ $json.summary }}"
+
+**Step 5: Test and turn it on**
+*   Click **Execute Workflow** in n8n.
+*   Send a test submission through your trigger form.
+*   Check your database and Slack to confirm the data flowed correctly.
+*   Toggle the workflow to **Active**. It now runs quietly in the background every day.
+
+---
+
+### Common Mistakes and Fixes
+
+*   **Mistake:** Hardcoding your API keys directly into text fields.
+*   **Fix:** Always use n8n's **Credentials** manager to securely store and pull your API keys.
+*   **Mistake:** Workflows breaking silently when a lead sends weird formatting.
+*   **Fix:** Add an **Error Trigger** node to your project canvas that alerts your Slack channel if any step fails.
+
+---
+
+*Want us to build, test, and maintain this exact zero-maintenance system for you in five business days? Reply to our Reel with **SETUP**.*
+
+Follow **@letagentswork** for more practical automation guides.
+
+---
+
+Source: https://letagentswork.github.io/guides/0056-workflow/
+
+# The Offdefault Lead-Capture Workflow
+Stop manual replies and let a basic AI agent handle your inbound leads in the background.
+
+## What You Need
+*   **Google Sheets:** Free (for storing incoming leads).
+*   **Make.com Account:** Free tier available (gives you 1,000 free operations per month).
+*   **OpenAI API Key:** Paid (pay-as-you-go, load $5 to start).
+
+---
+
+## Step-by-Step Setup Guide
+
+### Step 1: Create Your Lead Tracker
+1. Open Google Sheets and create a new blank spreadsheet named "Inbound Leads".
+2. Set up three column headers in Row 1: 
+   * Column A: `Name`
+   * Column B: `Email`
+   * Column C: `Message`
+3. Add one test row of data so your automation has something to read later.
+
+### Step 2: Connect Make.com to Your Sheet
+1. Log into your Make.com account and click **Create a new scenario**.
+2. Add a **Google Sheets** module and select the action **Watch Rows**.
+3. Connect your Google account, select your "Inbound Leads" spreadsheet, and set the limit to `1`.
+4. Run a quick test to make sure Make.com can read your test row.
+
+### Step 3: Add the AI Processing Step
+1. Click the plus icon to add the next module and search for **OpenAI**.
+2. Select the action **Create a Completion** (or **Create a Chat Completion**).
+3. Connect your OpenAI API key.
+4. Copy and paste this exact prompt into the user message field:
+   > "Draft a short, polite, and professional reply to this potential client: {{3.Message}}. Acknowledge their inquiry and let them know we will follow up within 24 hours."
+   *(Note: `{{3.Message}}` links directly to the message column from your Google Sheet module).*
+
+### Step 4: Route the AI Output
+1. Add a final module (such as Gmail or Slack) to send the AI-generated draft to yourself or directly to the client.
+2. Map the output from the OpenAI module into the body of your email or notification message.
+3. Turn your Make.com scenario **ON**. 
+
+---
+
+## Common Mistakes & Fixes
+*   **Error: Make.com fails to trigger instantly.**
+   * *Fix:* On the free tier, Make.com checks for new rows every 15 minutes. For instant triggers, upgrade to a paid Make plan or use a webhook trigger instead of polling.
+*   **Error: OpenAI module returns an "Insufficient Quota" error.**
+   * *Fix:* Your OpenAI account is out of funds. Add a minimum of $5 to your OpenAI billing settings and ensure your API key is active.
+
+---
+
+Want us to build custom multi-step agents directly into your software stack? Follow **@letagentswork** for more practical automation teardowns.
+
+---
+
+Source: https://letagentswork.github.io/guides/0058-template/
+
+# Automated Sound Effect Syncing Guide
+Stop wasting hours hunting through folders. Sync CC0 audio straight onto your timeline automatically.
+
+## What You Need
+*   **Openverse API:** Free access to millions of openly licensed audio files. (Check current rate limits on the official Openverse developer docs).
+*   **Hyperframes:** A web-tech video editor built for AI projects. (Check their site for current free tier or access options).
+*   **Basic Automation Tool:** (Like Make.com or a simple script) to connect the API to your editor.
+
+## Step-by-Step Build
+
+1. **Connect to Openverse**
+   * Go to the Openverse developer portal and request your free API credentials (Client ID and Client Secret). 
+
+2. **Set Your Search Query**
+   * Use this endpoint to search for audio:
+     `https://api.openverse.engineering/v1/audio/`
+   * Add a license filter to grab only public domain work: 
+     `license=cc0`
+
+3. **Download the Audio File**
+   * Pull the direct download URL from the API response JSON.
+   * Save the `.mp3` or `.wav` file to your temporary project folder.
+
+4. **Push to Hyperframes**
+   * Send the downloaded audio file and your target timestamp data to Hyperframes using its web-tech API or project structure.
+   * Example placement payload:
+     ```json
+     {
+       "asset_type": "audio",
+       "url": "YOUR_DOWNLOADED_FILE_URL",
+       "timeline_start_frame": 150
+     }
+     ```
+
+5. **Render Your Video**
+   * Run your Hyperframes render. 
+   * Your sound effects drop onto the exact timeline frames automatically.
+
+## Common Mistakes & Fixes
+* **Mistake:** Audio drops in at the wrong second.
+  * **Fix:** Double-check your frame rate settings (e.g., 24fps vs 30fps) in Hyperframes so your timeline math matches your video export.
+* **Mistake:** API returns a 403 Forbidden error.
+  * **Fix:** Make sure you included your proper OAuth2 Bearer token in the Openverse API request header.
+
+Want more practical builds like this? Follow @letagentswork.
+
+---
+
+Source: https://letagentswork.github.io/guides/0060-workflow/
+
+# Autonomous AI Lead Generation Workflow
+**Promise:** Build a free daily lead engine that finds, scores, and drafts custom outreach while you sleep.
+
+---
+
+## What You Need
+*   **Apify:** Scrapes local business profiles. *(Free tier gives you $5/month in credits, which covers this workflow).*
+*   **Make.com:** Connects your tools without code. *(Free tier gives you 1,000 operations per month).*
+*   **Google Sheets:** Stores your qualified leads. *(100% Free).*
+*   **Claude (Anthropic):** Scores leads and writes outreach. *(Free web tier or low-cost API credits; API usage for this scale costs pennies).*
+*   **Total Monthly Cost:** $0 on free tiers.
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Set Up Your Database
+1. Open Google Sheets and create a new sheet named "Daily Leads".
+2. Add these exact column headers in Row 1:
+   * `Company Name`
+   * `Website`
+   * `Score`
+   * `Outreach Draft`
+
+### Step 2: Configure Your Scraper
+1. Create a free account on [Apify](https://apify.com).
+2. Go to the Store and select a scraper (like the Google Maps Scraper or a directory scraper).
+3. Set your target search (e.g., "Digital marketing agencies in Austin").
+4. Set the run schedule to trigger every morning at 7:00 AM.
+
+### Step 3: Connect Make.com
+1. Create a free account on [Make.com](https://www.make.com).
+2. Create a new scenario.
+3. Add the **Apify** module as your trigger ("Watch Actor Runs"). Connect it to your Apify scraper.
+4. Add a **Google Sheets** module ("Add a Row") and connect your "Daily Leads" sheet.
+
+### Step 4: Add Claude to the Chain
+1. Between Apify and Google Sheets, add an **HTTP / Make a Request** module to connect to the Claude API (or use Make's native AI integrations if available on your plan).
+2. Paste this exact prompt into the body, mapping the website data from your scraper:
+
+```text
+You are an expert sales researcher. Review the business website provided below. 
+
+Website URL: [Map Website Field Here]
+Business Name: [Map Title Field Here]
+
+Task 1: Score this prospect from 1 to 10 based on how likely they need professional freelance services (10 being a high-value target).
+Task 2: Write a short, personalized outreach message (under 100 words). Mention one specific thing you notice about their business from their digital presence. Never use hype.
+
+Return your response in this exact format:
+Score: [Number]
+Message: [Your drafted message]
+```
+
+3. Map the output of the Claude module into the `Score` and `Outreach Draft` columns in your Google Sheet.
+
+### Step 5: Test and Turn On
+1. Run the Make.com scenario manually once to test.
+2. Check your Google Sheet to confirm clean data lands in the right columns.
+3. Turn the scenario switch to **ON**. 
+
+---
+
+## Common Mistakes and Fixes
+
+*   **Mistake:** Your scraper pulls irrelevant businesses.
+    *   *Fix:* Add negative keyword filters in Apify or narrow your geographic search radius.
+*   **Mistake:** Make.com stops running due to operation limits.
+    *   *Fix:* Cap your daily scraper run at 10 to 15 leads max to stay well within the 1,000 free monthly operations.
+*   **Mistake:** Claude gives messy responses that break your sheet.
+    *   *Fix:* Explicitly state "Return your response in this exact format" in your prompt, keeping headers standard.
+
+---
+
+## Next Step
+Follow **@letagentswork** for more practical automation builds that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0061-prompt/
+
+# The AI Studio Lighting Guide
+Stop posting flat AI visuals. Get cinematic product shots for zero dollars.
+
+## What You Need
+*   **An AI image generator:** Tools like ChatGPT (DALL-E 3), Microsoft Designer (Image Creator), or Leonardo AI work great.
+*   **Cost:** Free. All mentioned tools offer free tiers or free daily credits.
+
+## Step-by-Step Guide
+
+1. **Open your tool of choice.** Launch your preferred AI image generator in your browser.
+2. **Write your base subject.** Describe your product clearly. 
+   * *Example:* "A minimalist matte black skincare bottle on a stone podium."
+3. **Add Rembrandt lighting.** Type this modifier into your prompt box to create deep, dramatic shadows and a professional focal point.
+   * *Prompt addition:* `...shot with Rembrandt lighting, deep shadows...`
+4. **Layer a softbox fill.** Add this to balance harsh highlights so your details don't get lost in the dark.
+   * *Prompt addition:* `...wide softbox fill, diffused professional studio lighting...`
+5. **Include rim lighting.** This separates your subject cleanly from the background.
+   * *Prompt addition:* `...strong rim lighting, backlight separation...`
+6. **Generate.** Combine them into one prompt, hit generate, and save your cinematic result.
+
+## Common Mistakes & Fixes
+
+* **Mistake:** The shadows are too heavy and you lose product details.
+  * **Fix:** Add "soft ambient fill" to your prompt to lift the shadows slightly.
+* **Mistake:** The subject blends into the background.
+  * **Fix:** Make sure your prompt specifies "strong rim lighting" and contrast the background color from your product.
+
+Follow @letagentswork for more practical AI workflows that save you time and money.
+
+---
+
+Source: https://letagentswork.github.io/guides/0062-guide/
+
+# Get $500 Weekly in Free Claude Credits: A Step-by-Step Guide
+Build custom workflows with zero monthly software expenses.
+
+## What You Need
+- An Anthropic developer account (free)
+- A local agent framework (free)
+- Approved API keys (free)
+- A project to submit for promotional credits (your own project idea)
+
+## Steps to Get $500 Weekly in Free Claude Credits
+1. Open the Anthropic developer console and go to your organization settings.
+2. Submit your project details to get your weekly promotional credits: fill in the project name, description, and category.
+3. Link your approved API keys to your local agent framework: copy and paste the API key into the framework settings.
+4. Deploy tasks that run on the sponsored platform tokens: select the "Use sponsored tokens" option in the task settings.
+5. Verify your account and project details to ensure promotional credits are applied correctly.
+
+## Common Mistakes and Fixes
+- Mistake: Not submitting project details correctly.
+  Fix: Check the Anthropic developer console for project submission guidelines.
+- Mistake: Not linking API keys correctly.
+  Fix: Check the local agent framework documentation for API key integration instructions.
+
+## Next Step
+Follow @letagentswork for more updates on using Claude credits and building custom workflows with zero monthly software expenses.
+
+---
+
+Source: https://letagentswork.github.io/guides/0062-guide/
+
+# Get $500 Weekly in Free Claude Credits: A Step-by-Step Guide
+Build custom workflows with zero monthly software expenses.
+
+## What You Need
+- An Anthropic developer account (free)
+- A local agent framework (free)
+- Approved API keys (free)
+- A project to submit for promotional credits (your own project idea)
+
+## Steps to Get $500 Weekly in Free Claude Credits
+1. Open the Anthropic developer console and go to your organization settings.
+2. Submit your project details to get your weekly promotional credits: fill in the project name, description, and category.
+3. Link your approved API keys to your local agent framework: copy and paste the API key into the framework settings.
+4. Deploy tasks that run on the sponsored platform tokens: select the "Use sponsored tokens" option in the task settings.
+5. Verify your account and project details to ensure promotional credits are applied correctly.
+
+## Common Mistakes and Fixes
+- Mistake: Not submitting project details correctly.
+  Fix: Check the Anthropic developer console for project submission guidelines.
+- Mistake: Not linking API keys correctly.
+  Fix: Check the local agent framework documentation for API key integration instructions.
+
+## Next Step
+Follow @letagentswork for more updates on using Claude credits and building custom workflows with zero monthly software expenses.
+
+---
+
+Source: https://letagentswork.github.io/guides/0063-workflow/
+
+# The 24/7 Booking Assistant
+Stop losing midnight guests to delayed replies and secure reservations while you sleep.
+
+## What You Need
+*   **Make.com Account:** Connects your tools. (Free tier includes 1,000 operations per month).
+*   **OpenAI Account:** Powers the AI responses. (Pay-as-you-go; expect to spend less than $5/month for moderate traffic).
+*   **Property Management Software (PMS):** Where your listings and calendar live (e.g., Hospitable, Guesty, or a connected Google Sheet for testing). *Check your specific PMS documentation for webhook or API access.*
+
+## Step-by-Step Setup Guide
+
+### Step 1: Capture the Incoming Inquiry
+1. Log into Make.com and create a new scenario.
+2. Add a **Webhook** module (Custom Webhook) as your trigger.
+3. Copy the webhook URL and paste it into your PMS or inquiry form's notification settings so new messages ping Make.com instantly.
+
+### Step 2: Process the Question with AI
+1. Add an **OpenAI (Create a Completion)** module next.
+2. Connect your OpenAI API key.
+3. Select model `gpt-4o-mini` for speed and low cost.
+4. Copy and paste this exact system prompt:
+   > "You are a polite, helpful concierge for [Insert Property Name]. Answer the guest's question using only these details: [Insert Property FAQs and Rules]. Keep replies under 3 sentences. If the guest asks to book, provide this direct link: [Insert Booking Link]. If you do not know the answer, reply: 'Let me have our team check on that and get right back to you.'"
+
+### Step 3: Send the Response
+1. Add your messaging module (Gmail, Twilio for SMS, or your PMS integration).
+2. Map the output from the OpenAI module into the message body field.
+3. Turn your Make.com scenario **ON**. 
+
+## Common Mistakes and Fixes
+*   **Mistake:** The AI invents fake amenities or discounts. 
+    *   **Fix:** Tighten your system prompt. Add the phrase: "Do not guess. If the answer is not in the provided details, use the fallback response."
+*   **Mistake:** Scenario stops working after a few days. 
+    *   **Fix:** Check your OpenAI billing balance. Pay-as-you-go accounts require an active credit card on file.
+
+---
+
+Want more practical automations that save you hours? Follow **@letagentswork**.
