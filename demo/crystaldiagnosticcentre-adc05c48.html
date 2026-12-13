@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crystal Diagnostic Centre | Tirupati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    
+    /* Utility */
+    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background-color: #0284c7;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+    .btn-primary:hover { background-color: #0369a1; }
+    .btn-outline {
+      background-color: transparent;
+      border: 1px solid #cbd5e1;
+      color: #334155;
+    }
+    .btn-outline:hover { background-color: #f1f5f9; }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4rem;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .logo-badge {
+      width: 2rem;
+      height: 2rem;
+      background: linear-gradient(135sdeg, #0284c7, #38bdf8);
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 3rem;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.1), transparent 50%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    @media(min-width: 768px) {
+      .hero-grid { grid-template-columns: 1.2fr 0.8fr; }
+      .hero { padding: 6rem 0 5rem; }
+    }
+    .hero h1 {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      color: #0f172a;
+    }
+    .hero h1 span { color: #0284c7; }
+    .hero p {
+      font-size: 1.1rem;
+      color: #475569;
+      margin-bottom: 2rem;
+      max-width: 32rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    
+    /* Interactive Card Placeholder (UI Stand-in) */
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05);
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      background: #f0fdf4;
+      color: #16a34a;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .status-dot {
+      width: 0.5rem;
+      height: 0.5rem;
+      background-color: #16a34a;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.4); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(22, 163, 74, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+    }
+
+    /* Services */
+    .section { padding: 5rem 0; border-top: 1px solid #e2e8f0; }
+    .section-header {
+      text-align: center;
+      max-width: 40rem;
+      margin: 0 auto 3rem;
+    }
+    .section-header h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.75rem;
+    }
+    .section-header p { color: #64748b; font-size: 1.05rem; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media(min-width: 640px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media(min-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .service-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: #0284c7;
+    }
+    .service-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: #e0f2fe;
+      color: #0284c7;
+      border-radius: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+    .service-card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .service-card p { font-size: 0.9rem; color: #64748b; }
+
+    /* Why Us / Stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      background: #0f172a;
+      color: white;
+      border-radius: 1.25rem;
+      padding: 2.5rem;
+      align-items: center;
+    }
+    @media(min-width: 768px) {
+      .stats-grid { grid-template-columns: 1fr 1fr; padding: 3rem; }
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #38bdf8;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Testimonial */
+    .testimonial-card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 1rem;
+      padding: 2rem;
+      max-width: 44rem;
+      margin: 0 auto;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+    }
+    .testimonial-text {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #334155;
+      margin-bottom: 1.5rem;
+    }
+    .testimonial-author {
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .sample-tag {
+      font-size: 0.75rem;
+      background: #f1f5f9;
+      color: #64748b;
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.25rem;
+      margin-left: 0.5rem;
+      font-style: normal;
+    }
+
+    /* Location & Hours */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    @media(min-width: 768px) {
+      .info-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .info-box {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 1rem;
+      padding: 2rem;
+    }
+    .info-box h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+    .info-box p { color: #475569; margin-bottom: 0.75rem; }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      padding: 2rem 0;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-badge">C</div>
+        Crystal Diagnostic Centre
+      </a>
+      <a href="tel:+919908316127" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        +91 99083 16127
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="status-pill">
+          <span class="status-dot"></span> Open & Accepting Patients Today
+        </div>
+        <h1>Accurate Diagnostics, <span>Trusted Care</span> in Tirupati</h1>
+        <p>Advanced laboratory testing and medical imaging delivered with precision right here on Tilak Road.</p>
+        <div class="hero-actions">
+          <a href="tel:+919908316127" class="btn btn-primary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call to Book Test
+          </a>
+          <a href="#location" class="btn btn-outline">View Location</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-card">
+          <h3 style="font-size: 1rem; font-weight: 600; color: #64748b; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Quick Overview</h3>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.95rem;">
+            <li style="display: flex; align-items: center; gap: 0.5rem;">
+              <svg width="18" height="18" fill="none" stroke="#0284c7" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Pathology & Blood Testing
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.5rem;">
+              <svg width="18" height="18" fill="none" stroke="#0284c7" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Advanced Medical Imaging
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.5rem;">
+              <svg width="18" height="18" fill="none" stroke="#0284c7" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Reliable & Timely Reports
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Diagnostic Services</h2>
+        <p>Comprehensive testing capabilities equipped to support your healthcare needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          </div>
+          <h3>Pathology Tests</h3>
+          <p>Routine and specialized blood tests processed with precision equipment.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+          </div>
+          <h3>Digital X-Ray</h3>
+          <p>Clear imaging for diagnostic accuracy with minimal radiation exposure.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+          <h3>Ultrasound Scans</h3>
+          <p>Non-invasive diagnostic imaging performed by experienced technicians.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+          </div>
+          <h3>Health Checkups</h3>
+          <p>Preventive screening packages tailored for individuals and families.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" style="background: #fff;">
+    <div class="container">
+      <div class="stats-grid">
+        <div>
+          <span style="color: #38bdf8; font-weight: 600; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Community Trust</span>
+          <h2 style="font-size: 2rem; margin-top: 0.5rem; margin-bottom: 1rem;">Committed to Tirupati</h2>
+          <p style="color: #94a3b8; font-size: 1.05rem;">We focus on dependable results and accessible patient care right in Reddy and Reddy's Colony.</p>
+        </div>
+        <div style="display: flex; gap: 2rem; justify-content: flex-start; align-items: center;">
+          <div>
+            <div class="stat-number">135+</div>
+            <div style="color: #cbd5e1; font-size: 0.95rem;">Patient Reviews</div>
+          </div>
+          <div style="border-left: 1px solid #334155; padding-left: 2rem;">
+            <div class="stat-number" style="display: flex; align-items: center; gap: 0.25rem;">
+              3.2 <span style="font-size: 1.5rem; color: #fbbf24;">★</span>
+            </div>
+            <div style="color: #cbd5e1; font-size: 0.95rem;">Google Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Patient Feedback</h2>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-text">"Accessible location on Tilak Road with straightforward service. Quick assistance for routine diagnostic tests when needed."</p>
+        <div class="testimonial-author">
+          Local Patient <span class="sample-tag">[sample]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Hours -->
+  <section class="section" id="location" style="background: #fff;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Visit Our Centre</h2>
+        <p>Easily accessible on Tilak Road in Tirupati.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="#0284c7" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Address
+          </h3>
+          <p><strong>Crystal Diagnostic Centre</strong></p>
+          <p>10-13-514, Tilak Rd, Reddy and Reddy's Colony</p>
+          <p>Tirupati, Andhra Pradesh 517501, India</p>
+          <div style="margin-top: 1.5rem;">
+            <a href="tel:+919908316127" class="btn btn-primary" style="width: 100%;">Call +91 99083 16127</a>
+          </div>
+        </div>
+        <div class="info-box">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="#0284c7" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            Working Hours
+          </h3>
+          <p><strong>Monday – Saturday:</strong> 7:00 AM – 8:00 PM</p>
+          <p><strong>Sunday:</strong> 7:00 AM – 1:00 PM</p>
+          <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">Please call ahead to confirm holiday schedules or specialized test timings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Crystal Diagnostic Centre. All rights reserved. &bull; Demo by Offdefault</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
