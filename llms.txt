@@ -59,10 +59,14 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Zero-Cost Client Onboarding](https://letagentswork.github.io/guides/0067-workflow/): You can automate client onboarding without spending a dime
 - [Compare Top AI Models Side-by-Side in a Spreadsheet for $0](https://letagentswork.github.io/guides/0068-template/): Guessing which AI model to use has hidden costs.
 - [Set Up Google's New Gemini AI Coworker for Client Onboarding](https://letagentswork.github.io/guides/0069-agent/): Typing simple prompts into Gemini quickly hits limits for solo founders.
+- [Build a Free Client Onboarding AI Pipeline with n8n and Claude](https://letagentswork.github.io/guides/0070-workflow/): Why pay fifty dollars every single month for basic client onboarding tools when it creates unnecessary software bloat?
+- [Stop Spam Calls Forever With This AI Voice Screener Build](https://letagentswork.github.io/guides/0071-setup/): Stop answering unknown numbers that waste your billable hours.
+- [48h B2B Conversion System: $0 Setup](https://letagentswork.github.io/guides/0072-workflow/): Your CRM is slow, but this agent can reply within 2 days, guaranteed.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
+- [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
