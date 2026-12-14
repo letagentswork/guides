@@ -59,10 +59,14 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Zero-Cost Client Onboarding](https://letagentswork.github.io/guides/0067-workflow/): You can automate client onboarding without spending a dime
 - [Compare Top AI Models Side-by-Side in a Spreadsheet for $0](https://letagentswork.github.io/guides/0068-template/): Guessing which AI model to use has hidden costs.
 - [Set Up Google's New Gemini AI Coworker for Client Onboarding](https://letagentswork.github.io/guides/0069-agent/): Typing simple prompts into Gemini quickly hits limits for solo founders.
+- [Build a Free Client Onboarding AI Pipeline with n8n and Claude](https://letagentswork.github.io/guides/0070-workflow/): Why pay fifty dollars every single month for basic client onboarding tools when it creates unnecessary software bloat?
+- [Stop Spam Calls Forever With This AI Voice Screener Build](https://letagentswork.github.io/guides/0071-setup/): Stop answering unknown numbers that waste your billable hours.
+- [48h B2B Conversion System: $0 Setup](https://letagentswork.github.io/guides/0072-workflow/): Your CRM is slow, but this agent can reply within 2 days, guaranteed.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
+- [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -3358,3 +3362,151 @@ Source: https://letagentswork.github.io/guides/0069-agent/
 
 ## Next step  
 Follow **@letagentswork** for more quick AI‑assistant builds.
+
+---
+
+Source: https://letagentswork.github.io/guides/0070-workflow/
+
+# Client Onboarding Agent Pipeline
+Build your own zero-bloat onboarding system in 15 minutes.
+
+## What You Need
+*   **n8n:** Free if self-hosted (via Docker or desktop app). 
+*   **Claude API (Anthropic):** Pay-as-you-go. Costs pennies per run.
+*   **Notion:** Free account for your project portals.
+*   **Slack:** Free workspace for team alerts.
+*   **Intake Form (Typeform/Tally):** Free tier works great.
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Capture the Form Submission
+1. Open your n8n dashboard and create a new workflow.
+2. Add a **Webhook** node as your trigger.
+3. Paste the webhook URL into your intake form's submission settings.
+4. Submit a test form response so n8n captures the raw data structure.
+
+### Step 2: Parse the Scope with Claude
+1. Add an **Anthropic** node (or an HTTP Request node connected to the Claude API).
+2. Set the Model to `claude-3-5-sonnet-20241022`.
+3. Use this exact prompt in the system message:
+   > "You are an expert operations manager. Extract the client name, project scope, key deliverables, and timeline from the raw intake data provided. Format the output as clean JSON."
+4. Map your form's text field into the user message parameter.
+
+### Step 3: Generate the Notion Project Portal
+1. Add a **Notion** node to your workflow.
+2. Set the resource to **Page** and operation to **Create**.
+3. Select your parent page or database.
+4. Map Claude's JSON output into the page title and content properties. This builds a custom portal automatically.
+
+### Step 4: Notify Your Team in Slack
+1. Add a **Slack** node to the end of your workflow.
+2. Set the operation to **Post Message**.
+3. Select your team channel.
+4. Use this message template:
+   > "🚀 New client onboarded! Client: `{{ $json.client_name }}`. Notion portal created. Let's get to work."
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Claude returns broken JSON that breaks the Notion step.
+    *   **Fix:** Update your Claude prompt to explicitly state: "Return valid JSON only. Do not include markdown code blocks or conversational text."
+*   **Mistake:** Notion node throws a "permission denied" error.
+    *   **Fix:** Open your Notion integrations settings and ensure your n8n integration has access to the specific parent page or database you are writing to.
+
+---
+
+Want more practical builds like this? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0071-setup/
+
+# Stop Spam Calls with AI
+*Build a personal phone screener in 20 minutes that answers unknown numbers so you never lose focus again.*
+
+## What You Need
+*   **Twilio Account:** Used to buy your phone number and handle incoming calls. (Free trial includes credits; about $1/month afterward).
+*   **n8n Account:** Used to build the automation logic visually. (n8n Cloud has a free trial, or self-host for free).
+*   **OpenAI Account:** Powers the voice assistant's brain. (Pay-as-you-go, costs pennies per call).
+*   **Total Cost:** Effectively free to test, under $5/month to run.
+
+---
+
+## Step-by-Step Guide
+
+### 1. Grab a Twilio Phone Number
+1. Log into your Twilio console.
+2. Navigate to **Phone Numbers** > **Manage** > **Buy a number**.
+3. Choose a number with Voice capabilities and buy it (use your free trial credit).
+
+### 2. Set Up Your n8n Workflow
+1. Log into n8n and create a new workflow.
+2. Add a **Webhook** node as your trigger.
+3. Set the HTTP Method to `POST` and copy the Production URL.
+
+### 3. Connect Twilio to n8n
+1. Go back to your Twilio console and click on your new phone number.
+2. Scroll down to the **Voice Configuration** section.
+3. Under "A Call Comes In", select **Webhook** and paste your n8n Webhook URL. Set the method to `POST`. Save your changes.
+
+### 4. Add the AI Brain
+1. In n8n, connect an **OpenAI** node to your Webhook node.
+2. Select the `gpt-4o-mini` model for fast, cheap responses.
+3. Copy and paste this exact prompt into the system message:
+   ```text
+   You are a polite, professional executive assistant. Greet the caller warmly, ask for their name, and ask for the specific purpose of their call. If it is a sales pitch, robocall, or spam, politely tell them the owner is unavailable and end the call. If it is a legitimate client or urgent matter, confirm their details and let them know you are passing the message along. Keep your responses short and conversational.
+   ```
+
+### 5. Route the Real Clients
+1. Connect a **Twilio** node after the AI node.
+2. Set the action to **Send SMS**.
+3. Enter your real, personal phone number as the recipient.
+4. Set the message body to output the AI's summary of the call.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** Twilio returns a 404 error when someone calls.
+    *   **Fix:** Make sure your n8n workflow is switched to **Active** in the top right corner.
+*   **Mistake:** The AI sounds robotic or takes too long to reply.
+    *   **Fix:** Double-check that you are using `gpt-4o-mini` and that your system prompt is concise.
+
+---
+
+## Next Step
+Follow [@letagentswork](https://instagram.com) for more practical AI builds that give you your deep work hours back.
+
+---
+
+Source: https://letagentswork.github.io/guides/0072-workflow/
+
+# 48-Hour Agency Service Workflow Guide
+Get a guaranteed 48-hour response time for your B2B conversions with our step-by-step guide.
+
+## What You Need
+- n8n account (free)
+- Email account (free, e.g., Gmail)
+- AI writer tool account (e.g., Language Tool, free plan available)
+- Total cost: less than $5 per month
+
+## Steps to Set Up Your Workflow
+1. **Create an n8n workflow**: Log in to your n8n account, click on "Workflows" and then "Add Workflow". Name your workflow (e.g., "48-Hour Agency Service").
+2. **Add a trigger node**: Click on "Add Node", search for "Webhook", and select it. Configure the node with "HTTP Method" set to "POST" and "Path" to a unique string (e.g., "/lead").
+3. **Create an AI agent node**: Search for "Language Tool" (or your chosen AI writer tool), select it, and configure the node with your AI writer tool credentials. Set the "Prompt" to: "Write a personalized email to a lead based on their company name and industry".
+4. **Add an email node**: Search for "Email" (e.g., "Gmail"), select it, and configure the node with your email account credentials. Set the "To" field to the lead's email address and the "Body" field to the output of the AI agent node.
+5. **Add a delay node**: Search for "Delay", select it, and set the "Delay" to "48 hours".
+6. **Add a second email node**: Repeat step 4, but set the "Body" field to a follow-up email message (e.g., "Following up on our previous email...").
+7. **Connect the nodes**: Connect the nodes in the following order: Trigger -> AI Agent -> Email -> Delay -> Email.
+8. **Test your workflow**: Click on "Execute Workflow" and test your workflow with a sample lead.
+
+## Common Mistakes and Fixes
+- **Incorrect node configuration**: Check your node settings and credentials.
+- **Workflow not triggering**: Check your webhook URL and test it with a tool like Postman.
+- To check if your AI writer tool or email service has specific requirements or restrictions, visit their official documentation.
+
+## Next Step
+Follow @letagentswork for more workflow guides and tips on automating your agency service.
