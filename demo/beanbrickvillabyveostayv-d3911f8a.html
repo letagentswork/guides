@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Brick Villa by VEO, StayVista | Chikkamagaluru</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0c0f0e;
+            --surface: #141917;
+            --surface-hover: #1c2420;
+            --border: rgba(255, 255, 255, 0.08);
+            --border-hover: rgba(255, 255, 255, 0.18);
+            --text-main: #f4f5f4;
+            --text-muted: #9ba19d;
+            --accent: #d4a373;
+            --accent-subtle: rgba(212, 163, 115, 0.15);
+            --green: #588157;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Newsreader', serif;
+            font-weight: 400;
+        }
+
+        /* Utility */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: rgba(12, 15, 14, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            height: 72px;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 1.05rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: var(--text-main);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-cta {
+            background: var(--text-main);
+            color: var(--bg);
+            padding: 0.6rem 1.25rem;
+            border-radius: 100px;
+            font-weight: 500;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 10rem 0 6rem;
+            position: relative;
+            border-bottom: 1px solid var(--border);
+            background: radial-gradient(circle at 50% 20%, rgba(88, 129, 87, 0.12) 0%, transparent 60%);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.85rem;
+            background: var(--accent-subtle);
+            border: 1px solid rgba(212, 163, 115, 0.3);
+            border-radius: 100px;
+            font-size: 0.8125rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            max-width: 900px;
+        }
+
+        .hero h1 i {
+            color: var(--accent);
+            font-style: normal;
+        }
+
+        .hero p {
+            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #121412;
+            padding: 0.85rem 1.75rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            filter: brightness(1.1);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 0.85rem 1.75rem;
+            border-radius: 8px;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--border-hover);
+            background: var(--surface-hover);
+        }
+
+        /* Villa Preview UI */
+        .preview-card-container {
+            margin-top: 4rem;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--surface);
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .villa-mockup-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media(max-width: 768px) {
+            .villa-mockup-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .mockup-main-img {
+            height: 360px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #1f2b24 0%, #101613 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2rem;
+            position: relative;
+            border: 1px solid var(--border);
+        }
+
+        .mockup-side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mockup-pill {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .mockup-pill h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .mockup-pill p {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin: 0;
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 600px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            line-height: 1.15;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Amenities Grid */
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .amenity-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.2s ease;
+        }
+
+        .amenity-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-2px);
+        }
+
+        .amenity-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            background: var(--accent-subtle);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            font-weight: 600;
+        }
+
+        .amenity-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .amenity-card p {
+            color: var(--text-muted);
+            font-size: 0.925rem;
+        }
+
+        /* Why Choose Us / Trust */
+        .trust-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media(max-width: 768px) {
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .trust-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .stat-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 2rem;
+            border-radius: 12px;
+        }
+
+        .stat-box .number {
+            font-size: 2.5rem;
+            font-family: 'Newsreader', serif;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+            line-height: 1;
+        }
+
+        .stat-box .label {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        /* Testimonial */
+        .testimonial-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 3rem;
+            position: relative;
+        }
+
+        .testimonial-text {
+            font-size: clamp(1.25rem, 2vw, 1.5rem);
+            line-height: 1.4;
+            font-family: 'Newsreader', serif;
+            margin-bottom: 1.5rem;
+            color: #eaebe9;
+        }
+
+        .testimonial-author {
+            font-size: 0.925rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .badge-sample {
+            display: inline-block;
+            font-size: 0.7rem;
+            padding: 0.15rem 0.5rem;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Location & Hours */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        @media(max-width: 768px) {
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-group {
+            margin-bottom: 2rem;
+        }
+
+        .info-group h4 {
+            font-size: 1rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .info-group p {
+            font-size: 1.125rem;
+            color: var(--text-main);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            border-top: 1px solid var(--border);
+            background: var(--bg);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .footer-brand {
+            font-size: 0.925rem;
+            color: var(--text-muted);
+        }
+
+        .offdefault-credit {
+            font-size: 0.875rem;
+            color: var(--accent);
+            background: var(--accent-subtle);
+            padding: 0.4rem 0.85rem;
+            border-radius: 6px;
+            border: 1px solid rgba(212, 163, 115, 0.2);
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .offdefault-credit:hover {
+            filter: brightness(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                Bean Brick Villa <span>by StayVista</span>
+            </a>
+            <a href="https://wa.me/?text=Hi,%20I'm%20interested%20in%20booking%20Bean%20Brick%20Villa%20in%20Chikkamagaluru." target="_blank" class="nav-cta">Inquire / Book</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-badge">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" fill="currentColor"/></svg>
+                    Nallur, Chikkamagaluru • 4BHK Villa
+                </div>
+                <h1>Your private hill sanctuary, surrounded by <i>coffee plantations.</i></h1>
+                <p>Welcome to Bean Brick Villa by VEO — a spacious 4BHK retreat featuring a pet-friendly garden and crisp Western Ghats air.</p>
+                
+                <div class="hero-actions">
+                    <a href="https://wa.me/?text=Hi,%20I'd%20like%20to%20check%20availability%20for%20Bean%20Brick%20Villa." target="_blank" class="btn-primary">
+                        Check Availability
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.3335 8H12.6668M12.6668 8L8.00016 3.3335M12.6668 8L8.00016 12.6668" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#amenities" class="btn-secondary">Explore Villa</a>
+                </div>
+
+                <div class="preview-card-container">
+                    <div class="villa-mockup-grid">
+                        <div class="mockup-main-img">
+                            <div style="position: absolute; top: 1rem; right: 1rem; background: rgba(0,0,0,0.6); backdrop-filter: blur(8px); padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.75rem; border: 1px solid var(--border);">StayVista Verified</div>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">4BHK Private Estate</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Designed for families, groups, and pet owners looking for calm.</p>
+                        </div>
+                        <div class="mockup-side-stack">
+                            <div class="mockup-pill">
+                                <h4>Pet-Friendly</h4>
+                                <p>Spacious private garden for your pets to roam freely.</p>
+                            </div>
+                            <div class="mockup-pill">
+                                <h4>Coffee Country</h4>
+                                <p>Located in Nallur, heart of Chikkamagaluru.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section -->
+        <section id="amenities">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Everything you need for a restful stay</h2>
+                    <p>Thoughtfully appointed spaces crafted for privacy, comfort, and deep relaxation.</p>
+                </div>
+
+                <div class="amenities-grid">
+                    <div class="amenity-card">
+                        <div class="amenity-icon">4B</div>
+                        <h3>4 BHK Bedrooms</h3>
+                        <p>Spacious, air-conditioned rooms designed with cozy rustic touches and modern plush bedding.</p>
+                    </div>
+                    <div class="amenity-card">
+                        <div class="amenity-icon">🐾</div>
+                        <h3>Pet-Friendly Garden</h3>
+                        <p>A lush, secure private lawn where your four-legged companions can play safely while you unwind.</p>
+                    </div>
+                    <div class="amenity-card">
+                        <div class="amenity-icon">☕</div>
+                        <h3>Estate Vibe</h3>
+                        <p>Immerse yourself in the rich greenery and aroma of Chikkamagaluru's legendary coffee estates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Reviews Section -->
+        <section>
+            <div class="container">
+                <div class="trust-grid">
+                    <div>
+                        <div class="section-header" style="margin-bottom: 2rem;">
+                            <h2>Trusted hospitality by StayVista</h2>
+                            <p>We pride ourselves on genuine, transparent hospitality and maintaining high standards of cleanliness and comfort.</p>
+                        </div>
+                        <div class="trust-stats">
+                            <div class="stat-box">
+                                <div class="number">4.0</div>
+                                <div class="label">Google Rating</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="number">4</div>
+                                <div class="label">Private Bedrooms</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="testimonial-box">
+                            <p class="testimonial-text">"An absolute peace haven. The private garden was perfect for our dog, and the weather in Nallur made mornings magical."</p>
+                            <div class="testimonial-author">
+                                <span>Verified Guest</span>
+                                <span class="badge-sample">[sample]</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Section -->
+        <section id="location">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Location & Inquiries</h2>
+                    <p>Situated in the serene hill town of Nallur, Chikkamagaluru.</p>
+                </div>
+
+                <div class="location-grid">
+                    <div>
+                        <div class="info-group">
+                            <h4>Address</h4>
+                            <p>Nallur, Chikkamagaluru, Karnataka 577101, India</p>
+                        </div>
+                        <div class="info-group">
+                            <h4>Check-in / Check-out</h4>
+                            <p>Standard StayVista timings (Check-in: 2:00 PM, Check-out: 11:00 AM)</p>
+                        </div>
+                        <div class="info-group">
+                            <h4>Direct Booking / Support</h4>
+                            <p style="margin-bottom: 1rem; color: var(--text-muted); font-size: 0.95rem;">Book seamlessly via StayVista or drop us a message to plan your trip.</p>
+                            <a href="https://wa.me/?text=Hi,%20I%20would%20like%20to%20know%20more%20about%20Bean%20Brick%20Villa%20availability." target="_blank" class="btn-primary">Chat on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="map-placeholder">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1rem; color: var(--accent);"><path d="M12 21s-6-5.65-6-10a6 6 0 1 1 12 0c0 4.35-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>
+                            <p style="font-weight: 500; color: var(--text-main); margin-bottom: 0.25rem;">Nallur, Chikkamagaluru</p>
+                            <p style="font-size: 0.85rem;">Karnataka 577101, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                &copy; Bean Brick Villa by VEO, StayVista. All rights reserved.
+            </div>
+            <a href="https://offdefault.com" target="_blank" class="offdefault-credit">
+                Demo by Offdefault
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
