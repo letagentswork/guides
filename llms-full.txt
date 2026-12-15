@@ -62,11 +62,18 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Free Client Onboarding AI Pipeline with n8n and Claude](https://letagentswork.github.io/guides/0070-workflow/): Why pay fifty dollars every single month for basic client onboarding tools when it creates unnecessary software bloat?
 - [Stop Spam Calls Forever With This AI Voice Screener Build](https://letagentswork.github.io/guides/0071-setup/): Stop answering unknown numbers that waste your billable hours.
 - [48h B2B Conversion System: $0 Setup](https://letagentswork.github.io/guides/0072-workflow/): Your CRM is slow, but this agent can reply within 2 days, guaranteed.
+- [Company Map: Copperpot Kitchen Ops AI Agents in 45 Seconds](https://letagentswork.github.io/guides/0073-steps/): Late-night catering questions to email can be a huge time waster
+- [Transform Selfies to Pro Headshots](https://letagentswork.github.io/guides/0074-guide/): You can edit anything now
+- [Automate Workflows with New AI Mini Agents](https://letagentswork.github.io/guides/0075-agent/): OpenAI and Google have two new mini agents that fix manual workflow problems.
+- [Build a Free Open-Source Voice Cloning Alternative (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0076-setup/): You need a free open-source tool on your machine to stop paying for voice subscriptions.
+- [Set Up Your Free Local Voice Lab (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0077-prompt/): Here are 3 free components for your editing rig.
+- [Free Voice Clone: $0 Setup Guide](https://letagentswork.github.io/guides/0078-steps/): Stop paying five bucks a month for voice clones. You can build your own for free with open-source tools right now.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
 - [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
+- [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/blog/free-ai-certifications-resume/): Learn how to earn 4 free AI certifications in under 3 hours to boost your resume and LinkedIn profile today.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -3510,3 +3517,359 @@ Get a guaranteed 48-hour response time for your B2B conversions with our step-by
 
 ## Next Step
 Follow @letagentswork for more workflow guides and tips on automating your agency service.
+
+---
+
+Source: https://letagentswork.github.io/guides/0073-steps/
+
+# Build Your Company Map with Let Agents Work
+Get a step-by-step guide to automating your business operations with AI agents.
+
+## What You Need
+- A Copperpot Kitchen demo account (free)
+- An Ops department account (free trial, then $20/month)
+- Four AI agent licenses (free trial, then $10/month each)
+- A computer or mobile device with internet access (you likely already have this)
+
+## Steps to Build Your Company Map
+1. Sign up for a Copperpot Kitchen demo account at [www.copperpotkitchen.com](http://www.copperpotkitchen.com) and click on "Get Started".
+2. Create an Ops department account and set up your four AI agents: Stock Watcher, Order Placer, Shift Manager, and Briefing Agent.
+3. Configure the Stock Watcher agent to send alerts when an ingredient is running low (at 20% or less) by setting the "Low Stock Threshold" to 20.
+4. Set up the Order Placer agent to create a draft order by copying and pasting the following prompt: "Create a draft order for [ingredient name] when stock level falls below 20%".
+5. Approve the draft order with one tap by setting the "Order Approval" setting to "One-Tap Approval".
+
+## Common Mistakes and Fixes
+- Forgetting to set the "Low Stock Threshold" will prevent the Stock Watcher agent from sending alerts. Check your settings and adjust as needed.
+- If the Order Placer agent is not creating draft orders, check that the prompt is copied correctly and that the "Order Approval" setting is enabled.
+
+## Next Step
+Follow @letagentswork for more tutorials and tips on automating your business operations with AI agents.
+
+---
+
+Source: https://letagentswork.github.io/guides/0074-guide/
+
+# Unlock ChatGPT's Photo Editing Secrets for Free
+Get professional-looking headshots from your selfies using ChatGPT's hidden codes.
+
+- What you need: 
+  - A ChatGPT account (free)
+  - A photo to edit (your selfie)
+  - A computer or mobile device with internet access (no additional cost)
+
+1. Open ChatGPT and upload your photo or provide a link to it.
+2. Ask ChatGPT to edit your photo using the prompt: "Edit this photo into a professional headshot with a studio background."
+3. For more advanced edits, use specific codes like "Remove background" or "Apply a portrait filter."
+4. Refine your edit by asking ChatGPT to "Make the lighting softer" or "Adjust the contrast."
+5. Download your edited photo.
+
+- Common mistakes and fixes:
+  - If ChatGPT doesn't understand your prompt, try rephrasing it or checking the official ChatGPT documentation for guidance.
+  - For best results, use high-quality photos and be specific with your edit requests.
+
+- Next step: Follow @letagentswork for more tips on leveraging AI tools like ChatGPT for creative projects.
+
+---
+
+Source: https://letagentswork.github.io/guides/0075-agent/
+
+# The Mini-Agent Workflow Guide
+Stop wasting fifteen hours a week on manual copy-pasting. Here is how to set up your first two mini agents for free.
+
+## What You Need
+* **OpenAI Account:** Free tier (for your support agent).
+* **Google Account:** Free tier via Gemini (for your newsletter agent).
+* **Cost:** $0. Both platforms offer free tiers that handle these routine tasks.
+
+## Step-by-Step Setup
+
+### Step 1: Build Your Support Agent
+1. Open ChatGPT and start a new custom chat or GPT.
+2. Paste this system prompt into the configuration:
+   > "You are a polite customer support agent for [Your Business]. Review incoming support tickets. Draft clear, concise replies addressing the user's core issue. Match a friendly, practical tone. Never make up refund policies; flag them for human review."
+3. Save your instructions.
+
+### Step 2: Build Your Newsletter Agent
+1. Open Google Gemini.
+2. Paste this system prompt to set up your workflow:
+   > "You are a practical content assistant. Take these raw notes and draft a weekly newsletter. Use short paragraphs, clear headings, and a direct tone. Keep the final draft under 400 words."
+3. Save your prompt template in a notes app for quick weekly access.
+
+### Step 3: Run Your First Test
+1. Feed one real, past support ticket into your ChatGPT agent to check the output.
+2. Paste a week of rough bullet points into your Gemini agent. 
+3. Review the drafts. Adjust your prompt details if the tone is off.
+4. Only use the agents for live tasks after a successful test run.
+
+## Common Mistakes & Fixes
+* **Mistake:** Giving the agent zero context about your business.
+  * **Fix:** Add a three-sentence background paragraph to your initial prompt explaining what you sell and who your audience is.
+* **Mistake:** Letting agents send messages or emails automatically without human review.
+  * **Fix:** Always keep yourself as the final editor. Read the draft before hitting send.
+
+## Next Step
+Want more practical workflows? Follow @letagentswork for weekly builds that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0076-setup/
+
+# Local Voice Cloning Guide
+Stop paying $22/month for ElevenLabs and run voice cloning locally for free.
+
+## What You Need
+* **A Computer:** Mac, Windows, or Linux. (An NVIDIA GPU helps it run fast, but a CPU works too). **Cost: $0.**
+* **Git:** To download the code. **Cost: $0.**
+* **Python (3.10 or newer):** To run the scripts. **Cost: $0.**
+* **An Open-Source Repo:** We use community voice cloning models from GitHub (like Coqui XTTS). **Cost: $0.**
+
+---
+
+## Step-by-Step Build Guide
+
+### Step 1: Install Git and Python
+If you don't have them yet, download and install [Git](https://git-scm.com/) and [Python](https://www.python.org/). 
+*Check your install by opening your terminal and typing:*
+`git --version`
+`python --version`
+
+### Step 2: Clone the Repository
+Open your terminal (Command Prompt on Windows, Terminal on Mac). Run this command to download the open-source voice cloning project:
+```bash
+git clone https://github.com/coqui-ai/TTS
+```
+*(Note: Replace with your preferred active voice cloning repository URL if needed).*
+
+### Step 3: Install Dependencies
+Navigate into the new folder and install the required Python packages and PyTorch:
+```bash
+cd TTS
+pip install -r requirements.txt
+```
+*(Check PyTorch's official site if you need specific GPU acceleration commands for your graphics card).*
+
+### Step 4: Add Your Audio Sample
+Record or find a clean, 5-second audio clip of the target voice. 
+* Drop this file directly into the `input` folder of your project directory.
+* Make sure there is no background noise for the best clone quality.
+
+### Step 5: Run the Inference Script
+Generate your custom audio without cloud limits. Run the local generation command in your terminal:
+```bash
+python inference.py --input_path input/sample.wav --text "Your text goes here."
+```
+Your computer will process the audio locally. Your generated file will appear in the output folder. Zero monthly bills. Unlimited generation.
+
+---
+
+## Common Mistakes & Fixes
+
+* **"Command not found: pip" or "python"**
+  * *Fix:* Reinstall Python and make sure to check the box that says "Add Python to PATH" during setup.
+* **Generation is extremely slow**
+  * *Fix:* You are likely running on your CPU instead of a GPU. Check your PyTorch installation to ensure it detects your graphics card.
+* **Audio output sounds robotic or clipped**
+  * *Fix:* Your input sample was too short or had background noise. Use a clean, studio-quality 5-to-10-second WAV file.
+
+---
+
+Want more builds like this? Follow **@letagentswork** for practical AI guides that keep your wallet happy.
+
+---
+
+Source: https://letagentswork.github.io/guides/0077-prompt/
+
+# Build Your Free Local Voice Lab
+Clone your voice locally and cancel your monthly subscriptions for good.
+
+## What You Need
+*   **A Computer:** Mac, Windows, or Linux with a microphone.
+*   **Git:** Free tool to download code. (Check git-scm.com)
+*   **Python:** Free programming language (Version 3.10 or 3.11 recommended). (Check python.org)
+*   **Open-Source Repo:** We use standard open-source TTS models like Coqui XTTS.
+*   **Total Cost:** $0.
+
+---
+
+## Step-by-Step Setup Guide
+
+### Step 1: Install Python and Git
+If you don't have them yet, download and install Git and Python on your machine. Make sure to check the box that says "Add Python to PATH" during the Windows installation.
+
+### Step 2: Clone the Repository
+Open your terminal (Mac) or Command Prompt/PowerShell (Windows). Run this command to download the voice lab files:
+```bash
+git clone https://github.com/coqui-ai/TTS.git
+```
+Then, move into the new folder:
+```bash
+cd TTS
+```
+
+### Step 3: Install Dependencies
+Install the required tools so the program can run on your computer. Run this command in your terminal:
+```bash
+pip install -e .
+```
+*(Note: This might take a few minutes depending on your internet speed.)*
+
+### Step 4: Record Your Voice Sample
+Record a clean, 60-second audio clip of your voice speaking clearly in a quiet room. 
+*   Save the file as a `.wav` format.
+*   Drop this audio file directly into your project's training or target folder.
+
+### Step 5: Run the Inference Script
+Generate your custom audio. Run the text-to-speech command in your terminal, pointing it to your new voice file:
+```bash
+tts --text "Type what you want your voice to say right here." --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav "path/to/your-audio.wav" --language_idx en
+```
+Your computer will process the audio locally. Your recurring software cost is now zero dollars.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Error: "Python is not recognized as a command"**
+    *   *Fix:* Python isn't added to your system PATH. Reinstall Python and check the "Add to PATH" box.
+*   **Generated voice sounds robotic or choppy**
+    *   *Fix:* Your input audio sample had background noise. Record a new 60-second sample in a quiet room with a decent microphone.
+*   **Out of memory errors**
+    *   *Fix:* Running local AI takes hardware power. Close heavy applications like video editors or games while running the inference script.
+
+---
+
+Want more practical AI builds that save you money? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0078-steps/
+
+# Build Your Own Voice Clone for Free  
+Run a private, unlimited voice model on your own machine — no subscriptions, no cloud, no data leaving your computer.
+
+---
+
+## What You Need
+
+| Tool | Purpose | Cost | Where to Get |
+|------|---------|------|--------------|
+| **Python 3.10+** | Runtime for all tools | Free | [python.org](https://www.python.org/downloads/) |
+| **Git** | Clone repositories | Free | [git-scm.com](https://git-scm.com/) |
+| **FFmpeg** | Audio cleaning & conversion | Free | [ffmpeg.org](https://ffmpeg.org/download.html) or `winget install ffmpeg` / `brew install ffmpeg` / `sudo apt install ffmpeg` |
+| **Whisper (OpenAI)** | Speech-to-text for transcripts | Free (local) | `pip install openai-whisper` |
+| **Coqui TTS (XTTS v2)** | Voice cloning & synthesis | Free (open-source) | `pip install coqui-tts` |
+| **NVIDIA GPU (8 GB+ VRAM)** | *Recommended* for speed | You already have it or $0 | Check: `nvidia-smi` |
+| **CPU fallback** | Works without GPU, slower | $0 | Any modern laptop/desktop |
+| **1–2 min clean audio** | Your voice sample (WAV, 16 kHz, mono) | $0 | Record in Audacity / phone / OBS |
+
+**Total software cost: $0.**  
+**Hardware cost: $0 if you already own a compatible machine.**  
+**Electricity: pennies per hour.**
+
+> ⚠️ Coqui.ai (the company) shut down in 2024. The open-source `coqui-tts` library and XTTS v2 model weights remain on GitHub and Hugging Face. They are community-maintained. Verify current status: [github.com/coqui-ai/TTS](https://github.com/coqui-ai/TTS)
+
+---
+
+## Step-by-Step Guide (Non-Coder Friendly)
+
+### 1. Set Up a Clean Workspace
+```bash
+mkdir voice-clone && cd voice-clone
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# macOS/Linux:
+source venv/bin/activate
+```
+
+### 2. Install Core Tools
+```bash
+pip install --upgrade pip
+pip install openai-whisper coqui-tts torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# If no NVIDIA GPU, drop `--index-url ...` and use CPU-only PyTorch:
+# pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+```
+
+### 3. Prepare Your Voice Sample
+- Record 60–120 seconds of **clear, natural speech** (no music, no reverb).
+- Save as `my_voice.wav` (16 kHz, mono, 16-bit PCM).
+- Convert if needed:
+```bash
+ffmpeg -i input.m4a -ar 16000 -ac 1 -c:a pcm_s16le my_voice.wav
+```
+
+### 4. Generate Transcript with Whisper
+```bash
+whisper my_voice.wav --model base --language en --output_format txt
+```
+- Output: `my_voice.txt` — copy the text inside. You’ll need it for training.
+
+### 5. Clone the Voice (XTTS v2 Fine-Tune)
+```bash
+tts --text "This is a test of my cloned voice." \
+    --model_name tts_models/multilingual/multi-dataset/xtts_v2 \
+    --speaker_wav my_voice.wav \
+    --language en \
+    --out_path output.wav
+```
+- First run downloads ~1.5 GB model weights. Wait.
+- `output.wav` = your first clone.
+
+### 6. (Optional) Fine-Tune for Better Quality
+> Requires 8 GB+ VRAM. Skip if on CPU — base XTTS v2 already works well.
+
+```bash
+# Create training manifest
+echo '{"audio_filepath": "my_voice.wav", "text": "PASTE_TRANSCRIPT_HERE", "speaker_name": "me"}' > train.jsonl
+
+# Fine-tune (takes 10–30 min on RTX 3080)
+python -m TTS.bin.train_xtts \
+    --model_name tts_models/multilingual/multi-dataset/xtts_v2 \
+    --train_csv train.jsonl \
+    --output_path ./my_xtts \
+    --epochs 3 \
+    --batch_size 2 \
+    --grad_accum 4
+```
+- Use your fine-tuned model:
+```bash
+tts --text "Hello from my fine-tuned clone." \
+    --model_path ./my_xtts/best_model.pth \
+    --config_path ./my_xtts/config.json \
+    --speaker_wav my_voice.wav \
+    --language en \
+    --out_path fine_tuned.wav
+```
+
+### 7. Use It Anywhere
+- Drop `output.wav` or `fine_tuned.wav` into your editor (DaVinci, Premiere, Audacity, CapCut).
+- Automate with a script:
+```bash
+# generate.py
+from TTS.api import TTS
+tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2", gpu=True)
+tts.tts_to_file(text="Your script here.", speaker_wav="my_voice.wav", language="en", file_path="line.wav")
+```
+Run: `python generate.py`
+
+---
+
+## Common Mistakes & Fixes
+
+| Symptom | Cause | Fix |
+|--------|-------|-----|
+| `ModuleNotFoundError: TTS` | Wrong env or install failed | Re-run `pip install coqui-tts` inside active venv |
+| `CUDA out of memory` | GPU VRAM full | Use `--batch_size 1`, close browser, or run on CPU |
+| Clone sounds robotic / muffled | Noisy or short sample | Re-record: 2 min, quiet room, pop filter, 16 kHz mono WAV |
+| Whisper transcript is wrong | Accent / background noise | Use `--model medium` or `--model large` (slower, better) |
+| `ffmpeg: command not found` | Not in PATH | Reinstall FFmpeg, restart terminal, verify `ffmpeg -version` |
+| Model download fails | Network / Hugging Face rate limit | Set `HF_HUB_OFFLINE=0`, retry, or use VPN |
+| Fine-tune crashes at epoch 1 | VRAM < 8 GB | Reduce `batch_size` to 1, increase `grad_accum` to 8 |
+| Output has weird artifacts | Sample rate mismatch | Ensure `my_voice.wav` is exactly 16000 Hz mono |
+
+> Not sure if your GPU works? Run: `python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU only')"`
+
+---
+
+## Next Step
+Follow **@letagentswork** for more local-AI builds that save money and keep your data yours.
