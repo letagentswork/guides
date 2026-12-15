@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Your Own Voice Clone for Free · Let Agents Work</title>
+<meta name="description" content="Run a private, unlimited voice model on your own machine — no subscriptions, no cloud, no data leaving your computer.">
+<meta property="og:title" content="Build Your Own Voice Clone for Free">
+<meta property="og:description" content="Run a private, unlimited voice model on your own machine — no subscriptions, no cloud, no data leaving your computer.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://letagentswork.github.io/guides/0078-steps/">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://letagentswork.github.io/guides/0078-steps/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>:root{--paper:#F6F4EE;--ink:#0A0A0A;--pink:#FF3D7F;--mint:#3DFFB3;--muted:#5b5b57;--line:#0A0A0A1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.brand em{font:italic 400 23px "Instrument Serif",Georgia,serif;color:var(--pink)}
+.tag{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;white-space:nowrap}
+main.wrap{flex:1;width:100%;padding-top:28px;padding-bottom:8px}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:6px 0 18px}
+h1 em,.hero em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--pink)}
+h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.25}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p,ul,ol,blockquote,pre{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+blockquote{border-left:4px solid var(--pink);background:#fff;padding:12px 16px;border-radius:0 10px 10px 0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:#0A0A0A0d;padding:2px 5px;border-radius:5px}
+pre{background:var(--ink);color:#EDEDED;padding:14px 16px;border-radius:12px;overflow-x:auto;box-shadow:4px 4px 0 var(--mint)}
+pre code{background:none;padding:0;color:inherit;font-size:13.5px;line-height:1.55}
+hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.kicker{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.made{font:13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+footer{margin-top:28px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:30px;padding-bottom:34px;text-align:center}
+footer p{margin:0 0 14px;font-size:18px}
+footer em{font-family:"Instrument Serif",Georgia,serif;color:var(--pink);font-size:22px}
+.cta{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid var(--paper);box-shadow:4px 4px 0 var(--mint)}
+.cta:hover{color:var(--ink);transform:translate(-1px,-1px)}
+.hero{font-size:40px;line-height:1.08;letter-spacing:-.035em;margin:8px 0 10px}
+.lede{color:var(--muted);margin-bottom:26px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cards li{margin:0}
+.card{display:block;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.card:hover{color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.card b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.card span{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (min-width:720px){body{font-size:18px}h1{font-size:44px}.hero{font-size:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://letagentswork.github.io/guides/">Let Agents <em>Work</em></a><span class="tag">STEPS</span></div></header>
+<main class="wrap">
+<p class="kicker">Free guide</p><h1>Build Your Own Voice Clone for Free</h1>
+<p>Run a private, unlimited voice model on your own machine — no subscriptions, no cloud, no data leaving your computer.</p><hr><h2>What You Need</h2><p>Tool · Purpose · Cost · Where to Get</p><p><strong>Python 3.10+</strong> · Runtime for all tools · Free · <a href="https://www.python.org/downloads/">python.org</a></p><p><strong>Git</strong> · Clone repositories · Free · <a href="https://git-scm.com/">git-scm.com</a></p><p><strong>FFmpeg</strong> · Audio cleaning &amp; conversion · Free · <a href="https://ffmpeg.org/download.html">ffmpeg.org</a> or <code>winget install ffmpeg</code> / <code>brew install ffmpeg</code> / <code>sudo apt install ffmpeg</code></p><p><strong>Whisper (OpenAI)</strong> · Speech-to-text for transcripts · Free (local) · <code>pip install openai-whisper</code></p><p><strong>Coqui TTS (XTTS v2)</strong> · Voice cloning &amp; synthesis · Free (open-source) · <code>pip install coqui-tts</code></p><p><strong>NVIDIA GPU (8 GB+ VRAM)</strong> · <em>Recommended</em> for speed · You already have it or $0 · Check: <code>nvidia-smi</code></p><p><strong>CPU fallback</strong> · Works without GPU, slower · $0 · Any modern laptop/desktop</p><p><strong>1–2 min clean audio</strong> · Your voice sample (WAV, 16 kHz, mono) · $0 · Record in Audacity / phone / OBS</p><p><strong>Total software cost: $0.</strong> <strong>Hardware cost: $0 if you already own a compatible machine.</strong> <strong>Electricity: pennies per hour.</strong></p><blockquote>⚠️ Coqui.ai (the company) shut down in 2024. The open-source <code>coqui-tts</code> library and XTTS v2 model weights remain on GitHub and Hugging Face. They are community-maintained. Verify current status: <a href="https://github.com/coqui-ai/TTS">github.com/coqui-ai/TTS</a></blockquote><hr><h2>Step-by-Step Guide (Non-Coder Friendly)</h2><h3>1. Set Up a Clean Workspace</h3><pre><code>mkdir voice-clone &amp;&amp; cd voice-clone
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# macOS/Linux:
+source venv/bin/activate</code></pre><h3>2. Install Core Tools</h3><pre><code>pip install --upgrade pip
+pip install openai-whisper coqui-tts torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# If no NVIDIA GPU, drop `--index-url ...` and use CPU-only PyTorch:
+# pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu</code></pre><h3>3. Prepare Your Voice Sample</h3><ul><li>Record 60–120 seconds of <strong>clear, natural speech</strong> (no music, no reverb).</li><li>Save as <code>my_voice.wav</code> (16 kHz, mono, 16-bit PCM).</li><li>Convert if needed:</li></ul><pre><code>ffmpeg -i input.m4a -ar 16000 -ac 1 -c:a pcm_s16le my_voice.wav</code></pre><h3>4. Generate Transcript with Whisper</h3><pre><code>whisper my_voice.wav --model base --language en --output_format txt</code></pre><ul><li>Output: <code>my_voice.txt</code> — copy the text inside. You’ll need it for training.</li></ul><h3>5. Clone the Voice (XTTS v2 Fine-Tune)</h3><pre><code>tts --text "This is a test of my cloned voice." \
+    --model_name tts_models/multilingual/multi-dataset/xtts_v2 \
+    --speaker_wav my_voice.wav \
+    --language en \
+    --out_path output.wav</code></pre><ul><li>First run downloads ~1.5 GB model weights. Wait.</li><li><code>output.wav</code> = your first clone.</li></ul><h3>6. (Optional) Fine-Tune for Better Quality</h3><blockquote>Requires 8 GB+ VRAM. Skip if on CPU — base XTTS v2 already works well.</blockquote><pre><code># Create training manifest
+echo '{"audio_filepath": "my_voice.wav", "text": "PASTE_TRANSCRIPT_HERE", "speaker_name": "me"}' &gt; train.jsonl
+
+# Fine-tune (takes 10–30 min on RTX 3080)
+python -m TTS.bin.train_xtts \
+    --model_name tts_models/multilingual/multi-dataset/xtts_v2 \
+    --train_csv train.jsonl \
+    --output_path ./my_xtts \
+    --epochs 3 \
+    --batch_size 2 \
+    --grad_accum 4</code></pre><ul><li>Use your fine-tuned model:</li></ul><pre><code>tts --text "Hello from my fine-tuned clone." \
+    --model_path ./my_xtts/best_model.pth \
+    --config_path ./my_xtts/config.json \
+    --speaker_wav my_voice.wav \
+    --language en \
+    --out_path fine_tuned.wav</code></pre><h3>7. Use It Anywhere</h3><ul><li>Drop <code>output.wav</code> or <code>fine_tuned.wav</code> into your editor (DaVinci, Premiere, Audacity, CapCut).</li><li>Automate with a script:</li></ul><pre><code># generate.py
+from TTS.api import TTS
+tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2", gpu=True)
+tts.tts_to_file(text="Your script here.", speaker_wav="my_voice.wav", language="en", file_path="line.wav")</code></pre><p>Run: <code>python generate.py</code></p><hr><h2>Common Mistakes &amp; Fixes</h2><p>Symptom · Cause · Fix</p><p><code>ModuleNotFoundError: TTS</code> · Wrong env or install failed · Re-run <code>pip install coqui-tts</code> inside active venv</p><p><code>CUDA out of memory</code> · GPU VRAM full · Use <code>--batch_size 1</code>, close browser, or run on CPU</p><p>Clone sounds robotic / muffled · Noisy or short sample · Re-record: 2 min, quiet room, pop filter, 16 kHz mono WAV</p><p>Whisper transcript is wrong · Accent / background noise · Use <code>--model medium</code> or <code>--model large</code> (slower, better)</p><p><code>ffmpeg: command not found</code> · Not in PATH · Reinstall FFmpeg, restart terminal, verify <code>ffmpeg -version</code></p><p>Model download fails · Network / Hugging Face rate limit · Set <code>HF_HUB_OFFLINE=0</code>, retry, or use VPN</p><p>Fine-tune crashes at epoch 1 · VRAM &lt; 8 GB · Reduce <code>batch_size</code> to 1, increase <code>grad_accum</code> to 8</p><p>Output has weird artifacts · Sample rate mismatch · Ensure <code>my_voice.wav</code> is exactly 16000 Hz mono</p><blockquote>Not sure if your GPU works? Run: <code>python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU only')"</code></blockquote><hr><h2>Next Step</h2><p>Follow <strong>@letagentswork</strong> for more local-AI builds that save money and keep your data yours.</p>
+<form class="nl-signup" action="https://app.kit.com/forms/10262190/subscriptions" method="post" style="margin:32px 0;padding:20px;border:3px solid #0A0A0A;border-radius:16px;background:#F6F4EE;box-shadow:6px 6px 0 #0A0A0A"><p style="margin:0 0 6px;font-weight:700;font-size:1.2em">Best AI agents this week, every Friday</p><p style="margin:0 0 12px">One short email: the agents and workflows we built, with the free guides. No spam.</p><input type="email" name="email_address" required placeholder="you@email.com" aria-label="Email address" style="padding:12px;border:2px solid #0A0A0A;border-radius:10px;width:min(100%,320px);font:inherit"><input type="hidden" name="fields[source]" value="guide"><button type="submit" style="margin-left:8px;padding:12px 18px;border:2px solid #0A0A0A;border-radius:10px;background:#3DFFB3;font-weight:700;font:inherit;cursor:pointer">Subscribe</button></form><p class="community-join" style="margin:16px 0;padding:14px 18px;border:2px solid #0A0A0A;border-radius:12px;background:#FFFFFF">Building agents too? Ask questions and get new builds first in <a href="https://t.me/agentlab_letagentswork" style="color:#0A0A0A;font-weight:700">Agent Lab on Telegram</a> (free).</p>
+<aside class="offdefault" style="margin:34px 0 8px;padding:20px 22px;border:3px solid #0A0A0A;border-radius:16px;background:#0A0A0A;color:#F6F4EE;box-shadow:6px 6px 0 #3DFFB3;font-family:'Space Grotesk',system-ui,sans-serif"><p style="margin:0 0 6px;font:500 12px 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3DFFB3">Built by Offdefault</p><p style="margin:0 0 14px;font-size:20px;font-weight:700;line-height:1.3">Want this agent for your business? <em style="font:italic 400 23px 'Instrument Serif',Georgia,serif;color:#FF3D7F">We build it for you.</em></p><a href="https://www.offdefault.in?utm_source=instagram&amp;utm_medium=guide&amp;utm_campaign=guide_78" style="display:inline-block;padding:11px 18px;border:3px solid #F6F4EE;border-radius:12px;background:#3DFFB3;color:#0A0A0A;font-weight:700;text-decoration:none">Done-for-your-business &rarr;</a></aside>
+<p class="made">Made by Let Agents Work — follow @letagentswork<br>From the reel: Free Voice Clone: $0 Setup Guide</p>
+</main>
+<footer><div class="wrap">
+<p>You rest. <em>Your AI agents work.</em></p>
+<a class="cta" href="https://www.instagram.com/letagentswork/">Follow @letagentswork</a>
+</div></footer>
+</body>
+</html>
