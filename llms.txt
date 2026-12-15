@@ -62,11 +62,18 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Free Client Onboarding AI Pipeline with n8n and Claude](https://letagentswork.github.io/guides/0070-workflow/): Why pay fifty dollars every single month for basic client onboarding tools when it creates unnecessary software bloat?
 - [Stop Spam Calls Forever With This AI Voice Screener Build](https://letagentswork.github.io/guides/0071-setup/): Stop answering unknown numbers that waste your billable hours.
 - [48h B2B Conversion System: $0 Setup](https://letagentswork.github.io/guides/0072-workflow/): Your CRM is slow, but this agent can reply within 2 days, guaranteed.
+- [Company Map: Copperpot Kitchen Ops AI Agents in 45 Seconds](https://letagentswork.github.io/guides/0073-steps/): Late-night catering questions to email can be a huge time waster
+- [Transform Selfies to Pro Headshots](https://letagentswork.github.io/guides/0074-guide/): You can edit anything now
+- [Automate Workflows with New AI Mini Agents](https://letagentswork.github.io/guides/0075-agent/): OpenAI and Google have two new mini agents that fix manual workflow problems.
+- [Build a Free Open-Source Voice Cloning Alternative (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0076-setup/): You need a free open-source tool on your machine to stop paying for voice subscriptions.
+- [Set Up Your Free Local Voice Lab (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0077-prompt/): Here are 3 free components for your editing rig.
+- [Free Voice Clone: $0 Setup Guide](https://letagentswork.github.io/guides/0078-steps/): Stop paying five bucks a month for voice clones. You can build your own for free with open-source tools right now.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
 - [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
+- [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/blog/free-ai-certifications-resume/): Learn how to earn 4 free AI certifications in under 3 hours to boost your resume and LinkedIn profile today.
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
