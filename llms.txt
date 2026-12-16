@@ -68,12 +68,17 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Free Open-Source Voice Cloning Alternative (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0076-setup/): You need a free open-source tool on your machine to stop paying for voice subscriptions.
 - [Set Up Your Free Local Voice Lab (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0077-prompt/): Here are 3 free components for your editing rig.
 - [Free Voice Clone: $0 Setup Guide](https://letagentswork.github.io/guides/0078-steps/): Stop paying five bucks a month for voice clones. You can build your own for free with open-source tools right now.
+- [Switch to Cheaper AI Models](https://letagentswork.github.io/guides/0079-workflow/): You're probably paying too much for AI APIs
+- [Create 3D Explainers with Claude](https://letagentswork.github.io/guides/0080-prompt/): Tired of paying designers for 3D explainers?
+- [Save on Claude Code](https://letagentswork.github.io/guides/0081-guide/): You're probably paying too much for Claude Code
+- [Control Your Entire Mac With Your Voice Using Any AI Model](https://letagentswork.github.io/guides/0082-agent/): You can control your whole Mac with your voice using any AI model.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
 - [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
 - [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/blog/free-ai-certifications-resume/): Learn how to earn 4 free AI certifications in under 3 hours to boost your resume and LinkedIn profile today.
+- [Automate with AI Agent](https://letagentswork.github.io/guides/blog/automate-with-ai-agent/): Get 10 hours back weekly with an automated Instagram content agent
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
