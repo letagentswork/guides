@@ -68,12 +68,17 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Free Open-Source Voice Cloning Alternative (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0076-setup/): You need a free open-source tool on your machine to stop paying for voice subscriptions.
 - [Set Up Your Free Local Voice Lab (Cancel ElevenLabs)](https://letagentswork.github.io/guides/0077-prompt/): Here are 3 free components for your editing rig.
 - [Free Voice Clone: $0 Setup Guide](https://letagentswork.github.io/guides/0078-steps/): Stop paying five bucks a month for voice clones. You can build your own for free with open-source tools right now.
+- [Switch to Cheaper AI Models](https://letagentswork.github.io/guides/0079-workflow/): You're probably paying too much for AI APIs
+- [Create 3D Explainers with Claude](https://letagentswork.github.io/guides/0080-prompt/): Tired of paying designers for 3D explainers?
+- [Save on Claude Code](https://letagentswork.github.io/guides/0081-guide/): You're probably paying too much for Claude Code
+- [Control Your Entire Mac With Your Voice Using Any AI Model](https://letagentswork.github.io/guides/0082-agent/): You can control your whole Mac with your voice using any AI model.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
 - [Turn One Sentence Into a 3D Print – Free AI Guide](https://letagentswork.github.io/guides/blog/sentence-to-3d-print/): Learn how to turn a single sentence into a ready‑to‑print 3D model using Claude Code, OpenSCAD and free slicer tools.
 - [Grade Videos Faster with Claude AI – Free Guide](https://letagentswork.github.io/guides/blog/grade-videos-claude-ai/): Learn how to grade video color fast using Claude AI’s free tier. Follow our step‑by‑step guide to match any reference image in minutes.
 - [4 Free AI Certifications for Your Resume in Under 3 Hours](https://letagentswork.github.io/guides/blog/free-ai-certifications-resume/): Learn how to earn 4 free AI certifications in under 3 hours to boost your resume and LinkedIn profile today.
+- [Automate with AI Agent](https://letagentswork.github.io/guides/blog/automate-with-ai-agent/): Get 10 hours back weekly with an automated Instagram content agent
 
 ## About
 - [About Let Agents Work](https://letagentswork.github.io/guides/about/): who we are and official profiles
@@ -3873,3 +3878,144 @@ Run: `python generate.py`
 
 ## Next Step
 Follow **@letagentswork** for more local-AI builds that save money and keep your data yours.
+
+---
+
+Source: https://letagentswork.github.io/guides/0079-workflow/
+
+# Build Your Own Chalk & Code Tutors Automation: A Step-by-Step Guide to Saving Costs
+Get a clear, practical plan to optimize your automation workflow and reduce expenses.
+
+- What you need: 
+  - A computer with internet access
+  - A Let Agents Work account (free to sign up)
+  - Automation call logs
+  - Integration code access
+  - Alternative cheaper models (cost varies, research required)
+  - ₹16,000 (or equivalent) for development costs (optional, depending on your setup)
+  - Free tools: Google search for model alternatives, code editors like Notepad++ or Visual Studio Code
+
+1. **Review automation calls**: Open your automation call logs and identify the most expensive models in use.
+2. **Find cheaper alternatives**: Research and list cheaper models that can replace the expensive ones, noting their specifications and compatibility.
+3. **Replace expensive models**: Update your automation setup with the new, cheaper models, ensuring they are properly configured.
+4. **Update integration code**: Open your integration code and update it to work with the new models, using the specifications noted earlier.
+5. **Test the setup**: Run tests to ensure the new models are working correctly and as expected.
+
+- Common mistakes and fixes:
+  - **Incompatible models**: Double-check the specifications of the new models to ensure they are compatible with your existing setup.
+  - **Code errors**: Carefully review your updated code for syntax errors or incorrect prompts.
+
+- Next step: Follow @letagentswork for more practical guides and workflow optimization tips.
+
+---
+
+Source: https://letagentswork.github.io/guides/0080-prompt/
+
+# Create Your Own 3D Animated Explainers with Claude for Free
+Get started with making 3D explainers without spending $100 or needing design skills.
+
+- You need: 
+  - A computer or mobile device with internet access
+  - A Claude account (free tier available)
+  - Cost: Free (Claude offers a free tier, no credit card required)
+
+1. Go to Claude's website and sign up for a free account.
+2. Type in a question you want an explainer for in the prompt box (e.g., "What is AI?").
+3. Click the "Generate" button to create your 3D explainer.
+4. Customize your explainer by selecting from various templates, colors, and styles.
+5. Download your explainer as a video file.
+
+Common mistakes and fixes:
+- If your explainer is too long, try shortening your prompt or splitting it into multiple explainers.
+- If you don't like the generated explainer, try adjusting the settings or prompting Claude again.
+
+Next step: Follow @letagentswork for more practical tips on using AI tools like Claude.
+
+---
+
+Source: https://letagentswork.github.io/guides/0081-guide/
+
+# Reduce Claude Code Usage Costs: Save up to $20/month with these simple steps
+Get the most out of Claude Code without breaking the bank.
+
+## What you need
+- A Claude Code account (free tier available)
+- The latest version of Claude Code (check the official website for updates)
+- A computer or mobile device with internet access (no additional cost)
+
+## Steps to reduce costs
+1. **Check your plan**: Log in to your Claude Code account and navigate to the billing section to see your current plan and usage.
+2. **Configure prompts for efficiency**: For small tasks, use the free tier by setting your prompt to `simple` mode: `{"mode": "simple"}`.
+3. **Set up a workflow for simple tasks**: Create a new workflow with the following settings: `{"tasks": ["simple"], "mode": "free"}`.
+4. **Optimize your usage**: Review your task history and adjust your prompts to use the free tier whenever possible.
+5. **Monitor your usage**: Regularly check your account dashboard to ensure you're staying within the free tier limits.
+
+## Common mistakes and fixes
+- **Mistake**: Not checking the latest version of Claude Code.
+- **Fix**: Visit the official Claude Code website to check for updates.
+- **Mistake**: Not optimizing prompts for the free tier.
+- **Fix**: Use the `simple` mode and adjust your workflows accordingly.
+
+## Next step
+Follow @letagentswork for more tips on optimizing your workflow and reducing costs.
+
+---
+
+Source: https://letagentswork.github.io/guides/0082-agent/
+
+# Freefall Setup Guide: Control Your Mac With Your Voice
+
+*Promise: Build your own local voice and screen agent for macOS in 10 minutes, with zero monthly subscription fees.*
+
+## What You Need
+- A Mac running macOS.
+- Python installed (Free).
+- Terminal access (Free).
+- An AI model API key (like OpenAI or Anthropic) OR a local model running via Ollama. (Ollama is free; cloud APIs have standard pay-per-use costs).
+- The open-source repository: `walidboulanouar/freefall` (Free).
+
+## Step-by-Step Guide
+
+1. **Clone the repository**
+   Open your Terminal app and run:
+   ```bash
+   git clone https://github.com/walidboulanouar/freefall.git
+   ```
+   Then move into the project folder:
+   ```bash
+   cd freefall
+   ```
+
+2. **Install the dependencies**
+   Run this command in your terminal to install the required Python packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Configure your environment**
+   Locate the environment template file, duplicate it, and rename it to `.env`. 
+   Open the `.env` file and add your preferred AI model credentials. For example:
+   ```env
+   MODEL_API_KEY=your_api_key_here
+   ```
+
+4. **Grant macOS permissions**
+   Open your Mac's **System Settings > Privacy & Security**.
+   Enable **Screen Recording** and **Accessibility** access for your Terminal (or your Python application). The agent needs this to see your screen and click elements.
+
+5. **Run the application**
+   Launch the app in your terminal:
+   ```bash
+   python main.py
+   ```
+   Start speaking your request out loud. The agent will map your screen coordinates and execute the clicks.
+
+## Common Mistakes & Fixes
+
+- **Mistake:** The agent cannot see your screen or fails to click.
+  **Fix:** Go back to macOS System Settings. Ensure both Screen Recording and Accessibility permissions are toggled on, then restart your terminal.
+- **Mistake:** You get an API authentication error.
+  **Fix:** Open your `.env` file and check that your API key was pasted correctly with no extra spaces or missing characters.
+
+## Next Step
+Follow @letagentswork for more practical, open-source AI builds that actually work.
