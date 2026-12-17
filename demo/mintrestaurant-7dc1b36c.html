@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<title>MINT Restaurant – Authentic Andhra Cuisine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#c62828;
+  --secondary:#ffebee;
+  --text:#212121;
+  --bg:#fafafa;
+  --radius:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Poppins',sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+}
+section{
+  padding:2rem 1.5rem;
+  max-width:800px;
+  margin:auto;
+}
+h1,h2{
+  font-weight:600;
+}
+a{
+  color:inherit;
+  text-decoration:none;
+}
+button{
+  cursor:pointer;
+  border:none;
+  border-radius:var(--radius);
+}
+svg{vertical-align:middle;}
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#ff8a80,#ff5252);
+  color:#fff;
+  text-align:center;
+  padding:4rem 1rem;
+}
+.hero h1{
+  font-size:2rem;
+  margin-bottom:.5rem;
+}
+.hero p{
+  font-size:1.125rem;
+  margin-bottom:1.5rem;
+}
+.cta{
+  display:inline-flex;
+  align-items:center;
+  background:#fff;
+  color:var(--primary);
+  padding:.75rem 1.25rem;
+  font-weight:600;
+  transition:transform .2s;
+}
+.cta:hover{transform:scale(1.05);}
+.cta svg{margin-right:.5rem;}
+/* Services */
+.services{
+  background:#fff;
+}
+.service-list{
+  display:grid;
+  gap:1.5rem;
+}
+.service-item{
+  background:var(--secondary);
+  border-radius:var(--radius);
+  padding:1rem;
+  display:flex;
+  align-items:center;
+}
+.service-item svg{
+  flex-shrink:0;
+  width:2rem;
+  height:2rem;
+  margin-right:1rem;
+  fill:var(--primary);
+}
+.service-item h3{
+  margin-bottom:.25rem;
+}
+/* Why Choose */
+.why{
+  background:var(--secondary);
+}
+.why ul{
+  list-style:none;
+  padding-left:0;
+}
+.why li{
+  margin-bottom:.75rem;
+  display:flex;
+  align-items:center;
+}
+.why li svg{
+  width:1.25rem;height:1.25rem;margin-right:.5rem;fill:var(--primary);
+}
+/* Testimonials */
+.testimonials{
+  background:#fff;
+}
+.testimonial{
+  border-left:4px solid var(--primary);
+  padding-left:1rem;
+  font-style:italic;
+  color:var(--text);
+}
+/* Location & Hours */
+.location{
+  background:var(--secondary);
+}
+.map{
+  width:100%;
+  height:200px;
+  background:linear-gradient(45deg,#e0e0e0,#cfcfcf);
+  border-radius:var(--radius);
+  margin-top:1rem;
+}
+.hours{
+  margin-top:1rem;
+}
+.hours table{
+  width:100%;
+  border-collapse:collapse;
+}
+.hours th,
+.hours td{
+  padding:.5rem;
+  text-align:left;
+}
+.hours th{
+  background:var(--primary);
+  color:#fff;
+}
+.footer{
+  background:#212121;
+  color:#fff;
+  text-align:center;
+  font-size:.875rem;
+  padding:1rem;
+}
+@media (prefers-reduced-motion: no-preference){
+  .fade-in{
+    opacity:0;
+    animation:fadeIn .8s forwards;
+  }
+  @keyframes fadeIn{
+    to{opacity:1;}
+  }
+}
+</style>
+</head>
+<body>
+<!-- Hero -->
+<section class="hero fade-in">
+  <h1>Fresh Andhra Flavors, Right Here in Tirupati</h1>
+  <p>Traditional dishes made with local ingredients – spice up your day at MINT.</p>
+  <a class="cta" href="https://wa.me/919492870077" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M16.7 13.2c-.4-.2-2.4-1.2-2.8-1.3-.4-.1-.7-.2-1 .2-.3.4-1.2 1.3-1.5 1.5-.3.2-.6.3-1 .1-.4-.2-1.7-.7-3.3-2.2-1.2-1.1-2-2.4-2.2-2.8-.2-.4-.1-.8.1-1 .2-.2.5-.5.8-.8.3-.3.4-.5.6-.8.2-.3.1-.5.1-.8-.1-.3-.9-2.2-1.2-2.9-.3-.7-.7-.6-1-.6-.3 0-.7 0-1 .1-.3.1-.9.4-1.4 1-.5.5-2 2-2 4.9 0 2.9 2.1 5.7 2.4 6.1 2.8 4.2 6.9 5.9 8.3 6.3 1 .2 1.8.2 2.5.1.8-.1 2.4-.9 2.7-1.9.3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z"/></svg>
+    WhatsApp Us
+  </a>
+</section>
+
+<!-- Services -->
+<section class="services fade-in">
+  <h2>Our Menu Highlights</h2>
+  <div class="service-list">
+    <div class="service-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2a9.93 9.93 0 00-7.07 2.93A9.93 9.93 0 002 12c0 2.7 1.05 5.2 2.93 7.07A9.93 9.93 0 0012 22c2.7 0 5.2-1.05 7.07-2.93A9.93 9.93 0 0022 12c0-2.7-1.05-5.2-2.93-7.07A9.93 9.93 0 0012 2zm0 18c-1.7 0-3.29-.55-4.58-1.48L5.5 20l-.98-2.92c-1-1.33-1.52-2.94-1.52-4.58 0-4.42 3.58-8 8-8s8 3.58 8 8-3.58 8-8 8z"/></svg>
+      <div>
+        <h3>Classic Andhra Thali</h3>
+        <p>Rice, sambar, rasam, pickles, and fresh vegetables – a wholesome meal.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14l4-4h12c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>
+      <div>
+        <h3>Spicy Chepala Pulusu</h3>
+        <p>Fish cooked in tangy tamarind and fiery spices – a coastal favorite.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0-5c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
+      <div>
+        <h3>Gongura Pachadi</h3>
+        <p>Leafy sour chutney that adds a burst of flavor to any dish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why fade-in">
+  <h2>Why Diners Love MINT</h2>
+  <ul>
+    <li><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>Rated 4.4 ★ by 508 reviewers</li>
+    <li><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14l4-4h12c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>Locally sourced ingredients for authentic taste</li>
+    <li><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>Family‑friendly ambience with free Wi‑Fi</li>
+  </ul>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials fade-in">
+  <h2>What Our Guests Say</h2>
+  <p class="testimonial">[sample] “The flavors took me straight back to my hometown – simply unforgettable!”</p>
+  <p class="testimonial">[sample] “Excellent service and the best Andhra biryani in town.”</p>
+</section>
+
+<!-- Location & Hours -->
+<section class="location fade-in">
+  <h2>Find Us</h2>
+  <p><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg> Ground Floor, MINT Restaurant, Hare Rama, 6-8-1231, Hare Krishna Rd, Srinivasa Nagar, N G O Colony, Tirupati, Andhra Pradesh 517507</p>
+  <div class="map" aria-label="Map placeholder"></div>
+  <div class="hours">
+    <h3>Opening Hours</h3>
+    <table>
+      <tr><th>Monday – Friday</th><td>11:00 AM – 10:00 PM</td></tr>
+      <tr><th>Saturday</th><td>12:00 PM – 11:00 PM</td></tr>
+      <tr><th>Sunday</th><td>Closed</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer class="footer">
+  Demo by Offdefault
+</footer>
+</body>
+</html>
