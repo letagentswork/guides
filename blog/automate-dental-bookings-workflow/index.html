@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automate Dental Bookings Workflow with AI &amp; n8n · Let Agents Work</title>
+<meta name="description" content="Learn a step-by-step workflow to turn after-hours patient texts into booked dental appointments using AI, n8n, Twilio, and Google Calendar.">
+<meta property="og:title" content="Automate Dental Bookings Workflow with AI &amp; n8n">
+<meta property="og:description" content="Learn a step-by-step workflow to turn after-hours patient texts into booked dental appointments using AI, n8n, Twilio, and Google Calendar.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://letagentswork.github.io/guides/blog/automate-dental-bookings-workflow/">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://letagentswork.github.io/guides/blog/automate-dental-bookings-workflow/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>:root{--paper:#F6F4EE;--ink:#0A0A0A;--pink:#FF3D7F;--mint:#3DFFB3;--muted:#5b5b57;--line:#0A0A0A1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.brand em{font:italic 400 23px "Instrument Serif",Georgia,serif;color:var(--pink)}
+.tag{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;white-space:nowrap}
+main.wrap{flex:1;width:100%;padding-top:28px;padding-bottom:8px}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:6px 0 18px}
+h1 em,.hero em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--pink)}
+h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;line-height:1.25}
+h3{font-size:19px;margin:26px 0 8px;line-height:1.3}
+p,ul,ol,blockquote,pre{margin:0 0 16px}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+li>ul,li>ol{margin:4px 0 0}
+blockquote{border-left:4px solid var(--pink);background:#fff;padding:12px 16px;border-radius:0 10px 10px 0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:#0A0A0A0d;padding:2px 5px;border-radius:5px}
+pre{background:var(--ink);color:#EDEDED;padding:14px 16px;border-radius:12px;overflow-x:auto;box-shadow:4px 4px 0 var(--mint)}
+pre code{background:none;padding:0;color:inherit;font-size:13.5px;line-height:1.55}
+hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.kicker{font:500 12px "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.made{font:13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+footer{margin-top:28px;background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:30px;padding-bottom:34px;text-align:center}
+footer p{margin:0 0 14px;font-size:18px}
+footer em{font-family:"Instrument Serif",Georgia,serif;color:var(--pink);font-size:22px}
+.cta{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid var(--paper);box-shadow:4px 4px 0 var(--mint)}
+.cta:hover{color:var(--ink);transform:translate(-1px,-1px)}
+.hero{font-size:40px;line-height:1.08;letter-spacing:-.035em;margin:8px 0 10px}
+.lede{color:var(--muted);margin-bottom:26px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cards li{margin:0}
+.card{display:block;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.card:hover{color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.card b{display:block;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.card span{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (min-width:720px){body{font-size:18px}h1{font-size:44px}.hero{font-size:56px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Automate Dental Bookings Workflow with AI & n8n", "description": "Learn a step-by-step workflow to turn after-hours patient texts into booked dental appointments using AI, n8n, Twilio, and Google Calendar.", "datePublished": "2026-12-17T19:04:02+00:00", "dateModified": "2026-12-17T19:04:02+00:00", "author": {"@type": "Organization", "name": "Let Agents Work", "url": "https://www.instagram.com/letagentswork/"}, "publisher": {"@type": "Organization", "name": "Let Agents Work", "url": "https://www.instagram.com/letagentswork/"}, "mainEntityOfPage": "https://letagentswork.github.io/guides/blog/automate-dental-bookings-workflow/", "keywords": "dental booking workflow, AI appointment automation, n8n Twilio integration, Google Calendar scheduling, automated dental SMS"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use this workflow without coding?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All nodes are drag‑and‑drop in n8n; no programming is required."}}, {"@type": "Question", "name": "What if I don’t have a Google Calendar for my clinic?", "acceptedAnswer": {"@type": "Answer", "text": "You can create a free Google account and use its Calendar service; the workflow works with any calendar that supports the Google Calendar API."}}, {"@type": "Question", "name": "How much does the OpenAI API cost for this workflow?", "acceptedAnswer": {"@type": "Answer", "text": "Using the `gpt-4o-mini` model typically stays under $3 / month for the low volume of dental SMS messages."}}, {"@type": "Question", "name": "Is the workflow safe for patient data?", "acceptedAnswer": {"@type": "Answer", "text": "Twilio and Google Calendar use TLS encryption. Keep your API keys secret and consider self‑hosting n8n for extra control."}}, {"@type": "Question", "name": "Can I customize the AI’s tone?", "acceptedAnswer": {"@type": "Answer", "text": "Edit the system prompt to change formality, add branding, or include additional instructions."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://letagentswork.github.io/guides/">Let Agents <em>Work</em></a></div></header>
+<main class="wrap">
+<p class="kicker">Blog</p><h1>Automate Dental Bookings with an AI Workflow</h1>
+<p>Turn lost after‑hours patient texts into confirmed appointments while you sleep. This guide shows a cheap, no‑code workflow using n8n, Twilio, OpenAI and Google Calendar.</p>
+<p><a href="https://letagentswork.github.io/guides/0007-workflow/">Get the free step-by-step guide</a> (with copy-paste prompts).</p>
+<h2>What tools do I need?</h2>
+<p><strong>Required services</strong></p><ul><li><strong>n8n</strong> – self‑hosted (free) or n8n Cloud trial.</li><li><strong>Twilio</strong> – SMS inbound/outbound (pay‑per‑text).</li><li><strong>OpenAI API</strong> – use <code>gpt-4o-mini</code> model.</li><li><strong>Google Calendar</strong> – your clinic’s calendar.</li></ul><p>All together cost under $5 / month.</p>
+<h2>How do I capture incoming patient texts?</h2>
+<ol><li>Open n8n and create a new workflow.</li><li>Add a <strong>Twilio Trigger</strong> node → event <strong>Message Received</strong>.</li><li>Connect your Twilio Account SID and Auth Token.</li><li>Copy the webhook URL n8n generates.</li><li>Paste that URL into your Twilio phone number under <em>A message comes in</em>.</li></ol><p>Now every inbound SMS starts the workflow.</p>
+<h2>How does the AI read the patient’s intent?</h2>
+<ol><li>Add an <strong>Advanced AI</strong> node (OpenAI Chat Model) after the Twilio trigger.</li><li>Choose model <code>gpt-4o-mini</code>.</li><li>Use this exact system prompt:</li></ol><blockquote>"You are a friendly, professional front‑desk receptionist for a dental clinic. Your job is to read incoming patient texts, determine if they want to book an appointment, and ask for their preferred day if they haven't provided it."</blockquote><ol><li>Feed the incoming message body as the user input.</li></ol><p>The AI returns either a booking request or a fallback reply.</p>
+<h2>How can I check my calendar for open slots?</h2>
+<ol><li>Add a <strong>Google Calendar</strong> node.</li><li>Set operation to <strong>Get Many</strong> (or a custom API call).</li><li>Connect your clinic’s Google Calendar account.</li><li>Filter events for the current week and return free time blocks.</li></ol><p>The node outputs a JSON list of available slots.</p>
+<h2>How do I send slot options and confirm the appointment?</h2>
+<ol><li>Add a second <strong>OpenAI</strong> node to format the calendar JSON.<ul><li>Prompt: "Take these available calendar slots [insert data] and format them into a short, friendly SMS list for the patient. Give them 3 options."</li></ul></li><li>Add a <strong>Twilio</strong> node → <strong>Send Message</strong>.<ul><li>Map the patient’s phone number from the trigger.</li><li>Use the AI‑formatted text as the message body.</li></ul></li><li>When the patient replies (e.g., "1 for Tuesday at 2 PM"), use an <strong>If</strong> node to detect a numeric choice.</li><li>Add a <strong>Google Calendar</strong> node → <strong>Create Event</strong> and map name, phone, and chosen slot.</li><li>Send a final Twilio confirmation: "You're all set for Tuesday at 2 PM. See you then!"</li></ol>
+<h2>What common mistakes should I avoid?</h2>
+<ul><li><strong>Wrong timezone</strong> – Ensure both n8n workflow settings and Google Calendar use the same timezone (e.g., America/New_York).</li><li><strong>Endless loops for unrelated questions</strong> – Extend the system prompt with an escape hatch: <em>"If the patient asks a complex clinical question, reply with: 'I can't answer that here, but our team will call you first thing in the morning!'"</em></li></ul>
+<h2>FAQ</h2><h3>Can I use this workflow without coding?</h3><p>Yes. All nodes are drag‑and‑drop in n8n; no programming is required.</p><h3>What if I don’t have a Google Calendar for my clinic?</h3><p>You can create a free Google account and use its Calendar service; the workflow works with any calendar that supports the Google Calendar API.</p><h3>How much does the OpenAI API cost for this workflow?</h3><p>Using the `gpt-4o-mini` model typically stays under $3 / month for the low volume of dental SMS messages.</p><h3>Is the workflow safe for patient data?</h3><p>Twilio and Google Calendar use TLS encryption. Keep your API keys secret and consider self‑hosting n8n for extra control.</p><h3>Can I customize the AI’s tone?</h3><p>Edit the system prompt to change formality, add branding, or include additional instructions.</p>
+<h2>Keep going</h2><ul><li><a href="https://letagentswork.github.io/guides/0083-workflow/">Workflow guide</a></li><li><a href="https://letagentswork.github.io/guides/0082-agent/">Agent guide</a></li><li><a href="https://letagentswork.github.io/guides/0081-guide/">Guide guide</a></li><li><a href="https://forms.gle/s2RXv6cQ9XjPy8FR6">Get a free AI workflow audit for your business</a></li><li><a href="https://letagentswork.github.io/guides/">All free guides</a></li><li><a href="https://letagentswork.github.io/guides/blog/">More articles</a></li></ul>
+<p class="made">Written by Let Agents Work — follow <a href="https://www.instagram.com/letagentswork/">@letagentswork</a></p>
+</main>
+<footer><div class="wrap">
+<p>You rest. <em>Your AI agents work.</em></p>
+<a class="cta" href="https://www.instagram.com/letagentswork/">Follow @letagentswork</a>
+</div></footer>
+</body>
+</html>
