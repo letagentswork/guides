@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekhar Physiotherapy | Tirupati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --primary: #0d9488;
+            --primary-hover: #0f766e;
+            --primary-light: #f0fdf4;
+            --border: #e2e8f0;
+            --radius: 12px;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 24px 16px;
+        }
+
+        /* Header / Nav */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 24px;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-main);
+            letter-spacing: -0.02em;
+        }
+
+        .badge-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #fef3c7;
+            color: #b45309;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 1.85rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 24px;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 14px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background-color: #f1f5f9;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e2e8f0;
+        }
+
+        /* Section Commons */
+        section {
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: -0.01em;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            gap: 12px;
+        }
+
+        .service-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 16px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: var(--shadow);
+        }
+
+        .service-card span {
+            color: var(--text-muted);
+            font-weight: 400;
+            font-size: 0.85rem;
+        }
+
+        /* Why Choose Us */
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .stat-box {
+            background: var(--bg);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+
+        .stat-box .num {
+            font-size: 1.25rem;
+            font-weight: 750;
+            color: var(--primary);
+        }
+
+        .stat-box .label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Testimonial */
+        .testimonial {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow);
+            font-style: italic;
+            color: var(--text-muted);
+            position: relative;
+        }
+
+        .testimonial p {
+            margin-bottom: 8px;
+            font-size: 0.95srem;
+        }
+
+        .testimonial .author {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--text-main);
+        }
+
+        /* Location & Hours */
+        .info-grid {
+            display: grid;
+            gap: 12px;
+        }
+
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 16px;
+            box-shadow: var(--shadow);
+            font-size: 0.9rem;
+        }
+
+        .info-card strong {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--text-main);
+        }
+
+        .info-card p {
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 24px 0;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+            margin-top: 32px;
+        }
+
+        footer a {
+            color: var(--text-main);
+            text-decoration: underline;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">SEKHAR PHYSIOTHERAPY</div>
+            <div class="badge-rating">
+                ★ 4.7 (46 reviews)
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Professional Physical Therapy in Tirupati</h1>
+            <p>Restore movement, relieve pain, and recover strength with targeted, personalized rehabilitative care.</p>
+            <div class="cta-group">
+                <a href="tel:+919849568880" class="btn btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    Call +91 98495 68880
+                </a>
+                <a href="https://wa.me/919849568880" target="_blank" rel="noopener" class="btn btn-secondary">
+                    Chat on WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section>
+            <h2 class="section-title">Clinical Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    Orthopedic Rehabilitation
+                    <span>Joint & Bone Care</span>
+                </div>
+                <div class="service-card">
+                    Post-Surgical Recovery
+                    <span>Safe Mobility</span>
+                </div>
+                <div class="service-card">
+                    Spine & Back Pain Care
+                    <span>Posture & Relief</span>
+                </div>
+                <div class="service-card">
+                    Sports Injury Therapy
+                    <span>Athletic Return</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section>
+            <h2 class="section-title">Patient Satisfaction</h2>
+            <div class="card">
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <div class="num">4.7 / 5</div>
+                        <div class="label">Google Rating</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="num">46+</div>
+                        <div class="label">Verified Reviews</div>
+                    </div>
+                </div>
+                <p style="color: var(--text-muted); font-size: 0.9rem; text-align: center;">
+                    Consistently trusted by patients across Tirupati for dedicated care, professional diagnosis, and effective recovery protocols.
+                </p>
+            </div>
+        </section>
+
+        <!-- Testimonial Placeholder -->
+        <section>
+            <h2 class="section-title">Patient Experience</h2>
+            <div class="testimonial">
+                <p>&ldquo;[sample] The structured physical therapy sessions helped me recover from my chronic back pain significantly. Professional guidance and clear exercises.&rdquo;</p>
+                <div class="author">— Local Patient, Tirupati</div>
+            </div>
+        </section>
+
+        <!-- Location & Hours -->
+        <section>
+            <h2 class="section-title">Location & Hours</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <strong>Address</strong>
+                    <p>541-A, behind R.K.Photo Express, Reddy and Reddy's Colony, Tirupati, Andhra Pradesh 517501, India</p>
+                </div>
+                <div class="info-card">
+                    <strong>Clinic Hours</strong>
+                    <p>Monday – Saturday: 8:00 AM – 8:00 PM<br>Sunday: By Appointment</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            Demo by Offdefault
+        </footer>
+    </div>
+
+</body>
+</html>
