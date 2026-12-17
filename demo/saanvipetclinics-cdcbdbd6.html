@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saanvi Pet Clinics | Veterinarian in Tirupati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --primary: #0d9488;
+      --primary-hover: #0f766e;
+      --primary-light: #f0fdfa;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif, -apple-system, BlinkMacSystemFont;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Layout */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.125rem;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo svg {
+      width: 24px;
+      height: 24px;
+      color: var(--primary);
+    }
+
+    .btn-header {
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      border: 1px solid rgba(13, 148, 136, 0.2);
+      transition: background 0.2s;
+    }
+
+    .btn-header:hover {
+      background: #ccfbf1;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 3rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 5rem 0;
+      }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.375rem 0.75rem;
+      border-radius: 50px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.0625rem;
+      margin-bottom: 2rem;
+      max-width: 480px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.375rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+    }
+
+    .clinic-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.9375rem;
+    }
+
+    .meta-row svg {
+      width: 20px;
+      height: 20px;
+      color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 540px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--primary-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.0625rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    /* Why Us / Trust */
+    .trust-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .trust-banner {
+        grid-template-columns: repeat(3, 1fr);
+        text-align: left;
+        align-items: center;
+      }
+    }
+
+    .trust-stat h3 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .trust-stat p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    /* Testimonial */
+    .testimonial-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .testimonial-box p {
+      font-size: 1.0625rem;
+      font-style: italic;
+      color: var(--text-main);
+      margin-bottom: 1.25rem;
+      line-height: 1.6;
+    }
+
+    .testimonial-author {
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* Location & Hours */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+    }
+
+    .info-card h3 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .info-card h3 svg {
+      width: 20px;
+      height: 20px;
+      color: var(--primary);
+    }
+
+    .info-card p, .info-card li {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      list-style: none;
+    }
+
+    .hours-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    footer p span {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-content">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.172C10 3.982 8.982 3 7.793 3 6.803 3 6 3.803 6 4.793c0 1.189.982 2.179 2.179 2.179H10V5.172zM14 5.172c0-1.19 1.018-2.172 2.207-2.172.99 0 1.793.803 1.793 1.793 0 1.189-.803 2.179-1.793 2.179H14V5.172zM12 11c-2.5 0-4.5 2-4.5 4.5 0 2.485 2 4.5 4.5 4.5s4.5-2.015 4.5-4.5c0-2.5-2-4.5-4.5-4.5z"/></svg>
+        Saanvi Pet Clinics
+      </div>
+      <a href="tel:+919618163154" class="btn-header">+91 96181 63154</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            4.7 Rating from 319+ Pet Parents
+          </div>
+          <h1>Compassionate Veterinary Care for Your Companion</h1>
+          <p>Dedicated medical attention, preventative care, and emergency support for your pets in Tirupati.</p>
+          <div class="hero-actions">
+            <a href="tel:+919618163154" class="btn btn-primary">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call Now
+            </a>
+            <a href="https://wa.me/919618163154" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="clinic-meta">
+            <div class="meta-row">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Location</strong><br>
+                Near Balaji signal towards SVU Campus, opposite SV University High School, beside Sudha Book House, Tirupati, AP 517502
+              </div>
+            </div>
+            <div class="meta-row">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <strong>Availability</strong><br>
+                Open for consultations & pharmacy needs. Call ahead to confirm slot availability.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>Comprehensive Veterinary Services</h2>
+          <p>Everything your pet needs under one roof, delivered with care and expertise.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>General Consultation</h3>
+            <p>Routine check-ups, health monitoring, and personalized wellness plans for dogs, cats, and small animals.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.04 3 5.5l7 7Z"/></svg>
+            </div>
+            <h3>Vaccination & Prevention</h3>
+            <p>Up-to-date immunization schedules, deworming, and parasite control to keep your pet protected year-round.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Diagnostics & Surgery</h3>
+            <p>In-house diagnostic evaluations and safe soft-tissue or routine surgical procedures performed with precision.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h8"/><path d="M6 10h8"/></svg>
+            </div>
+            <h3>Veterinary Pharmacy</h3>
+            <p>Stocked with prescribed medicines, supplements, and specialized care products right at the clinic.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3>Emergency Care Support</h3>
+            <p>Prompt attention for urgent health concerns and critical situations during operational hours.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Nutritional Guidance</h3>
+            <p>Expert dietary recommendations tailored to your pet's age, breed, weight, and specific medical history.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us / Trust Section -->
+    <section>
+      <div class="container">
+        <div class="trust-banner">
+          <div class="trust-stat">
+            <h3>4.7★</h3>
+            <p>Average rating earned through consistent, dedicated animal care.</p>
+          </div>
+          <div class="trust-stat">
+            <h3>319+</h3>
+            <p>Verified reviews from local pet parents across Tirupati.</p>
+          </div>
+          <div class="trust-stat">
+            <h3>Trusted</h3>
+            <p>Located conveniently near SVU Campus and Karthi Vet Pharmacy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>What Pet Parents Say</h2>
+          <p>Real experiences shared by our community.</p>
+        </div>
+        <div class="testimonial-box">
+          <p>&ldquo;The doctors here are extremely patient and genuinely care about the animals. Finding a reliable clinic near SVU campus made managing my dog's treatments so much easier.&rdquo;</p>
+          <div class="testimonial-author">[sample] Verified Google Review</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Hours Section -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>Visit Our Clinic</h2>
+          <p>Drop by for consultations or reach out for directions.</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Address & Contact
+            </h3>
+            <p style="margin-bottom: 1rem;">
+              Saanvi Pet Clinics<br>
+              In Karthi Vet Pharmacy, Near Balaji signal towards, opp. SVU CAMPUS, beside Sudha Book house, Tirupati, Andhra Pradesh 517502, India
+            </p>
+            <p>
+              <strong>Phone:</strong> <a href="tel:+919618163154" style="color: var(--primary); font-weight: 600;">+91 96181 63154</a>
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Clinic Hours [sample]
+            </h3>
+            <div class="hours-list">
+              <div class="hours-row"><span>Monday – Saturday</span> <span>9:00 AM – 8:00 PM</span></div>
+              <div class="hours-row"><span>Sunday</span> <span>10:00 AM – 2:00 PM</span></div>
+              <p style="font-size: 0.8125rem; margin-top: 0.5rem; color: var(--text-muted);">*Call ahead to confirm emergency slot availability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> Saanvi Pet Clinics. All rights reserved. &bull; Demo by <span>Offdefault</span></p>
+    </div>
+  </footer>
+
+</body>
+</html>
