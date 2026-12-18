@@ -73,6 +73,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Save on Claude Code](https://letagentswork.github.io/guides/0081-guide/): You're probably paying too much for Claude Code
 - [Control Your Entire Mac With Your Voice Using Any AI Model](https://letagentswork.github.io/guides/0082-agent/): You can control your whole Mac with your voice using any AI model.
 - [Build a Market Research AI Agent for $0](https://letagentswork.github.io/guides/0083-workflow/): Stop paying two hundred dollars a month for stock screeners.
+- [Build Your Zero-Cost AI Content Coworker with Gemini](https://letagentswork.github.io/guides/0084-agent/): Stop wasting fifty bucks a month on writing apps.
+- [Build a Freelancer Workflow With Free GitHub Resources](https://letagentswork.github.io/guides/0085-workflow/): Tired of spending $150 a month on design asset subscriptions?
+- [Run AI Offline, Save $100](https://letagentswork.github.io/guides/0086-setup/): Tired of paying for cloud AI?
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
