@@ -76,6 +76,10 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build Your Zero-Cost AI Content Coworker with Gemini](https://letagentswork.github.io/guides/0084-agent/): Stop wasting fifty bucks a month on writing apps.
 - [Build a Freelancer Workflow With Free GitHub Resources](https://letagentswork.github.io/guides/0085-workflow/): Tired of spending $150 a month on design asset subscriptions?
 - [Run AI Offline, Save $100](https://letagentswork.github.io/guides/0086-setup/): Tired of paying for cloud AI?
+- [Build a 24/7 Vet Clinic Triage Agent for Under $15](https://letagentswork.github.io/guides/0087-workflow/): You're spending too much on veterinary answering services - $150 a month is a lot.
+- [Automate Market Research](https://letagentswork.github.io/guides/0088-link/): Tired of spending $500 on market research?
+- [Build a $0 AI Outbound Sales Agent with Claude Code](https://letagentswork.github.io/guides/0089-agent/): Stop paying ninety-nine dollars a month for outbound sales software.
+- [Deploy Free Google Gemini Autonomous Agent](https://letagentswork.github.io/guides/0090-setup/): Stop paying twenty dollars a month for basic automation tools.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
