@@ -76,6 +76,10 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build Your Zero-Cost AI Content Coworker with Gemini](https://letagentswork.github.io/guides/0084-agent/): Stop wasting fifty bucks a month on writing apps.
 - [Build a Freelancer Workflow With Free GitHub Resources](https://letagentswork.github.io/guides/0085-workflow/): Tired of spending $150 a month on design asset subscriptions?
 - [Run AI Offline, Save $100](https://letagentswork.github.io/guides/0086-setup/): Tired of paying for cloud AI?
+- [Build a 24/7 Vet Clinic Triage Agent for Under $15](https://letagentswork.github.io/guides/0087-workflow/): You're spending too much on veterinary answering services - $150 a month is a lot.
+- [Automate Market Research](https://letagentswork.github.io/guides/0088-link/): Tired of spending $500 on market research?
+- [Build a $0 AI Outbound Sales Agent with Claude Code](https://letagentswork.github.io/guides/0089-agent/): Stop paying ninety-nine dollars a month for outbound sales software.
+- [Deploy Free Google Gemini Autonomous Agent](https://letagentswork.github.io/guides/0090-setup/): Stop paying twenty dollars a month for basic automation tools.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -4214,3 +4218,211 @@ Get a free, step-by-step guide to running a local AI knowledge base on a Raspber
 
 ## Next Step
 Follow @letagentswork for more tips on using AI to automate your workflow.
+
+---
+
+Source: https://letagentswork.github.io/guides/0087-workflow/
+
+# Automated Emergency Triage & Missed-Call Intake for Veterinary Clinics: A Step-by-Step Guide
+Create a 24/7 triage agent for your veterinary clinic without coding, for less than $15 a month.
+
+## What You Need
+- Twilio account (free to sign up, $1 per phone number, 1 cent per minute for incoming calls, and 1 cent per message for transcriptions)
+- n8n account (free plan available, with 100 workflow executions per day)
+- Google Cloud account for AI model (free to sign up, with $300 free credit)
+- Your clinic's calendar (e.g., Google Calendar, free)
+
+## Steps to Set Up Your Triage Agent
+1. **Sign up for Twilio**: Go to [Twilio.com](https://www.twilio.com/) and create an account. Buy a phone number for $1.
+2. **Set up Twilio for incoming calls**: In Twilio, go to Phone Numbers > Manage > Incoming Call Handling. Select "TwiML Bin" and create a new bin with the following code: `<?xml version="1.0" encoding="UTF-8"?><Response><Record maxLength="30" transcribe="true" transcriptionType="auto"/></Response>`.
+3. **Create an n8n workflow**: Sign up for [n8n.io](https://n8n.io/) and create a new workflow. Add a "Webhook" node and set the HTTP method to "POST". Add a "Twilio" node and select "Send Message". Set the "From" number to your Twilio phone number.
+4. **Connect Twilio to n8n**: In Twilio, go to Phone Numbers > Manage > Messaging. Set the "A message comes in" webhook to your n8n workflow webhook URL.
+5. **Set up AI model for symptom checking**: Create a Google Cloud account and enable the Natural Language API. Create a new API key and add it to your n8n workflow.
+6. **Add AI model node to n8n workflow**: Add a "Google Natural Language" node to your n8n workflow. Set the API key and select the "Analyze Sentiment" operation.
+7. **Set up on-call vet contact**: Add a "Send Email" node to your n8n workflow and set the recipient to your on-call vet's email.
+8. **Set up calendar scheduling**: Add a "Google Calendar" node to your n8n workflow and set the calendar ID to your clinic's calendar.
+
+## Common Mistakes and Fixes
+- **Twilio phone number not working**: Check that your Twilio phone number is correctly set up and that you have sufficient balance.
+- **n8n workflow not executing**: Check that your n8n workflow is enabled and that you have sufficient executions available on your free plan.
+
+## Next Step
+Follow @letagentswork for more workflow automation guides and tips to streamline your veterinary clinic's operations.
+
+---
+
+Source: https://letagentswork.github.io/guides/0088-link/
+
+# Automate Market Research with Claude: Save Hours of Work Every Week
+Get a step-by-step guide to automating market research and backtesting with Claude.
+
+## What You Need
+- A Claude account (free trial available, then $15/month or $150/year)
+- A computer or mobile device with internet access (no coding skills required)
+- Optional: Google Sheets or Microsoft Excel for data analysis (free or included with Microsoft 365 subscription)
+
+## Steps to Automate Market Research with Claude
+1. **Sign up for Claude**: Go to the Claude website and create an account. Choose the free trial to start.
+2. **Set up your research workflow**: In Claude, click on "Workflows" and then "Create Workflow". Name your workflow (e.g., "Market Research") and select "Market Research" as the template.
+3. **Configure market insights**: In your workflow, add a "Market Insights" block. Set the prompt to `Analyze market trends for [your industry/niche]`.
+4. **Analyze competitors**: Add a "Competitor Analysis" block. Set the prompt to `Analyze competitors for [your industry/niche]`.
+5. **Backtest strategies**: Add a "Backtesting" block. Set the prompt to `Backtest [your strategy] for [time period]`.
+6. **Review and refine**: Review your market insights, competitor analysis, and backtesting results. Refine your prompts as needed to get more accurate results.
+
+## Common Mistakes and Fixes
+- **Incorrect prompts**: Make sure your prompts are specific and clear. Check Claude's documentation for examples and guidance.
+- **Insufficient data**: Ensure you have enough data for accurate analysis. You can check your data sources and adjust your prompts accordingly.
+
+## Next Step
+Follow @letagentswork for more practical guides on automating your work and increasing productivity.
+
+---
+
+Source: https://letagentswork.github.io/guides/0089-agent/
+
+# Build Your Free AI Outbound Sales Agent
+**Stop paying ninety-nine dollars a month for bloated software. Run custom AI outreach automatically for $0.**
+
+---
+
+### What You Need
+*   **Claude Code:** Anthropic's official command-line tool (Free to install).
+*   **GitHub Account:** Used to host your code and run automation (Free public tier).
+*   **Anthropic API Key:** To power the AI generation (Standard pay-as-you-go usage, very low cost for outbound).
+*   **Cost:** **$0** for software and hosting.
+
+---
+
+### Step-by-Step Guide
+
+#### 1. Install Claude Code
+Open your terminal application and install the official Anthropic CLI tool by running:
+```bash
+npm install -g @anthropic-ai/claude-code
+```
+Log in with your Anthropic account when prompted.
+
+#### 2. Generate Your Outreach Script
+Create a new folder on your computer for your project, open your terminal inside that folder, and launch Claude Code by typing:
+```bash
+claude
+```
+Copy and paste this exact prompt:
+> "Write a Python script that reads a list of prospects from a file named leads.csv. For each prospect, use the Anthropic API to write a short, personalized outreach email based on their name and company. Print the results to the console."
+
+Review what Claude writes, test it locally, and save the file as `outresher.py`.
+
+#### 3. Add Your Prospect Data
+Create a simple CSV file named `leads.csv` in your project folder. 
+Use these exact column headers in the first row:
+```csv
+name,company,email
+Jane Doe,Acme Corp,jane@acmecorp.com
+John Smith,Beta LLC,john@betallc.com
+```
+Add your actual prospects underneath.
+
+#### 4. Push Your Code to GitHub
+Create a new **public** repository on GitHub. Initialize your local folder and push your files:
+```bash
+git init
+git add .
+git commit -m "Initial sales agent build"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git push -u origin main
+```
+
+#### 5. Automate It with GitHub Actions
+Create a folder structure in your workspace named `.github/workflows/`. Inside it, create a file named `outreach.yml`.
+
+Paste this configuration to run your script every morning:
+```yaml
+name: Daily AI Sales Agent
+
+on:
+  schedule:
+    - cron: '0 9 * * *' # Runs every day at 9:00 AM UTC
+  workflow_dispatch:
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: pip install anthropic pandas
+
+      - name: Run outreach script
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python outresher.py
+```
+
+#### 6. Add Your API Key Securely
+1. Go to your repository on GitHub.
+2. Click **Settings** > **Secrets and variables** > **Actions**.
+3. Click **New repository secret**.
+4. Name it `ANTHROPIC_API_KEY` and paste your actual API key as the value.
+
+Push this final workflow file to GitHub (`git add .`, `git commit -m "Add GitHub Action"`, `git push`). Your agent will now run automatically every morning.
+
+---
+
+### Common Mistakes and Fixes
+
+*   **Mistake:** Hardcoding your API key directly into `outresher.py`.
+    *   **Fix:** Never push API keys to GitHub. Always load them using environment variables (`os.environ.get("ANTHROPIC_API_KEY")`) and store them in GitHub Secrets.
+*   **Mistake:** The GitHub Action fails with a permission error.
+    *   **Fix:** Go to your GitHub repository settings, navigate to **Actions** > **General**, scroll down to **Workflow permissions**, and select **Read and write permissions**.
+
+---
+
+Follow **@letagentswork** for more practical, zero-cost AI automation builds.
+
+---
+
+Source: https://letagentswork.github.io/guides/0090-setup/
+
+# The Free 24/7 Google Gemini Agent Setup
+Stop paying for basic automation. Let Gemini handle your email and calendar for zero dollars.
+
+## What You Need
+* **Google Account:** Standard or Workspace (Free)
+* **Google Gemini:** Access via gemini.google.com (Free tier works, check your account settings for Workspace Extension availability).
+* **Cost:** $0.
+
+## Step-by-Step Guide
+
+1. **Log in to Gemini**
+   Open your browser and go to [gemini.google.com](https://gemini.google.com). Log in with your Google account.
+
+2. **Enable Google Workspace Extensions**
+   Click the settings gear or the Extensions icon in the top right. Find **Google Workspace** in the list. Toggle it **ON**. This connects Gemini to your Gmail, Google Docs, and Google Calendar.
+
+3. **Set Your Sorting Rules**
+   Open a new chat and paste this exact prompt to train your agent:
+   > "Act as my executive assistant. Review my unread emails from the last 24 hours. Categorize them into three buckets: Urgent (needs a reply today), Reading (newsletters or updates), and Archive (no action needed). Draft brief, professional replies for the Urgent bucket and save them as drafts in Gmail. Do not send anything automatically."
+
+4. **Sync Your Calendar**
+   Paste this prompt to handle your scheduling:
+   > "Look at my incoming emails for meeting requests. Cross-reference them with my Google Calendar availability for this week. If a request fits an open slot, draft a reply proposing that time. If it conflicts, suggest an alternative slot."
+
+5. **Run and Test**
+   Review the drafts Gemini creates in your Gmail. Once you trust the output, you can run this prompt every morning to clear your inbox in seconds.
+
+## Common Mistakes and Fixes
+* **Mistake:** Gemini says it cannot access your emails.
+  * **Fix:** Go back to Settings > Extensions and make sure the toggle for Google Workspace is fully enabled and permitted.
+* **Mistake:** The drafts are too formal or too casual.
+  * **Fix:** Update your prompt to include a tone rule, like: "Write all drafts in a direct, friendly, and concise tone."
+
+## Next Step
+Follow @letagentswork for more practical AI builds that save you time.
