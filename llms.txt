@@ -80,6 +80,11 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automate Market Research](https://letagentswork.github.io/guides/0088-link/): Tired of spending $500 on market research?
 - [Build a $0 AI Outbound Sales Agent with Claude Code](https://letagentswork.github.io/guides/0089-agent/): Stop paying ninety-nine dollars a month for outbound sales software.
 - [Deploy Free Google Gemini Autonomous Agent](https://letagentswork.github.io/guides/0090-setup/): Stop paying twenty dollars a month for basic automation tools.
+- [Stop Paying $49/mo: Build AI Agents for $0](https://letagentswork.github.io/guides/0091-workflow/): Tired of paying $49 every month for software that's more than you need?
+- [Rebuild Shredded Docs with AI](https://letagentswork.github.io/guides/0092-template/): You'll pay $99 to rebuild a shredded document by hand
+- [2D to 3D House in Minutes](https://letagentswork.github.io/guides/0093-steps/): You can turn floor plans into 3D houses without spending a dime, thanks to Floorplanner
+- [Build a $0 Content Agent with Gemini (No Zapier)](https://letagentswork.github.io/guides/0094-workflow/): Stop paying $90 a month for Zapier and content schedulers.
+- [Build a Free 24/7 AI Agent with Google Gemini (No Code)](https://letagentswork.github.io/guides/0095-agent/): Stop paying $500 a month for manual client onboarding. Google has free tools for this.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
