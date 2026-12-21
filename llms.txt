@@ -85,6 +85,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [2D to 3D House in Minutes](https://letagentswork.github.io/guides/0093-steps/): You can turn floor plans into 3D houses without spending a dime, thanks to Floorplanner
 - [Build a $0 Content Agent with Gemini (No Zapier)](https://letagentswork.github.io/guides/0094-workflow/): Stop paying $90 a month for Zapier and content schedulers.
 - [Build a Free 24/7 AI Agent with Google Gemini (No Code)](https://letagentswork.github.io/guides/0095-agent/): Stop paying $500 a month for manual client onboarding. Google has free tools for this.
+- [Build a Cold Outreach Lead Enricher with n8n and Claude](https://letagentswork.github.io/guides/0096-workflow/): Tired of spending $150 a month on Apollo and Clay for your cold outreach campaigns?
+- [Automate CRM Data Cleaning](https://letagentswork.github.io/guides/0097-setup/): You can save hours every night with Claude AI
+- [Google Workspace Studio Just Released Free 24/7 AI Agents](https://letagentswork.github.io/guides/0098-agent/): You can save $500 a month by letting Google run your business workflows 24/7.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
