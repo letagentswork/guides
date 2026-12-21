@@ -85,6 +85,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [2D to 3D House in Minutes](https://letagentswork.github.io/guides/0093-steps/): You can turn floor plans into 3D houses without spending a dime, thanks to Floorplanner
 - [Build a $0 Content Agent with Gemini (No Zapier)](https://letagentswork.github.io/guides/0094-workflow/): Stop paying $90 a month for Zapier and content schedulers.
 - [Build a Free 24/7 AI Agent with Google Gemini (No Code)](https://letagentswork.github.io/guides/0095-agent/): Stop paying $500 a month for manual client onboarding. Google has free tools for this.
+- [Build a Cold Outreach Lead Enricher with n8n and Claude](https://letagentswork.github.io/guides/0096-workflow/): Tired of spending $150 a month on Apollo and Clay for your cold outreach campaigns?
+- [Automate CRM Data Cleaning](https://letagentswork.github.io/guides/0097-setup/): You can save hours every night with Claude AI
+- [Google Workspace Studio Just Released Free 24/7 AI Agents](https://letagentswork.github.io/guides/0098-agent/): You can save $500 a month by letting Google run your business workflows 24/7.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -4688,3 +4691,115 @@ Click save. Your agent is now ready to handle incoming client inquiries around t
 ---
 
 Want more practical automation guides like this? Follow **@letagentswork** for weekly setups that save you time.
+
+---
+
+Source: https://letagentswork.github.io/guides/0096-workflow/
+
+# Build Your Own Cold Outreach Lead Enricher Pipeline
+Get a fully automated lead enrichment pipeline for just $1.20 a month.
+
+- What you need: 
+  - A server (e.g. a $5/month DigitalOcean droplet)
+  - n8n (free, open-source workflow automation tool)
+  - Google Sheets (free)
+  - Claude API account (free, with $1.20/month API credits)
+  - A Gmail account (free)
+
+1. Set up your server: Create a new DigitalOcean droplet with Ubuntu 22.04 and note the IP address.
+2. Install n8n: Run `curl -L https://n8n.io/install.sh | bash` in your server terminal.
+3. Create a new n8n workflow: Go to `http://your-server-ip:5678` and click the "Add Workflow" button.
+4. Add the first node: Search for "Google Sheets" and select "Read", then enter your Google Sheets credentials and set "Range" to `A1:Z`.
+5. Add the second node: Search for "Function" and select "Execute", then enter `const cleanedData = []; items.forEach(item => { if (item.email) { cleanedData.push(item); } }); return cleanedData;` to clean the data.
+6. Add the third node: Search for "HTTP Request" and select "Send", then enter `https://api.claude.ai/v1/generate` and set "Headers" to `Content-Type: application/json` and "Body" to `{ "prompt": "Write a personalized icebreaker hook for {{email}}", "max_tokens": 100 }`.
+7. Connect the nodes: Drag and drop the nodes to connect them in order.
+8. Save and test the workflow: Click the "Save" button and then the "Execute" button to test the workflow.
+
+Common mistakes and fixes:
+- Make sure to replace `your-server-ip` with your actual server IP address.
+- Check that your Google Sheets credentials are correct and that the sheet is shared with the agent scraping the leads.
+- If the Claude API returns an error, check that your API credits are not exhausted and that the prompt is correctly formatted.
+
+Next step: Follow @letagentswork for more workflow automation guides and tips.
+
+---
+
+Source: https://letagentswork.github.io/guides/0097-setup/
+
+# Setup Claude AI for Overnight Data Cleaning
+Get started with automating your CRM data cleaning in 5 easy steps.
+
+## What you need
+- A Claude AI account (Free plan available, Pro plan starts at $49/month)
+- A CRM database (check Claude AI's website for supported integrations)
+- A computer or mobile device with internet access
+
+## Steps to setup Claude AI
+1. Sign up for a Claude AI account at [www.claude.ai](http://www.claude.ai) and choose the Free plan or upgrade to Pro.
+2. Connect your CRM database to Claude AI by following the prompts in the Claude AI dashboard.
+3. Schedule Claude Code to run overnight by clicking on "Schedule" and setting the time to your preferred overnight hour.
+4. Configure Claude AI to audit your database entries for errors by clicking on "Settings" and selecting "Error Detection".
+5. Set up your morning brief by clicking on "Settings" and selecting "Morning Brief" to receive a compiled report of errors, risks, and updates.
+
+## Common mistakes and fixes
+- Forgetting to schedule Claude Code to run overnight: check your schedule settings to ensure it's set to run at the desired time.
+- Not connecting your CRM database correctly: check Claude AI's website for troubleshooting guides or contact their support team.
+
+## Next step
+Follow @letagentswork for more tips on automating your business tasks and growing your business efficiently.
+
+---
+
+Source: https://letagentswork.github.io/guides/0098-agent/
+
+# The 24/7 Google Client Onboarding Agent
+**Promise:** Clear your inbox and automate client onboarding every single night without writing a single line of code.
+
+---
+
+### What You Need
+*   **Google Workspace Account:** Access to Google’s latest workflow and Gemini integration tools. (Check your Google Workspace dashboard to confirm feature availability in your region).
+*   **Gmail:** Connected to your primary business email.
+*   **Cost:** $0. Runs entirely in the cloud.
+
+---
+
+### Step-by-Step Guide
+
+**1. Open the Workflow Builder**
+*   Open your browser and navigate to Google Workspace Studio (or your Google Workspace automation dashboard).
+*   Select **Create Blank Workflow**.
+
+**2. Connect Your Inbox**
+*   Add a **Gmail Trigger** node.
+*   Set the trigger event to **New Email Received**.
+*   Apply a filter so it only catches emails with specific keywords like "Onboarding" or "New Client" to keep things organized.
+
+**3. Add the Gemini Node**
+*   Click **Add Node** and select **Gemini AI**.
+*   Paste this exact prompt into the node instructions:
+    > "Act as my executive assistant. Read the incoming client email. Draft a friendly, professional reply confirming receipt, outlining our next steps, and asking for any missing project details. Keep it under 150 words."
+
+**4. Set the Schedule Trigger**
+*   Add a time-based or background trigger to batch-process your requests, or let it run in real-time.
+*   Set it to run 24/7 in the cloud so local browser limits never shut it down.
+
+**5. Test and Deploy**
+*   Send a test email to your connected inbox.
+*   Check the workflow run history to ensure Gemini drafts the reply correctly.
+*   Toggle the workflow to **Live**.
+
+---
+
+### Common Mistakes & Fixes
+
+*   **Mistake:** Gemini outputs overly generic or robotic replies.
+    *   **Fix:** Update the prompt in Step 3 with a short example of your actual writing style. 
+*   **Mistake:** The agent triggers on spam or personal emails.
+    *   **Fix:** Tighten your Gmail filter in Step 2 to only trigger on specific subject lines or labeled emails.
+
+---
+
+### Next Step
+Want more practical workflows that save you hours every week? 
+Follow **@letagentswork** for zero-hype automation guides.
