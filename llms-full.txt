@@ -88,6 +88,11 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Cold Outreach Lead Enricher with n8n and Claude](https://letagentswork.github.io/guides/0096-workflow/): Tired of spending $150 a month on Apollo and Clay for your cold outreach campaigns?
 - [Automate CRM Data Cleaning](https://letagentswork.github.io/guides/0097-setup/): You can save hours every night with Claude AI
 - [Google Workspace Studio Just Released Free 24/7 AI Agents](https://letagentswork.github.io/guides/0098-agent/): You can save $500 a month by letting Google run your business workflows 24/7.
+- [Save $400/month on bookkeeping](https://letagentswork.github.io/guides/0099-workflow/): You're probably paying too much for a virtual bookkeeper, around $400 a month
+- [Save $49/month with Claude](https://letagentswork.github.io/guides/0100-guide/): Tired of paying $49 a month for generic AI script generators?
+- [Free Multi-Site Chatbot](https://letagentswork.github.io/guides/0101-setup/): You can save $100 a month with AIChat
+- [Run AI Offline and Save $100 Every Month](https://letagentswork.github.io/guides/0102-prompt/): You're wasting a hundred bucks a month on cloud AI APIs.
+- [Stop Paying $100 For Cloud AI APIs (Run n8n Offline)](https://letagentswork.github.io/guides/0103-workflow/): Stop paying $100 a month for cloud AI APIs.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -4803,3 +4808,144 @@ Source: https://letagentswork.github.io/guides/0098-agent/
 ### Next Step
 Want more practical workflows that save you hours every week? 
 Follow **@letagentswork** for zero-hype automation guides.
+
+---
+
+Source: https://letagentswork.github.io/guides/0099-workflow/
+
+# Automate Bookkeeping with Let Agents Work
+Get a step-by-step guide to save 66 hours a month on bookkeeping tasks.
+
+- To get started, you need:
+  - An OCR agent (free with Claude 3.5 Sonnet tokens)
+  - A Stripe reconciler (free with Claude 3.5 Sonnet tokens)
+  - A QuickBooks draft logger (free with Claude 3.5 Sonnet tokens)
+  - A Claude 3.5 account ($6 a month for Sonnet tokens)
+  - A QuickBooks account (check QuickBooks website for current pricing)
+  - A Stripe account (check Stripe website for current pricing)
+
+1. Set up your OCR agent: copy and paste the prompt "Extract receipt data" into your Claude 3.5 OCR agent.
+2. Configure your Stripe reconciler: use the settings "Check transactions daily" and "Reconcile with QuickBooks".
+3. Set up your QuickBooks draft logger: use the settings "Log drafts daily" and "Automate bookkeeping tasks".
+4. Connect your tools: link your OCR agent, Stripe reconciler, and QuickBooks draft logger using the Claude 3.5 platform.
+
+- Common mistakes and fixes:
+  - Mistake: Incorrect receipt data extraction
+  - Fix: Check your OCR agent settings and ensure the prompt is correct
+  - Mistake: Disconnected tools
+  - Fix: Re-link your tools using the Claude 3.5 platform
+
+- Next step: follow @letagentswork to learn more about automating your business operations.
+
+---
+
+Source: https://letagentswork.github.io/guides/0100-guide/
+
+# Connect Claude to YouTube for High-Retention Scripts
+Get high-retention YouTube scripts with Claude in 5 easy steps.
+
+- What you need: 
+  - A Claude account (starts at $0, free plan available)
+  - A YouTube account (free)
+  - A computer with internet access (you likely already have this)
+  - Competitor transcript URLs (free, find on YouTube or podcast websites)
+
+1. **Sign up for Claude**: Go to the Claude website and create an account. Choose the free plan to get started.
+2. **Feed Claude competitor transcript URLs**: Paste the URLs into Claude's input field. Use the prompt: "Analyze the transcript at [URL] and generate a course outline."
+3. **Get a course outline**: Wait about 60 seconds for Claude to generate the outline. Use the prompt: "Generate a course outline based on the analyzed transcript."
+4. **Connect Claude to YouTube**: Go to Claude's integration settings and select YouTube. Follow the prompts to authorize the connection.
+5. **Use Claude to generate high-retention scripts**: Use the prompt: "Generate a high-retention script for a YouTube video based on the course outline."
+
+- Common mistakes and fixes:
+  - Mistake: Using the wrong prompt. Fix: Copy the exact prompts above.
+  - Mistake: Not waiting for Claude to finish processing. Fix: Wait at least 60 seconds for the outline to generate.
+
+- Next step: Follow @letagentswork for more tips on using AI tools to streamline your content creation workflow.
+
+---
+
+Source: https://letagentswork.github.io/guides/0101-setup/
+
+# Setup AIChat for DIY Customer Support: Save $100/month with this Free Guide
+Get started with AIChat and reduce your customer support costs with these easy steps.
+
+## What you need
+- AIChat open-source software (free)
+- A server to host AIChat (under $5/month, e.g., DigitalOcean or AWS)
+- A domain name (optional, but recommended for custom setup)
+- Basic computer skills (no coding required)
+
+## Steps to Setup AIChat
+1. **Download AIChat**: Go to the AIChat GitHub repository and download the latest version.
+2. **Create a server**: Sign up for a cloud server provider like DigitalOcean (starts at $5/month) or AWS (starts at $3.50/month).
+3. **Install Docker**: Follow the official Docker installation guide for your server operating system.
+4. **Run AIChat**: Open a terminal and run `docker run -d -p 8080:8080 aichat/aichat` to start the AIChat container.
+5. **Configure AIChat**: Access AIChat at `http://your-server-ip:8080` and follow the on-screen instructions to set up your AI agent.
+6. **Parse custom documents**: Upload your custom documents (e.g., PDFs, DOCX files) to AIChat and configure the parser settings as needed.
+7. **Test your setup**: Verify that AIChat is working correctly by testing its responses to common customer support queries.
+
+## Common Mistakes and Fixes
+- **Error: AIChat container not starting**: Check that Docker is installed and running correctly. Try restarting the container with `docker restart aichat`.
+- **Issue: AIChat not parsing custom documents**: Ensure that the document parser settings are configured correctly. Check the AIChat documentation for troubleshooting guides.
+
+## Next Step
+Follow @letagentswork for more tips on using AIChat and other DIY customer support tools.
+
+---
+
+Source: https://letagentswork.github.io/guides/0102-prompt/
+
+# Build Your Offline AI Assistant and Save $100/month
+Run a powerful AI assistant on your own hardware, completely offline, and drop your subscription cost to zero dollars forever.
+
+## What You Need
+- A computer with at least 8GB of RAM (16GB recommended)
+- Ollama software (free download from the official site)
+- Llama 3 model (free, included with Ollama)
+- Terminal or command prompt access (usually pre-installed on your computer)
+- Cost: Completely free, no subscriptions or payments required
+
+## Step-by-Step Setup Guide
+1. Download Ollama from the official site: https://ollama.ai (check for the latest version)
+2. Install Ollama on your computer by following the on-screen instructions
+3. Open your terminal or command prompt
+4. Type the following command and press Enter: `ollama run llama3`
+5. Wait for the Llama 3 model to load (this may take a few minutes)
+6. Test your offline AI assistant by typing a prompt and pressing Enter
+
+## Common Mistakes and Fixes
+- **Not enough RAM**: Ensure your computer has at least 8GB of RAM. For optimal performance, use 16GB or more.
+- **Incorrect command**: Double-check that you typed the command correctly: `ollama run llama3`
+- **Model not loading**: Check that you have downloaded and installed the Llama 3 model correctly
+
+## Next Step
+Follow @letagentswork for more tips on building and using your offline AI assistant.
+
+---
+
+Source: https://letagentswork.github.io/guides/0103-workflow/
+
+# Run AI Offline and Save $100: A Free Step-by-Step Guide
+Connect n8n to the Offline Model and keep your company data private.
+
+## What you need
+- n8n desktop app (free)
+- Ollama (free, open-source)
+- A computer with a terminal (you likely already have this)
+- No coding skills required
+- No cloud API accounts needed (this setup is free)
+
+## Steps to Connect n8n to the Offline Model
+1. **Install Ollama**: Open your terminal and run `git clone https://github.com/ollama-dev/ollama.git` to download Ollama.
+2. **Pull the model**: Navigate to the Ollama directory with `cd ollama` and run `./ollama.sh pull model_name` (replace `model_name` with the name of the model you want, e.g., `t5-base`).
+3. **Start Ollama**: Run `./ollama.sh start` to start the Ollama server.
+4. **Open n8n**: Open the n8n desktop app on your computer.
+5. **Add the chat model node**: Drag and drop the "Chat Model" node from the node list onto the canvas.
+6. **Configure the node**: Double-click the "Chat Model" node, select "HTTP" as the protocol, and enter `http://localhost:8080` (or the address Ollama is running on) as the endpoint.
+
+## Common Mistakes and Fixes
+- **Ollama not starting**: Check if you have the necessary dependencies installed by running `./ollama.sh check`.
+- **n8n node not connecting**: Ensure Ollama is running and the endpoint URL is correct.
+
+## Next Step
+Follow @letagentswork for more workflow automation tips and tricks.
