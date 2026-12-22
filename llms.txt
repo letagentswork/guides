@@ -88,6 +88,11 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Build a Cold Outreach Lead Enricher with n8n and Claude](https://letagentswork.github.io/guides/0096-workflow/): Tired of spending $150 a month on Apollo and Clay for your cold outreach campaigns?
 - [Automate CRM Data Cleaning](https://letagentswork.github.io/guides/0097-setup/): You can save hours every night with Claude AI
 - [Google Workspace Studio Just Released Free 24/7 AI Agents](https://letagentswork.github.io/guides/0098-agent/): You can save $500 a month by letting Google run your business workflows 24/7.
+- [Save $400/month on bookkeeping](https://letagentswork.github.io/guides/0099-workflow/): You're probably paying too much for a virtual bookkeeper, around $400 a month
+- [Save $49/month with Claude](https://letagentswork.github.io/guides/0100-guide/): Tired of paying $49 a month for generic AI script generators?
+- [Free Multi-Site Chatbot](https://letagentswork.github.io/guides/0101-setup/): You can save $100 a month with AIChat
+- [Run AI Offline and Save $100 Every Month](https://letagentswork.github.io/guides/0102-prompt/): You're wasting a hundred bucks a month on cloud AI APIs.
+- [Stop Paying $100 For Cloud AI APIs (Run n8n Offline)](https://letagentswork.github.io/guides/0103-workflow/): Stop paying $100 a month for cloud AI APIs.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
