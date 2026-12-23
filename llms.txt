@@ -93,6 +93,10 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Free Multi-Site Chatbot](https://letagentswork.github.io/guides/0101-setup/): You can save $100 a month with AIChat
 - [Run AI Offline and Save $100 Every Month](https://letagentswork.github.io/guides/0102-prompt/): You're wasting a hundred bucks a month on cloud AI APIs.
 - [Stop Paying $100 For Cloud AI APIs (Run n8n Offline)](https://letagentswork.github.io/guides/0103-workflow/): Stop paying $100 a month for cloud AI APIs.
+- [Automating Late-Night Bookings for Salons](https://letagentswork.github.io/guides/0104-link/): When hair salons close their front desks at night, they miss out on evening appointments.
+- [ChatGPT Plus vs Claude Pro](https://letagentswork.github.io/guides/0105-agent/): Why pay $20 a month for both?
+- [Save Time with AI Notes](https://letagentswork.github.io/guides/0106-workflow/): You're wasting $0.05 a week on manual notes
+- [Stop Paying For Prompt Packs: Use Official Google AI Prompts Free](https://letagentswork.github.io/guides/0107-prompt/): Stop wasting money on expensive prompt bundles online.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
