@@ -93,6 +93,10 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Free Multi-Site Chatbot](https://letagentswork.github.io/guides/0101-setup/): You can save $100 a month with AIChat
 - [Run AI Offline and Save $100 Every Month](https://letagentswork.github.io/guides/0102-prompt/): You're wasting a hundred bucks a month on cloud AI APIs.
 - [Stop Paying $100 For Cloud AI APIs (Run n8n Offline)](https://letagentswork.github.io/guides/0103-workflow/): Stop paying $100 a month for cloud AI APIs.
+- [Automating Late-Night Bookings for Salons](https://letagentswork.github.io/guides/0104-link/): When hair salons close their front desks at night, they miss out on evening appointments.
+- [ChatGPT Plus vs Claude Pro](https://letagentswork.github.io/guides/0105-agent/): Why pay $20 a month for both?
+- [Save Time with AI Notes](https://letagentswork.github.io/guides/0106-workflow/): You're wasting $0.05 a week on manual notes
+- [Stop Paying For Prompt Packs: Use Official Google AI Prompts Free](https://letagentswork.github.io/guides/0107-prompt/): Stop wasting money on expensive prompt bundles online.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -4949,3 +4953,134 @@ Connect n8n to the Offline Model and keep your company data private.
 
 ## Next Step
 Follow @letagentswork for more workflow automation tips and tricks.
+
+---
+
+Source: https://letagentswork.github.io/guides/0104-link/
+
+# Automate Your Salon Bookings: A Step-by-Step Guide
+Get a fully functional automated booking system for your salon without coding.
+
+- What you need: 
+  - A Google account (free)
+  - A Google Forms account (free)
+  - A Google Sheets account (free)
+  - A website builder like Wix or WordPress (cost varies, around ₹15,000 for a basic site)
+  - A payment gateway like Razorpay or PayU (transaction fees apply)
+
+1. **Create a website**: Sign up for Wix or WordPress and choose a template. For Wix, go to `wix.com` and click "Create a Website". For WordPress, go to `wordpress.com` and click "Get Started".
+2. **Set up Google Forms**: Go to `forms.google.com` and create a new form. Add fields for client name, email, phone number, and service selection. Click "Send" and copy the form link.
+3. **Connect Google Forms to Google Sheets**: Open your Google Form and click "Responses". Click "Get responses" and select "Create a new spreadsheet". Choose a spreadsheet name and click "Create".
+4. **Add a booking form to your website**: Go to your website builder and add a new page. Embed your Google Form link into the page. For Wix, click "Add" and select "Embed". For WordPress, click "Add block" and select "Custom HTML".
+5. **Set up a lookbook**: Create a new page on your website and add images of recent hair styles. You can use a gallery template or add images manually.
+6. **Add a visit section**: Create a new page on your website and add a placeholder location. You can use Google Maps to find your location and copy the embed link.
+
+- Common mistakes and fixes:
+  - Make sure to test your form and booking system regularly.
+  - Check that your Google Form is connected to your Google Sheet.
+  - If you encounter issues with payment gateways, check the transaction fees and settings.
+
+- Next step: Follow @letagentswork for more automation guides and tips to grow your business.
+
+---
+
+Source: https://letagentswork.github.io/guides/0105-agent/
+
+# Stop Wasting $240/Year: Build Your Own AI Assistant
+Get a free, step-by-step guide to building your own AI assistant and save money on ChatGPT Plus and Claude Pro.
+
+- You need: a computer, internet connection, and a Google Colab account (free).
+- Tools: Google Colab, Hugging Face Transformers library (free), and a text editor (free, e.g., Notepad++).
+- Cost: $0 (all tools are free).
+
+1. Open Google Colab and create a new notebook.
+2. Install the Hugging Face Transformers library by copying and running the following command: `!pip install transformers`.
+3. Import the library by copying and running: `import torch; from transformers import AutoModelForSeq2SeqLM, AutoTokenizer`.
+4. Load a pre-trained model (e.g., T5) by copying and running: `model = AutoModelForSeq2SeqLM.from_pretrained("t5-base"); tokenizer = AutoTokenizer.from_pretrained("t5-base")`.
+5. Define a function to generate text by copying and running: `def generate_text(prompt, max_length=100): inputs = tokenizer.encode_plus(prompt, return_tensors="pt"); output = model.generate(inputs["input_ids"], max_length=max_length); return tokenizer.decode(output[0], skip_special_tokens=True)`.
+
+Common mistakes and fixes:
+- Forgetting to install the library: check the installation by running `!pip show transformers`.
+- Using an incorrect model: check the available models on the [Hugging Face website](https://huggingface.co/models).
+
+Next step: follow @letagentswork for more tips on building your own AI assistant and saving money on unnecessary subscriptions.
+
+---
+
+Source: https://letagentswork.github.io/guides/0106-workflow/
+
+# Zero Notes System with AI Voice Memo Agent: Boost Productivity in 5 Easy Steps
+Get a free, step-by-step guide to automating note-taking with AI and workflow tools.
+
+## What you need
+- Whisper (free, open-source transcription software)
+- Monday.com account (free plan available)
+- n8n (free, open-source workflow automation tool)
+- A computer or device with internet access
+- A microphone for voice memos
+
+## Steps to set up your Zero Notes System
+1. **Install Whisper**: Download and install Whisper from the official GitHub repository. Follow the installation instructions for your operating system.
+2. **Set up Monday.com**: Create a Monday.com account and set up a new board for your notes. Choose the "Tasks" template and customize it as needed.
+3. **Configure n8n**: Download and install n8n. Create a new workflow and add a "Webhook" trigger. Set the webhook to receive transcriptions from Whisper.
+4. **Connect Whisper to n8n**: Open Whisper and go to Settings. Set the output to "Webhook" and enter the n8n webhook URL. Test the connection to ensure it's working.
+5. **Send transcriptions to Monday.com**: In n8n, add an "HTTP Request" action to send the transcription to your Monday.com board. Use the Monday.com API to create a new item with the transcription text.
+
+## Common mistakes and fixes
+- **Whisper not transcribing**: Check your microphone settings and ensure Whisper is configured correctly. Restart Whisper if necessary.
+- **n8n workflow not triggering**: Check the webhook URL and ensure it's correct. Test the workflow with a sample transcription.
+
+## Next step
+Follow @letagentswork for more productivity experiments and workflow automation tips.
+
+---
+
+Source: https://letagentswork.github.io/guides/0107-prompt/
+
+# Google AI Admin Automation Guide
+Automate your daily admin work in 10 minutes flat, for zero dollars.
+
+## What You Need
+* **Google Account:** Free.
+* **Google Gemini:** Access the free tier at [gemini.google.com](https://gemini.google.com).
+* **Cost:** $0. No paid subscriptions or software needed.
+
+---
+
+## Step-by-Step Guide
+
+### Step 1: Open Google Gemini
+1. Head to [gemini.google.com](https://gemini.google.com) in your browser.
+2. Log in with your standard Google account. 
+3. You are ready to build.
+
+### Step 2: Summarize Messy Client Intake Emails
+Stop rewriting scattered client notes into project briefs. Let Gemini do it.
+
+**Copy and paste this prompt:**
+> "Act as an expert project manager. Review the following raw client consultation email and extract it into an organized project brief. Include: 1) Client Name, 2) Core Objectives, 3) Deliverables, 4) Hard Deadlines, and 5) Budget (if mentioned). Keep it clean and bulleted.\n\n[PASTE EMAIL HERE]"
+
+### Step 3: Extract Invoice Line Items Without Software
+Don't buy expensive accounting tools just to pull data from a PDF or email invoice.
+
+**Copy and paste this prompt:**
+> "Review the text from this incoming invoice. Extract the line items into a clean table with columns: Description, Quantity, Unit Price, and Total. Do not miss any hidden fees or taxes.\n\n[PASTE INVOICE TEXT HERE]"
+
+### Step 4: Prioritize Your Inbox Fast
+Stop wasting time figuring out which emails to answer first. 
+
+**Copy and paste this prompt:**
+> "Review the following batch of unread emails. Sort them into three strict categories: 1) Urgent (Needs action today), 2) Delegate/Later (Can wait a week), and 3) Read-Only (Fyi/Updates). Give a one-sentence reason for each urgent item.\n\n[PASTE EMAILS HERE]"
+
+---
+
+## Common Mistakes & Fixes
+
+* **Mistake:** Pasting too much context at once.
+  * **Fix:** Feed Gemini one task or email thread at a time for the cleanest results.
+* **Mistake:** Assuming AI knows your specific business terms.
+  * **Fix:** Add a quick one-sentence context line at the top of your prompt if you use niche industry jargon.
+
+---
+
+Follow @letagentswork for more practical AI workflows that actually save you time.
