@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Town Canteen | South Indian Restaurant, Vijayapura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --text-main: #1A1816;
+            --text-muted: #66615B;
+            --accent: #C84B31;
+            --accent-hover: #A73A22;
+            --gold: #D4A373;
+            --border: #EFECE6;
+            --radius: 12px;
+            --shadow: 0 4px 20px rgba(26, 24, 22, 0.04);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg-primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+            background-color: rgba(253, 251, 247, 0.85);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .nav-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--text-main);
+            color: var(--bg-primary);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .nav-phone:hover {
+            background: var(--accent);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 60px 0 80px;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #F4ECE1;
+            color: var(--accent);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--text-main);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.125rem);
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 36px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 0.9375rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 4px 14px rgba(200, 75, 49, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-muted);
+            background: #FAF8F5;
+        }
+
+        /* Section Commons */
+        section {
+            padding: 60px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 48px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+        }
+
+        /* Menu/Services Grid */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .menu-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow);
+        }
+
+        .menu-icon {
+            width: 44px;
+            height: 44px;
+            background: #F4ECE1;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .menu-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+
+        .menu-card p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+
+        /* Why Choose Us / Proof */
+        .proof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            align-items: center;
+        }
+
+        .proof-highlight {
+            background: var(--text-main);
+            color: var(--bg-primary);
+            padding: 40px;
+            border-radius: var(--radius);
+            text-align: center;
+        }
+
+        .proof-highlight .rating-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+
+        .proof-highlight p {
+            color: #D6D3CD;
+            font-size: 0.9375rem;
+        }
+
+        .proof-details h3 {
+            font-size: 1.75rem;
+            margin-bottom: 16px;
+        }
+
+        .proof-details p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        /* Testimonial */
+        .testimonial-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 40px;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-card p {
+            font-size: 1.125rem;
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .testimonial-author {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* Location & Hours */
+        .location-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .info-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px;
+        }
+
+        .info-box h3 {
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-box p, .info-box address {
+            color: var(--text-muted);
+            font-style: normal;
+            font-size: 0.9375rem;
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            background: var(--bg-card);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .offdefault-badge {
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        @media (max-width: 768px) {
+            .hero { padding: 40px 0 60px; }
+            section { padding: 40px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo">Town Canteen</a>
+            <a href="tel:+918262222325" class="nav-phone">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +91 82622 22325
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-badge">Authentic South Indian Tiffin</div>
+                <h1>Legendary Tastes of Vijayapura</h1>
+                <p>Crispy dosas, fluffy idlis, and authentic filter coffee served warm daily opposite Government Polytechnic, Chikkamagaluru.</p>
+                <div class="hero-actions">
+                    <a href="tel:+918262222325" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Call to Order / Inquire
+                    </a>
+                    <a href="#location" class="btn btn-secondary">Get Directions</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Specialities</h2>
+                    <p>Prepared fresh with traditional recipes and quality ingredients.</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg>
+                        </div>
+                        <h3>Crisp Masala Dosa</h3>
+                        <p>Golden brown, perfectly crisp crepe stuffed with spiced potato mash and served with fresh coconut chutney.</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/></svg>
+                        </div>
+                        <h3>Steaming Idlis</h3>
+                        <p>Soft, pillowy rice cakes served piping hot with flavorful sambar and signature chutneys.</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                        </div>
+                        <h3>Filter Coffee</h3>
+                        <p>Authentic South Indian decoction coffee brewed to perfection with fresh milk and rich aroma.</p>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </div>
+                        <h3>Evening Tiffins & Snacks</h3>
+                        <p>Delicious vadas, bondas, and regional evening snacks to pair with your hot beverages.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us">
+            <div class="container">
+                <div class="proof-grid">
+                    <div class="proof-highlight">
+                        <div class="rating-number">4.1</div>
+                        <p>Rated across 9,979+ genuine Google reviews from satisfied food lovers.</p>
+                    </div>
+                    <div class="proof-details">
+                        <h3>A Local Landmark in Chikkamagaluru</h3>
+                        <p>For years, Town Canteen has been a trusted gathering spot for students, locals, and travelers alike. Our commitment to authentic flavor, consistent quality, and warm hospitality keeps our community coming back.</p>
+                        <a href="tel:+918262222325" class="btn btn-primary">+91 82622 22325</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What People Say</h2>
+                    <p>Experiences shared by our valued patrons.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The absolute best filter coffee and crispy dosa in Vijayapura. Incredible taste, fast service, and a wonderful traditional vibe. A must-visit spot!"</p>
+                    <div class="testimonial-author">[sample] Local Resident & Regular Customer</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="location">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Visit Us</h2>
+                    <p>Drop by for breakfast, evening snacks, or a quick coffee break.</p>
+                </div>
+                <div class="location-grid">
+                    <div class="info-box">
+                        <h3>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Location
+                        </h3>
+                        <address>
+                            SH 57, RG Rd, opposite Government Polytechnic,<br>
+                            Vijayapura, Chikkamagaluru,<br>
+                            Karnataka 577101, India
+                        </address>
+                    </div>
+                    <div class="info-box">
+                        <h3>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            Hours
+                        </h3>
+                        <p><strong>Monday – Sunday:</strong> 6:30 AM – 9:30 PM</p>
+                        <p style="font-size: 0.8125rem; margin-top: 8px;">Open all days of the week for breakfast, snacks, and dinner.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; Town Canteen. All rights reserved.</p>
+            <p>Demo by <span class="offdefault-badge">Offdefault</span></p>
+        </div>
+    </footer>
+
+</body>
+</html>
