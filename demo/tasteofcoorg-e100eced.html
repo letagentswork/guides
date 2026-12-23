@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taste of Coorg | Authentic Kodava Cuisine in Madikeri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #F8F7F4;
+            --surface: #FFFFFF;
+            --primary: #1B3124;
+            --primary-hover: #122218;
+            --accent: #B85D33;
+            --text: #1C1C1A;
+            --text-muted: #62625D;
+            --border: #E5E3DC;
+            --radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Layout */
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(248, 247, 244, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+            padding: 16px 0;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+            letter-spacing: -0.02em;
+            text-decoration: none;
+        }
+
+        .cta-header {
+            background: var(--primary);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .cta-header:hover {
+            background: var(--primary-hover);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 60px 0 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        @media(min-width: 768px) {
+            .hero { padding: 90px 0 60px; }
+            .hero-grid { grid-template-columns: 1.2fr 0.8fr; }
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #EDEAE1;
+            padding: 6px 12px;
+            border-radius: 100px;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            padding: 14px 24px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: opacity 0.2s;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 14px 24px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: border-color 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-muted);
+        }
+
+        /* Hero Card / UI Stand-in */
+        .hero-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            background: var(--bg);
+            padding: 16px;
+            border-radius: 10px;
+        }
+
+        .stat-num {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.02em;
+        }
+
+        .stat-label {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-header {
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Grid Services/Menu */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media(min-width: 768px) {
+            .grid-3 { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 0.925rem;
+            color: var(--text-muted);
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        /* Testimonial */
+        .testimonial-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonial-box p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--primary);
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .testimonial-author {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .testimonial-meta {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+        }
+
+        /* Location & Hours */
+        .loc-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media(min-width: 768px) {
+            .loc-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        .loc-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+        }
+
+        .loc-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+
+        .loc-list {
+            list-style: none;
+        }
+
+        .loc-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.925rem;
+        }
+
+        .loc-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: #E5E3DC;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.875rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        /* Motion preferences */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo">Taste of Coorg</a>
+            <a href="https://wa.me/919482275694" class="cta-header">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.84.5 3.56 1.37 5.03L2.45 21.55l4.63-0.91C8.5 21.5 10.19 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18c-1.62 0-3.13-.44-4.43-1.2l-.32-.19-3.09.61.62-3.02-.21-.33C3.96 14.7 3.5 13.4 3.5 12c0-4.69 3.81-8.5 8.5-8.5s8.5 3.81 8.5 8.5-3.81 8.5-8.5 8.5z"/></svg>
+                Order / Reserve
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="badge">
+                        <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        Authentic Kodava Dining in Stuart Hill
+                    </div>
+                    <h1>Flavors born in the hills of Coorg.</h1>
+                    <p>Experience traditional spice blends, slow-cooked local dishes, and time-honored recipes right in the heart of Madikeri.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+919482275694" class="btn-primary">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Call +91 94822 75694
+                        </a>
+                        <a href="https://wa.me/919482275694" class="btn-secondary">WhatsApp Us</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="hero-card">
+                        <div class="stat-grid">
+                            <div class="stat-box">
+                                <div class="stat-num">3.7</div>
+                                <div class="stat-label">Google Rating</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-num">408+</div>
+                                <div class="stat-label">Diner Reviews</div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Madikeri Rd, near police station, Stuart Hill, Madikeri, Karnataka 571201</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Culinary Specialties</h2>
+                <p>Prepared daily using authentic Coorgi methods, fresh local produce, and aromatic regional spices.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="card-tag">Signature</span>
+                    <h3>Pandi Curry & Kadumbuttu</h3>
+                    <p>Tender pork cooked in a rich, dark kachampuli-infused spice paste, served with steaming rice dumplings.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Traditional</span>
+                    <h3>Noolputtu & Chicken Curry</h3>
+                    <p>Delicate string hoppers paired with a flavorful, aromatic country chicken curry prepared in traditional style.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Local Favorite</span>
+                    <h3>Bamboo Shoot Delicacies</h3>
+                    <p>Seasonal preparations featuring wild bamboo shoots cooked with authentic regional spices and herbs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section style="background: var(--surface);">
+        <div class="container">
+            <div class="testimonial-box">
+                <p>"An absolute must-visit in Madikeri if you want genuine Kodava flavors. The spices are robust, the hospitality is warm, and the meal feels entirely authentic."</p>
+                <div class="testimonial-author">[sample] Local Food Explorer</div>
+                <div class="testimonial-meta">Verified Google Maps Reviewer</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit & Connect</h2>
+                <p>Drop by our restaurant in Stuart Hill or reach out for reservations and takeaway orders.</p>
+            </div>
+            <div class="loc-grid">
+                <div class="loc-card">
+                    <h3>Location</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 0.95rem;">
+                        Madikeri Rd, near police station,<br>
+                        Stuart Hill, Madikeri,<br>
+                        Karnataka 571201, India
+                    </p>
+                    <a href="tel:+919482275694" class="btn-primary" style="font-size: 0.9rem; padding: 10px 18px;">Direct Call</a>
+                </div>
+                <div class="loc-card">
+                    <h3>Operating Hours</h3>
+                    <ul class="loc-list">
+                        <li><span>Monday - Sunday</span> <span>11:30 AM – 10:00 PM</span></li>
+                        <li><span>Dine-in & Takeaway</span> <span>Available</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Taste of Coorg &bull; Demo by Offdefault</p>
+        </div>
+    </footer>
+
+</body>
+</html>
