@@ -97,6 +97,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [ChatGPT Plus vs Claude Pro](https://letagentswork.github.io/guides/0105-agent/): Why pay $20 a month for both?
 - [Save Time with AI Notes](https://letagentswork.github.io/guides/0106-workflow/): You're wasting $0.05 a week on manual notes
 - [Stop Paying For Prompt Packs: Use Official Google AI Prompts Free](https://letagentswork.github.io/guides/0107-prompt/): Stop wasting money on expensive prompt bundles online.
+- [Bypass AI Detectors Free With This 3-Step Claude Prompt](https://letagentswork.github.io/guides/0108-template/): Why just telling Claude to write an email usually makes it sound so robotic.
+- [Automate Product Backgrounds with OpenAI and n8n](https://letagentswork.github.io/guides/0109-workflow/): You can make product backgrounds with just one click.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
