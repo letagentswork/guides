@@ -99,6 +99,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Paying For Prompt Packs: Use Official Google AI Prompts Free](https://letagentswork.github.io/guides/0107-prompt/): Stop wasting money on expensive prompt bundles online.
 - [Bypass AI Detectors Free With This 3-Step Claude Prompt](https://letagentswork.github.io/guides/0108-template/): Why just telling Claude to write an email usually makes it sound so robotic.
 - [Automate Product Backgrounds with OpenAI and n8n](https://letagentswork.github.io/guides/0109-workflow/): You can make product backgrounds with just one click.
+- [Stop Paying For AI Tools: Meet AutoGPT](https://letagentswork.github.io/guides/0110-setup/): Paying for separate software subscriptions hurts your productivity and your budget.
+- [AI Holiday Website Conversion Upgrade Without Expensive Agencies](https://letagentswork.github.io/guides/0111-prompt/): Paying $2,000 for agency redesigns ruins your holiday store conversion rates.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -5175,3 +5177,117 @@ Get custom, branded product backgrounds with one click—no Photoshop required.
 * **Fix:** Strengthen your prompt. Always include explicit instructions like "Keep the product exactly as provided, only modify the background."
 
 Want more practical automations that actually save you time? Follow @letagentswork.
+
+---
+
+Source: https://letagentswork.github.io/guides/0110-setup/
+
+# AutoGPT Local Setup Guide
+Build your own open-source AI team without the monthly software fees.
+
+## What You Need
+*   **Git:** Free tool to download code.
+*   **Python (v3.10 or higher):** Free software to run the code.
+*   **AutoGPT Repository:** Free and open source from GitHub (Significant-Gravitas/AutoGPT).
+*   **AI Model Access:** An OpenAI API key (or compatible LLM key). *Cost: The software is 100% free. You only pay fractions of a cent per token to OpenAI for what your agents use.*
+
+---
+
+## Step-by-Step Setup
+
+### Step 1: Install the Prerequisites
+1. Download and install **Python** from python.org. Check the box that says "Add Python to PATH" during installation.
+2. Download and install **Git** from git-scm.com using the default settings.
+
+### Step 2: Download AutoGPT
+1. Open your terminal (Command Prompt on Windows, Terminal on Mac).
+2. Type this command and press Enter to clone the repository:
+   ```bash
+   git clone https://github.com/Significant-Gravitas/AutoGPT.git
+   ```
+3. Move into the new folder by typing:
+   ```bash
+   cd AutoGPT
+   ```
+
+### Step 3: Install Dependencies
+1. Inside the AutoGPT folder, install the required packages. Type:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(Note: Depending on the latest release branch, you may use Poetry. Check the official GitHub README if this step fails).*
+
+### Step 4: Add Your API Key
+1. Find the file named `.env.template` in the AutoGPT folder.
+2. Make a copy of it and rename the copy to `.env`.
+3. Open `.env` in any text editor (like Notepad or TextEdit).
+4. Find the line that says `OPENAI_API_KEY=` and paste your secret OpenAI key right after the equals sign. Save and close the file.
+
+### Step 5: Run Your AI Agent
+1. Go back to your terminal.
+2. Start AutoGPT with this command:
+   ```bash
+   python -m autogpt
+   ```
+3. Type a name for your AI, give it a role (e.g., "Market Research Assistant"), and set your goals. Watch it work.
+
+---
+
+## Common Mistakes & Fixes
+
+*   **Mistake:** "Python is not recognized as an internal or external command."
+    *   **Fix:** You forgot to check "Add Python to PATH" during installation. Reinstall Python and make sure that box is checked.
+*   **Mistake:** "Rate limit reached" or authentication errors.
+    *   **Fix:** Your OpenAI account is out of funds. Add a small credit balance (e.g., $5) to your OpenAI developer billing page.
+*   **Mistake:** Missing dependency errors.
+    *   **Fix:** Make sure you ran `pip install` inside the exact `AutoGPT` folder.
+
+---
+
+Want more practical AI builds that save you money? Follow **@letagentswork**.
+
+---
+
+Source: https://letagentswork.github.io/guides/0111-prompt/
+
+# The 10-Minute AI Holiday Conversion Upgrade
+*Fix your store's mobile checkout drop-offs using Claude, without writing code or paying an agency.*
+
+## What You Need
+* **Claude (Anthropic):** Free tier works. Cost: $0.
+* **Your current store builder:** Shopify, WooCommerce, or similar. Cost: Whatever you already pay.
+* **A screenshot:** A clear image of your mobile landing page or checkout. Cost: $0.
+
+## Step-by-Step Guide
+
+1. **Take the screenshot**
+   Open your store on your phone. Take a clean screenshot of your mobile landing page or checkout screen.
+
+2. **Open Claude**
+   Go to [claude.ai](https://claude.ai) in your browser. Log into your free account.
+
+3. **Use the exact analysis prompt**
+   Copy and paste this prompt into the chat:
+   ```text
+   Act as a conversion rate optimization expert. Analyze this mobile landing page screenshot for my holiday store. Identify the top 3 friction points causing buyers to abandon checkout. Then, write the exact HTML and CSS code blocks needed to fix these layout issues.
+   ```
+
+4. **Upload your image**
+   Attach your mobile screenshot to the chat alongside the prompt and hit enter. 
+
+5. **Copy the code**
+   Review Claude's breakdown of your drop-off points. Copy the generated HTML and CSS code blocks.
+
+6. **Update your store**
+   Open your store builder. Paste the updated code into your theme editor or custom liquid/CSS section. 
+
+7. **Test and publish**
+   Preview the mobile layout. Run a test checkout to make sure everything works smoothly. Publish your updates. 
+
+## Common Mistakes and Fixes
+* **Mistake:** Claude gives vague design advice. 
+  **Fix:** Make sure your screenshot is high-resolution. Add a sentence to the prompt specifying your exact product niche.
+* **Mistake:** The code breaks your current theme styling. 
+  **Fix:** Always use the "Preview" mode in your store builder before pushing changes live. Roll back if something looks off.
+
+Follow @letagentswork for more practical AI workflows that save you time and money.
