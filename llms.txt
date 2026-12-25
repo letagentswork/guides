@@ -99,6 +99,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Stop Paying For Prompt Packs: Use Official Google AI Prompts Free](https://letagentswork.github.io/guides/0107-prompt/): Stop wasting money on expensive prompt bundles online.
 - [Bypass AI Detectors Free With This 3-Step Claude Prompt](https://letagentswork.github.io/guides/0108-template/): Why just telling Claude to write an email usually makes it sound so robotic.
 - [Automate Product Backgrounds with OpenAI and n8n](https://letagentswork.github.io/guides/0109-workflow/): You can make product backgrounds with just one click.
+- [Stop Paying For AI Tools: Meet AutoGPT](https://letagentswork.github.io/guides/0110-setup/): Paying for separate software subscriptions hurts your productivity and your budget.
+- [AI Holiday Website Conversion Upgrade Without Expensive Agencies](https://letagentswork.github.io/guides/0111-prompt/): Paying $2,000 for agency redesigns ruins your holiday store conversion rates.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
