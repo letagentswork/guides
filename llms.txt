@@ -101,6 +101,11 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Automate Product Backgrounds with OpenAI and n8n](https://letagentswork.github.io/guides/0109-workflow/): You can make product backgrounds with just one click.
 - [Stop Paying For AI Tools: Meet AutoGPT](https://letagentswork.github.io/guides/0110-setup/): Paying for separate software subscriptions hurts your productivity and your budget.
 - [AI Holiday Website Conversion Upgrade Without Expensive Agencies](https://letagentswork.github.io/guides/0111-prompt/): Paying $2,000 for agency redesigns ruins your holiday store conversion rates.
+- [Automate Dental Billing: $5k Workflow](https://letagentswork.github.io/guides/0112-workflow/): Let's stop lowballing at $500 for basic AI chatbots.
+- [Claude Prompts For Spreadsheets](https://letagentswork.github.io/guides/0113-prompt/): Manual CSV cleanup is a thing of the past with Claude
+- [Deploy an AI holiday conversion upgrade under ₹25k](https://letagentswork.github.io/guides/0114-workflow/): Claude just made web agencies irrelevant so you can put a holiday conversion upgrade on your site for under twenty-five thousand rupees.
+- [Run Freefall AI Locally on Mac for Free](https://letagentswork.github.io/guides/0115-setup/): Why keep paying thirty bucks a month for basic desktop AI wrapper apps?
+- [Stop Paying $500 For Creator Agencies With Open Source AI](https://letagentswork.github.io/guides/0116-prompt/): Stop paying five hundred dollars a month for creator agency fees.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
