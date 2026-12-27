@@ -106,6 +106,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Deploy an AI holiday conversion upgrade under ₹25k](https://letagentswork.github.io/guides/0114-workflow/): Claude just made web agencies irrelevant so you can put a holiday conversion upgrade on your site for under twenty-five thousand rupees.
 - [Run Freefall AI Locally on Mac for Free](https://letagentswork.github.io/guides/0115-setup/): Why keep paying thirty bucks a month for basic desktop AI wrapper apps?
 - [Stop Paying $500 For Creator Agencies With Open Source AI](https://letagentswork.github.io/guides/0116-prompt/): Stop paying five hundred dollars a month for creator agency fees.
+- [Scan Cafe Receipts With AI For Two Cents](https://letagentswork.github.io/guides/0117-workflow/): You can update your cafe inventory from a single photo, right now
+- [Turn Videos into Slides with Claude](https://letagentswork.github.io/guides/0118-steps/): Claude makes editing a whole lot easier. Now you can turn a video into multiple slides.
+- [Save on Zendesk Add-ons](https://letagentswork.github.io/guides/0119-workflow/): Stop paying $19 a month for Zendesk add-ons
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -5507,3 +5510,87 @@ Let the local framework generate the frames. The script formats your product det
 ***
 
 Want to build more practical workflows? Follow **@letagentswork** for weekly open-source agent setups.
+
+---
+
+Source: https://letagentswork.github.io/guides/0117-workflow/
+
+# Build Your Own AI Visual Menu & Inventory Scanner
+Get a step-by-step guide to automate your cafe inventory updates from a single photo.
+
+## What You Need
+- A Google Cloud account (free tier available)
+- A Google Drive account (free)
+- A Zapier account (free tier available, $19.99/month for more features)
+- A phone with a camera
+- Costs: Google Cloud Vision API ($1.50 per 1000 units, with a free $300 credit), Zapier (free tier has limited zaps, paid plans start at $19.99/month)
+
+## Steps to Build Your Pipeline
+1. Create a Google Cloud account and enable the Cloud Vision API.
+2. Set up a Google Drive folder to store your receipts and create a master spreadsheet.
+3. Create a Zapier account and connect your Google Drive and Google Sheets accounts.
+4. Set up a new zap with the trigger "New photo in folder" and the action "Create or update spreadsheet row".
+5. Configure the Cloud Vision API to read text from images and map it to your spreadsheet.
+6. Test your zap with a sample receipt photo and check the updates in your spreadsheet.
+
+## Common Mistakes and Fixes
+- Incorrect API credentials: Check your Google Cloud account and API key.
+- Zapier zap not triggering: Check your folder settings and zap filters.
+- Spreadsheet not updating: Check your spreadsheet settings and API permissions.
+
+## Next Step
+Follow @letagentswork for more automation workflows and tips to streamline your small business operations.
+
+---
+
+Source: https://letagentswork.github.io/guides/0118-steps/
+
+# Advanced Claude Workflow Codes for Content Repurposing: Turn Videos into Slides in Minutes
+Automate your content repurposing with Claude, no coding required.
+
+- What you need: 
+  - A Claude account (free trial available, $49/month after trial)
+  - A video to repurpose (any format)
+  - A computer with internet access
+  - The free trial allows up to 10 slide scripts from a single video.
+
+1. Sign up for a Claude account and start your free trial.
+2. Upload your video to Claude or enter the video URL.
+3. Use the "Transcribe Audio" feature to generate a transcript of your video.
+4. Select the "Create Slides" option and choose the "From Transcript" template.
+5. Enter the following prompt: "Create 10 slides from the transcript, using headings and bullet points."
+6. Adjust the slide settings as needed (e.g., font, color, layout).
+7. Download your slides in the desired format (e.g., PDF, PPTX).
+
+- Common mistakes and fixes:
+  - If your transcript is inaccurate, try adjusting the audio settings or re-uploading the video.
+  - If your slides are not formatted correctly, check the prompt and settings used in step 5.
+
+- Next step: Follow @letagentswork for more tips on automating your workflow with Claude and other tools.
+
+---
+
+Source: https://letagentswork.github.io/guides/0119-workflow/
+
+# Build Your Own Customer Support Ticket Router
+Get a functional pipeline to manage customer inquiries without breaking the bank.
+
+## What You Need
+- A Zendesk account (add-ons cost $19/month)
+- A Claude account (free)
+- A Slack account (free)
+- A webhook (free)
+
+## Step-by-Step Guide
+1. Set up a webhook in Zendesk to capture incoming inquiries.
+2. Connect Claude to your Zendesk account to categorize inquiry urgency (about 90% accuracy).
+3. Configure Claude to post draft replies to your Slack channel.
+4. Set up approval/editing process for draft replies in Slack.
+5. Test your pipeline with sample inquiries to ensure everything is working correctly.
+
+## Common Mistakes and Fixes
+- Incorrect webhook setup: Check Zendesk documentation for webhook configuration.
+- Claude accuracy issues: Review and adjust Claude settings as needed.
+
+## Next Step
+Comment "START" to begin building your pipeline, and follow @letagentswork for more workflow tips.
