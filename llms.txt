@@ -106,6 +106,9 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Deploy an AI holiday conversion upgrade under ₹25k](https://letagentswork.github.io/guides/0114-workflow/): Claude just made web agencies irrelevant so you can put a holiday conversion upgrade on your site for under twenty-five thousand rupees.
 - [Run Freefall AI Locally on Mac for Free](https://letagentswork.github.io/guides/0115-setup/): Why keep paying thirty bucks a month for basic desktop AI wrapper apps?
 - [Stop Paying $500 For Creator Agencies With Open Source AI](https://letagentswork.github.io/guides/0116-prompt/): Stop paying five hundred dollars a month for creator agency fees.
+- [Scan Cafe Receipts With AI For Two Cents](https://letagentswork.github.io/guides/0117-workflow/): You can update your cafe inventory from a single photo, right now
+- [Turn Videos into Slides with Claude](https://letagentswork.github.io/guides/0118-steps/): Claude makes editing a whole lot easier. Now you can turn a video into multiple slides.
+- [Save on Zendesk Add-ons](https://letagentswork.github.io/guides/0119-workflow/): Stop paying $19 a month for Zendesk add-ons
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
