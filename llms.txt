@@ -109,6 +109,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Scan Cafe Receipts With AI For Two Cents](https://letagentswork.github.io/guides/0117-workflow/): You can update your cafe inventory from a single photo, right now
 - [Turn Videos into Slides with Claude](https://letagentswork.github.io/guides/0118-steps/): Claude makes editing a whole lot easier. Now you can turn a video into multiple slides.
 - [Save on Zendesk Add-ons](https://letagentswork.github.io/guides/0119-workflow/): Stop paying $19 a month for Zendesk add-ons
+- [Automated Optometry Intake Agent with n8n](https://letagentswork.github.io/guides/0120-guide/): You can automate your optometry patient intake right now.
+- [Run AI Voice and Screen Agents Locally on Mac for Free](https://letagentswork.github.io/guides/0121-agent/): Why paying thirty dollars a month for rigid desktop wrappers makes zero sense.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
