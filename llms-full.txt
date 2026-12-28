@@ -109,6 +109,8 @@ Let Agents Work (also written LetAgentsWork, @letagentswork) publishes one pract
 - [Scan Cafe Receipts With AI For Two Cents](https://letagentswork.github.io/guides/0117-workflow/): You can update your cafe inventory from a single photo, right now
 - [Turn Videos into Slides with Claude](https://letagentswork.github.io/guides/0118-steps/): Claude makes editing a whole lot easier. Now you can turn a video into multiple slides.
 - [Save on Zendesk Add-ons](https://letagentswork.github.io/guides/0119-workflow/): Stop paying $19 a month for Zendesk add-ons
+- [Automated Optometry Intake Agent with n8n](https://letagentswork.github.io/guides/0120-guide/): You can automate your optometry patient intake right now.
+- [Run AI Voice and Screen Agents Locally on Mac for Free](https://letagentswork.github.io/guides/0121-agent/): Why paying thirty dollars a month for rigid desktop wrappers makes zero sense.
 
 ## Blog
 - [Turn Text Prompts into 3D Printable CAD Files](https://letagentswork.github.io/guides/blog/text-to-cad-claude-code/): Learn how to turn plain English prompts into CAD files for 3D printing using Claude Code and OpenSCAD. Fast, free tools for creators.
@@ -5594,3 +5596,136 @@ Get a functional pipeline to manage customer inquiries without breaking the bank
 
 ## Next Step
 Comment "START" to begin building your pipeline, and follow @letagentswork for more workflow tips.
+
+---
+
+Source: https://letagentswork.github.io/guides/0120-guide/
+
+# Build Your 24/7 Optometry Intake Agent
+**Stop losing after-hours exam bookings with a simple, reliable automated workflow.**
+
+---
+
+### What You Need
+* **n8n:** The automation platform. (Self-hosted is free; cloud has a free trial).
+* **WhatsApp Business API or Twilio:** To send and receive text messages. (Pay-per-message, roughly fractions of a cent).
+* **OpenAI API Account:** Powers the AI agent. (Pay-per-token, practically pennies per lead).
+* **Google Calendar:** To check live appointment availability. (Free).
+* **Supabase or Airtable:** To check patient records and prescription status. (Free tiers available).
+
+---
+
+### Step-by-Step Build Guide
+
+#### Step 1: Capture Incoming Messages
+1. Open n8n and create a new workflow.
+2. Add a **Webhook** trigger node (or the official WhatsApp Business trigger if using their cloud API).
+3. Set the method to `POST`. 
+4. Copy the production URL and paste it into your WhatsApp/Twilio webhook settings so incoming texts hit your n8n workflow instantly.
+
+#### Step 2: Check the Patient Database
+1. Add a **Supabase** (or Airtable) node right after your trigger.
+2. Set the operation to `Get` or `List`.
+3. Match the incoming phone number from the text message against your database to see if they are an existing patient and check their last prescription date.
+
+#### Step 3: Add the AI Brain
+1. Add an **Advanced AI** node chain in n8n (use the **OpenAI Chat Model** sub-node).
+2. Set the model to `gpt-4o-mini` (fast, cheap, and smart enough for this).
+3. Paste this exact system prompt:
+   > "You are a friendly, professional front-desk assistant for an optometry clinic. Your job is to help patients book eye exams. Greet them warmly, check their request, and ask for their preferred time slot. Never invent appointment times. Always use the calendar tool to check real availability."
+
+#### Step 4: Check Live Calendar Availability
+1. Add a **Google Calendar** node.
+2. Set the operation to `Get Many` (or use a tool node connected to the AI agent).
+3. Filter events to look for open slots during your clinic's operating hours.
+
+#### Step 5: Book and Confirm
+1. Add a conditional `If` node to verify the slot is open.
+2. If open, add a **Google Calendar** node set to `Create` an event with the patient's name and details.
+3. Add a final **Twilio/WhatsApp** node to send a text confirmation: *"You're all set for your eye exam on [Date] at [Time]. See you soon!"*
+
+---
+
+### Common Mistakes & Fixes
+
+* **Mistake:** The AI makes up fake appointment times that are already booked.
+  * **Fix:** Make sure your AI agent uses a strict tool definition for the calendar check. Do not let it guess times from memory.
+* **Mistake:** Messages aren't triggering the workflow.
+  * **Fix:** Check your webhook URL in Twilio or WhatsApp. If you restart a self-hosted n8n instance without production URLs locked in, the test URL might break.
+
+---
+
+### Next Step
+Want more practical builds like this? Follow **@letagentswork** for weekly automations that save you time and money.
+
+---
+
+Source: https://letagentswork.github.io/guides/0121-agent/
+
+# Freefall Local Voice & Screen Agent Setup Guide
+Run a private AI agent on your Mac for zero dollars a month, with zero subscription lock-in.
+
+---
+
+### What You Need
+* **Hardware:** An Apple Silicon Mac (M1, M2, M3, or M4).
+* **Software:** Git and Node.js installed on your machine.
+* **Model Access:** An API key (OpenAI or Anthropic) OR a local model running via Ollama.
+* **Cost:** **$0.** The software is completely open source and free.
+
+---
+
+### Step-by-Step Setup
+
+1. **Open Terminal**
+   Press `Cmd + Space`, type `Terminal`, and hit Enter.
+
+2. **Clone the Repository**
+   Download the Freefall source code to your machine by running:
+   ```bash
+   git clone https://github.com/freefall-ai/freefall.git
+   ```
+   *(Note: Verify the exact repository URL on the official GitHub page if needed).*
+
+3. **Navigate into the Folder**
+   ```bash
+   cd freefall
+   ```
+
+4. **Install Dependencies**
+   Run this command to download the required packages:
+   ```bash
+   npm install
+   ```
+
+5. **Configure Your API Key or Local Model**
+   Create a configuration file in the project folder:
+   ```bash
+   cp .env.example .env
+   ```
+   Open the `.env` file in any text editor and paste your API key (e.g., `OPENAI_API_KEY=your_key_here`) or point it to your local Ollama endpoint.
+
+6. **Grant macOS Permissions**
+   When you launch the app, macOS will ask for permission to use your **Microphone** and record your **Screen**. Click "Allow" so the agent can see and hear your commands.
+
+7. **Launch Freefall**
+   Start the application locally:
+   ```bash
+   npm run dev
+   ```
+   Your agent is now live and listening.
+
+---
+
+### Common Mistakes & Fixes
+
+* **"Command not found: git or node"**
+  You need to install Git and Node.js first. Download them directly from their official websites, restart your terminal, and try again.
+* **The agent can't see my screen**
+  Go to your Mac's **System Settings > Privacy & Security > Screen Recording**, and make sure your terminal app or Freefall is toggled on.
+* **API errors in the console**
+  Double-check your `.env` file. Make sure there are no extra spaces around your API key and that your account has active credits.
+
+---
+
+Want more local AI builds that keep your data private? Follow **@letagentswork**.
