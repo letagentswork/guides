@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Squeeze — Hair Salon in St Mark's Rd, Bengaluru</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0c0c0e;
+            --surface: #161619;
+            --surface-hover: #1f1f23;
+            --border: #2a2a30;
+            --text: #f4f4f6;
+            --text-muted: #9ba1a6;
+            --accent: #d4af37;
+            --accent-glow: rgba(212, 175, 55, 0.15);
+            --font: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Layout */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: rgba(12, 12, 14, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.125rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text);
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--text);
+            color: var(--bg);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 10rem 0 6rem;
+            position: relative;
+            background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 60%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+            }
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 0.35rem 0.85rem;
+            border-radius: 9999px;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .badge-star {
+            color: var(--accent);
+        }
+
+        h1 {
+            font-size.clamp: 2.5rem;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 span {
+            background: linear-gradient(135deg, #fff 30%, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            background: var(--accent);
+            color: var(--bg);
+            padding: 0.875rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 0.875rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+            border-color: var(--text-muted);
+        }
+
+        /* Visual Stand-in (Artistic Salon Abstract UI) */
+        .hero-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.5rem;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: var(--accent-glow);
+            filter: blur(50px);
+            border-radius: 50%;
+        }
+
+        .salon-stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .salon-stat {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border);
+            padding: 1.25rem;
+            border-radius: 1rem;
+        }
+
+        .salon-stat h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+        }
+
+        .salon-stat p {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* Services */
+        .section {
+            padding: 6rem 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 600px;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.0625rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.25rem;
+            padding: 2rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-glow);
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+        }
+
+        /* Why Choose Us / Proof */
+        .proof-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.5rem;
+            padding: 3rem 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .proof-grid {
+                grid-template-columns: 1fr 1fr;
+                padding: 4rem;
+            }
+        }
+
+        .proof-content h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .proof-content p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .review-badge-large {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 1.5rem;
+            border-radius: 1rem;
+        }
+
+        .review-badge-large .score {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1;
+        }
+
+        .review-badge-large .details div {
+            color: var(--accent);
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .review-badge-large .details p {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin: 0;
+        }
+
+        /* Testimonial */
+        .testimonial-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.5rem;
+            padding: 3rem;
+            position: relative;
+        }
+
+        .testimonial-box p {
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 0.9375rem;
+        }
+
+        /* Location & Hours */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .location-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 1.25rem;
+            padding: 2rem;
+            height: 100%;
+        }
+
+        .info-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .info-card p, .info-card li {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+            list-style: none;
+            margin-bottom: 0.75rem;
+        }
+
+        .info-card ul {
+            padding: 0;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 3rem 0;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        footer span {
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        /* Floating Mobile Bar */
+        .mobile-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(12, 12, 14, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border);
+            padding: 1rem 1.5rem;
+            display: flex;
+            gap: 1rem;
+            z-index: 99;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .mb-call {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .mb-whatsapp {
+            background: var(--accent);
+            color: var(--bg);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Salon <span>Squeeze</span></div>
+                <a href="tel:+919986769440" class="nav-cta">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.3-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    Book Appointment
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="badge">
+                        <span class="badge-star">★</span> 4.8 Rating • 1,021+ Verified Reviews
+                    </div>
+                    <h1>Precision cuts, <span>effortless style</span> in Bengaluru.</h1>
+                    <p>Located on St Mark's Road, Salon Squeeze brings you master hair styling, custom coloring, and premium grooming in an atmosphere crafted for refinement.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+919986769440" class="btn-primary">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.3-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            Call +91 99867 69440
+                        </a>
+                        <a href="https://wa.me/919986769440" target="_blank" class="btn-secondary">
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <p style="color: var(--text-muted); font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em;">The Experience</p>
+                    <h3 style="font-size: 1.5rem; margin-top: 0.5rem; margin-bottom: 1.5rem;">Expert Styling & Care</h3>
+                    <div class="salon-stat-grid">
+                        <div class="salon-stat">
+                            <h3>4.8★</h3>
+                            <p>Google Rating</p>
+                        </div>
+                        <div class="salon-stat">
+                            <h3>1,021+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Tailored treatments designed for your hair type, lifestyle, and aesthetic goals.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l-7-7m7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243zm0 0L12 12"/></svg>
+                    </div>
+                    <h3>Precision Haircuts & Styling</h3>
+                    <p>Consultation-led cuts tailored to your facial structure, hair texture, and daily maintenance routine.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 73.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+                    </div>
+                    <h3>Custom Color & Highlights</h3>
+                    <p>From subtle sun-kissed balayage to bold global coloring using premium, hair-safe professional products.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                    </div>
+                    <h3>Treatments & Grooming</h3>
+                    <p>Deep conditioning, scalp revitalization, and expert grooming services to restore health and shine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof / Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="proof-grid">
+                <div class="proof-content">
+                    <h2>Trusted by over 1,000 clients in Bengaluru</h2>
+                    <p>Quality, consistency, and attention to detail are why our clients return time and again. We listen closely to what you want before we pick up the shears.</p>
+                    <a href="tel:+919986769440" class="btn-primary">Book Your Visit</a>
+                </div>
+                <div>
+                    <div class="review-badge-large">
+                        <div class="score">4.8</div>
+                        <div class="details">
+                            <div>★★★★★</div>
+                            <p>Based on <strong>1,021 verified Google reviews</strong> from local clients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="section">
+        <div class="container">
+            <div class="testimonial-box">
+                <p>"The absolute best salon experience I've had in Bengaluru. The stylists really understand hair texture and give honest advice. Highly professional staff and great ambiance."</p>
+                <div class="testimonial-author">[sample] Google Review Client</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Us</h2>
+                <p>Conveniently located in the heart of Ashok Nagar, Bengaluru.</p>
+            </div>
+            <div class="location-grid">
+                <div class="info-card">
+                    <h3>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Location
+                    </h3>
+                    <p>1st Floor, SALON SQUEEZE<br>
+                    Sophia's Choice Building, 104, St Mark's Rd<br>
+                    Shanthala Nagar, Ashok Nagar<br>
+                    Bengaluru, Karnataka 560001, India</p>
+                    <a href="https://maps.google.com/?q=Salon+Squeeze+St+Marks+Rd+Bengaluru" target="_blank" style="color: var(--accent); font-weight: 600; font-size: 0.875rem; display: inline-block; margin-top: 1rem;">Open in Google Maps →</a>
+                </div>
+                <div class="info-card">
+                    <h3>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Hours & Contact
+                    </h3>
+                    <ul>
+                        <li><strong>Monday – Sunday:</strong> 10:00 AM – 8:00 PM</li>
+                        <li><strong>Phone:</strong> +91 99867 69440</li>
+                        <li><strong>Walk-ins:</strong> Welcome (Appointments recommended)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Salon Squeeze. All rights reserved. &bull; <span>Demo by Offdefault</span></p>
+        </div>
+    </footer>
+
+    <!-- Mobile Action Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+919986769440" class="mb-call">Call Salon</a>
+        <a href="https://wa.me/919986769440" target="_blank" class="mb-whatsapp">WhatsApp</a>
+    </div>
+
+</body>
+</html>
